@@ -1,0 +1,102 @@
+$header-height: 76px;
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.97);
+  border-top: 4px solid $crimson;
+  box-shadow: 0 1px 0 $border, 0 2px 12px rgba(0, 0, 0, 0.04);
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: $header-height;
+  }
+
+  .logo-link { display: flex; align-items: center; }
+  .logo { display: block; height: 46px; width: auto; }
+}
+
+.main-navigation {
+  .menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 4px;
+  }
+
+  li a {
+    position: relative;
+    display: block;
+    padding: 8px 14px;
+    color: $heading-dark;
+    font-family: $font-ui;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    transition: color 0.15s;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 2px;
+      height: 2px;
+      background: $crimson;
+      transform: scaleX(0);
+      transition: transform 0.2s;
+    }
+  }
+
+  li a:hover,
+  li.current a { color: $crimson; }
+
+  li a:hover::after,
+  li.current a::after { transform: scaleX(1); }
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  color: $heading-dark;
+  font-size: 1.5rem;
+  padding: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: $mobile) {
+  .menu-toggle { display: block; }
+
+  .main-navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-bottom: 1px solid $border;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.06);
+
+    .menu { flex-direction: column; padding: 8px 24px 16px; gap: 0; }
+    li a { padding: 12px 0; border-bottom: 1px solid $border; }
+    li a::after { display: none; }
+  }
+
+  .menu-open .main-navigation { display: block; }
+  .site-header .logo { height: 38px; }
+}
+
+// Banner under the header (home page)
+.header-image {
+  background: #fff;
+  text-align: center;
+  line-height: 0;
+  border-bottom: 1px solid $border;
+
+  img { width: 100%; max-width: $container; }
+}

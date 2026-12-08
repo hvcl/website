@@ -1,0 +1,55 @@
+.site-footer {
+  margin-top: 80px;
+  font-size: 0.9rem;
+}
+
+.site-footer-widgets {
+  background: $bg-soft;
+  border-top: 1px solid $border;
+  padding: 40px 0;
+
+  .footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+
+  .footer-logos {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+  }
+
+  .footer-logo-hvcl { height: 64px; width: auto; }
+  .footer-logo-ku   { height: 44px; width: auto; }
+
+  .vertical-bar {
+    width: 1px;
+    height: 48px;
+    background: #c8c8d0;
+  }
+
+  .footer-address {
+    color: $muted;
+    margin: 0;
+    max-width: 560px;
+    line-height: 1.7;
+    strong { color: $heading-dark; font-weight: 600; }
+    a { color: $muted; }
+    a:hover { color: $crimson; }
+  }
+}
+
+.site-footer-bottom-bar {
+  background: $crimson;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.82rem;
+  padding: 12px 0;
+
+}
+
+@media (max-width: 720px) {
+  .site-footer-widgets .footer-content { flex-direction: column; text-align: center; }
+}

@@ -1,0 +1,117 @@
+# group: Postdoc | Graduate Students | Undergraduate Students | Admin  (shown in this order, then file order)
+# photo: e.g. /img/members/name.jpg (square, ~400x400). Omit for placeholder.
+# Optional links: homepage (name links here too), scholar, cv, github, linkedin, page
+
+# ---------- Postdoc ----------
+- name: Hyunjic Oh
+  group: Postdoc
+  photo: /img/members/hyunjic-oh.jpg
+  email: hyunjic0127@korea.ac.kr
+  topic: Diffusion Models, Computer Vision, Medical Image Analysis
+  homepage: https://hjoh01.github.io/
+  scholar: https://scholar.google.com/citations?user=wwcyjfAAAAAJ
+  cv: https://hjoh01.github.io/assets/files/CV_HyunjicOh_261107.pdf
+  github: https://github.com/hjoh01
+  linkedin: https://www.linkedin.com/in/hyun-jic-oh-4a7571237/
+
+# ---------- Graduate Students ----------
+- name: HaeJin Jeong
+  group: Graduate Students
+  role: MS-PhD.
+  photo: /img/members/haejin-jeong.jpg
+  email: goodhen2@gmail.com
+  topic: Visualization
+
+- name: SueMin Jeon
+  group: Graduate Students
+  role: MS-PhD.
+  photo: /img/members/suemin-jeon.jpg
+  email: orangeblush@korea.ac.kr
+  topic: Immersive Analytics, Visualization, Virtual/Augmented Reality & Image Processing on Biomedical Images
+  homepage: https://sites.google.com/view/suemin-cv?usp=sharing
+  page: https://smin0136.github.io/smjeon.github.io/
+  cv: https://hvcl.korea.ac.kr/Suemin_Jeon_CV.pdf   # hosted on the old site: move the PDF here before it goes away
+
+- name: YongHan Shin
+  group: Graduate Students
+  role: Master
+  photo: /img/members/yonghan-shin.jpg
+  email: dydgks592@korea.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning
+
+- name: Hyunsoo Son
+  group: Graduate Students
+  role: Master
+  photo: /img/members/hyunsoo-son.jpg
+  email: ehsson@korea.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning
+
+- name: Gangsu Kim
+  group: Graduate Students
+  role: MS-PhD.
+  photo: /img/members/gangsu-kim.jpg
+  email: gangsu1813@korea.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning
+
+- name: Jeonghyun Noh
+  group: Graduate Students
+  role: PhD.
+  photo: /img/members/jeonghyun-noh.jpg
+  email: wjdgus0967@korea.ac.kr
+  topic: Image Reconstruction on Biomedical Images
+
+- name: Hyeon Ung Hwang
+  group: Graduate Students
+  role: Master
+  photo: /img/members/hyeonung-hwang.jpg
+  email: hyunung.scid@gmail.com
+  topic: Biomedical Image Processing Using Deep Learning
+
+- name: Jaeho Lee
+  group: Graduate Students
+  role: MS-PhD.
+  photo: /img/members/jaeho-lee.jpg
+  email: 20wogh@gmail.com
+  topic: Image Processing Using Deep Learning
+
+- name: Youjin Kim
+  group: Graduate Students
+  role: Master
+  photo: /img/members/youjin-kim.jpg
+  email: zinzinyou@korea.ac.kr
+  topic: Visualization
+
+- name: Jungwoo Park
+  group: Graduate Students
+  role: Master
+  photo: /img/members/jungwoo-park.jpg
+  email: oscar6090@naver.com
+  topic: Text to transfer function task via Vision Language Models
+
+- name: ByeongJin Oh
+  group: Graduate Students
+  role: Master
+  photo: /img/members/byeongjin-oh.jpg
+  email: dhqud2001@korea.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning
+
+# ---------- Undergraduate Students ----------
+- name: Youngsuh Kim
+  group: Undergraduate Students
+  role: Intern
+  photo: /img/members/youngsuh-kim.jpg
+  email: zwksevenqi7@gmail.com
+  topic: Visualization
+
+# ---------- Admin ----------
+- name: Sunhee Lee
+  group: Admin
+  role: Admin
+  photo: /img/members/sunhee-lee.jpg
+  email: sunnysunny@korea.ac.kr
+
+- name: Jieun Lee
+  group: Admin
+  role: Admin
+  photo: /img/members/jieun-lee.jpg
+  email: tok2je@korea.ac.kr

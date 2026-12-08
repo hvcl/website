@@ -1,0 +1,18 @@
+// Brand colors (from the current hvcl.korea.ac.kr theme and logo)
+$crimson:      #862633;  // Korea University crimson: accents, links
+$crimson-light:#b5485a;  // hover
+$purple:       #6669a0;  // section titles
+$muted:        #777b92;  // dates, secondary text
+$heading-dark: #2e2e33;  // menu, headings
+$text:         #3a3a40;
+$bg-soft:      #f6f6f8;  // footer / soft sections
+$border:       #e7e7ec;
+
+// Main font: change "Pretendard" here (and its <link> in _includes/head.html).
+$font-main:    var(--font-main, "Pretendard"), "Helvetica Neue", Arial, sans-serif;
+$font-heading: $font-main;
+$font-ui:      $font-main;
+$font-body:    $font-main;
+
+$container:    1200px;
+$mobile:       960px;

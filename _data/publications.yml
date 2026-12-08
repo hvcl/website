@@ -1,0 +1,10 @@
+# Newest first. links: any number of {name, url}
+- year: YYYY
+  authors: Author A, Author B
+  title: Paper title
+  venue: Venue
+  links:
+    - name: Paper
+      url: "#"
+    - name: Code
+      url: "#"

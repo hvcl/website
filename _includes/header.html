@@ -1,0 +1,26 @@
+<a class="skip-link" href="#site-content">Skip to content</a>
+<header class="site-header">
+  <div class="site-container header-inner">
+    <a href="{{ '/' | relative_url }}" class="logo-link" rel="home">
+      <img src="{{ '/img/hvcl-logo.png' | relative_url }}" class="logo" alt="{{ site.title }}">
+    </a>
+
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav class="main-navigation" aria-label="Main">
+      <ul id="main-menu" class="menu">
+        {% for item in site.data.navigation %}
+          {% assign active = false %}
+          {% if item.url == "/" %}
+            {% if page.url == "/" or page.url == "/index.html" %}{% assign active = true %}{% endif %}
+          {% elsif page.url contains item.url %}
+            {% assign active = true %}
+          {% endif %}
+          <li{% if active %} class="current"{% endif %}><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

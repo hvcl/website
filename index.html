@@ -1,0 +1,48 @@
+---
+layout: default
+home_news_count: 7
+---
+
+<figure class="home-photo">
+  <img src="{{ '/img/group-photo.jpg' | relative_url }}" alt="HVCL members">
+</figure>
+
+<section class="home-block about">
+  <h2 class="section-title">ABOUT US</h2>
+  <div class="about-body">
+  <div class="about-text">
+    <p class="about-lead">
+      <strong>High-performance Visual Computing Lab (HVCL)</strong> at Korea University focuses on developing
+      novel visual computing algorithms and visualization systems for scientific discoveries.
+    </p>
+    <p>Our research interests lie across diverse research fields such as :</p>
+    <ul class="tag-list">
+      <li>Image Processing</li>
+      <li>Visualization</li>
+      <li>Machine Learning</li>
+      <li>Computer Graphics</li>
+    </ul>
+  </div>
+    <div class="join-box">
+      <h3>Join Us</h3>
+      <p>
+        We are looking for self-motivated undergrad/graduate students and postdoc researchers
+        who are interested in visual computing. If you want to join our lab, please contact
+        Prof. Won-Ki Jeong.
+      </p>
+      <p class="join-email"><i class="fa-solid fa-envelope"></i> {{ site.email }}</p>
+      <!-- <a class="button" href="mailto:{{ site.email }}"><i class="fa-solid fa-envelope"></i> {{ site.email }}</a> -->
+    </div>
+  </div>
+</section>
+
+<section class="home-block news-band">
+  <h2 class="section-title">LATEST NEWS</h2>
+  <div class="news-grid">
+    {% for item in site.data.news limit: page.home_news_count %}
+      <span class="news-date">{{ item.date }}</span>
+      <span class="news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+    {% endfor %}
+  </div>
+  <p><a href="{{ '/news/' | relative_url }}">->View All News</a></p>
+</section>

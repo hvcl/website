@@ -1,0 +1,27 @@
+# Site settings
+title: HVCL
+tagline: Bridging computers and sciences
+lab_name: High-performance Visual Computing Lab
+description: >
+  High-performance Visual Computing Lab (HVCL) at Korea University.
+email: wkjeong@korea.ac.kr
+address: >
+  Department of Computer Science and Engineering, College of Informatics,
+  Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, Korea
+
+url: "" # e.g. https://hvcl.korea.ac.kr
+baseurl: "/website" # set to "" when using a custom domain (e.g. hvcl.korea.ac.kr)
+
+# Build settings
+markdown: kramdown
+include: ['_pages']
+plugins: [jekyll-seo-tag]
+
+sass:
+  style: compressed
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE

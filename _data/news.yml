@@ -1,0 +1,20 @@
+# Newest first. The home page shows the first `home_news_count` items (see index.html).
+# text is Markdown:  **bold**   *italic*   [link text](https://...)
+- date: "2026.11"
+  text: >-
+    **Yonghan**'s research (**LRMIL**) was featured in the Korea University News Network.
+    Check out the article [here](https://news.unn.net/news/articleView.html?idxno=599731)!
+- date: "2026.10"
+  text: >-
+    **Hyunjic** received the **Best Oral Presentation Award (Cum Laude)** at the **KoSAIM 2026** Annual Conference.
+    **Prof. Won-Ki Jeong** also served as chair of 'AI for Pathology' workshop at the conference.
+- date: "2026.10"
+  text: "**Two papers** have been accepted to **WACV 2027**."
+- date: "2026.08"
+  text: Congratulations to **Hyunjic (Ph.D.)** and **GaYeon (M.S)** on their graduation!
+- date: "2026.08"
+  text: "**Yonghan**'s **MICCAI 2026** paper has been selected for an **oral presentation**."
+- date: "2026.07"
+  text: "**Three papers** have been accepted to **IEEE VIS 2026**."
+- date: "2026.06"
+  text: "**Three papers** have been accepted to **MICCAI 2026**."

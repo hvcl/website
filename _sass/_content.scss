@@ -1,0 +1,269 @@
+.site-content { padding-top: 16px; }
+
+// ---------- Home ----------
+.home-block {
+  padding: 48px 0 8px;
+}
+
+.section-title {
+  margin: 0 0 20px;
+  font-family: $font-ui;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: $crimson;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  column-gap: 24px;
+
+  > span {
+    padding: 14px 0;
+    border-bottom: 1px solid $border;
+  }
+}
+
+.news-date {
+  color: $muted;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+// Group photo at the top of the home page (not cropped; size set by max-width)
+.home-photo {
+  margin: 32px auto 0;
+  max-width: 820px;
+
+  img {
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+  }
+}
+
+.about {
+  padding-bottom: 56px;
+
+  .about-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+  }
+
+  p { margin: 0 0 12px; }
+
+  .about-lead {
+    font-size: 1.2rem;
+    line-height: 1.65;
+    color: $heading-dark;
+    strong { color: #111; font-weight: 700; }
+  }
+
+  .tag-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    li {
+      padding: 5px 14px;
+      border: 1px solid rgba($crimson, 0.3);
+      border-radius: 999px;
+      background: rgba($crimson, 0.05);
+      color: $crimson;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+  }
+
+  .join-box {
+    padding: 20px 22px;
+    background: $bg-soft;
+    border-left: 4px solid $crimson;
+    border-radius: 0 6px 6px 0;
+
+    h3 { margin: 0 0 6px; font-size: 1.05rem; color: $crimson; }
+    p { font-size: 0.95rem; color: $text; }
+    .button { font-size: 0.9rem; padding: 7px 16px; }
+  }
+}
+
+// Latest News: full-width tinted band to separate it from About Us
+.news-band {
+  position: relative;
+  padding: 56px 0;
+  background: $bg-soft;
+  box-shadow: 0 0 0 100vmax $bg-soft;   // extend background to the full window width
+  clip-path: inset(0 -100vmax);
+
+  .news-grid > span { border-bottom-color: #dcdce3; }
+}
+
+.home .site-footer { margin-top: 0; }
+.home .site-footer-widgets { background: #fff; }
+
+@media (max-width: 800px) {
+  .about .about-body { grid-template-columns: 1fr; gap: 24px; }
+}
+
+// ---------- Sub pages ----------
+.entry-header {
+  padding: 40px 0 20px;
+  border-bottom: 1px solid $border;
+  margin-bottom: 28px;
+
+  .entry-title {
+    margin: 0;
+    font-size: 2.1rem;
+    color: $heading-dark;
+  }
+}
+
+.entry-content h2 {
+  font-size: 1.4rem;
+  color: $crimson;
+  padding-bottom: 8px;
+  border-bottom: 1px solid $border;
+}
+
+// Professor
+.profile {
+  display: flex;
+  gap: 36px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+
+  margin-bottom: 12px;
+
+  .profile-photo { width: 200px; border-radius: 8px; }
+  .profile-info h2 { margin: 4px 0 6px; padding: 0; border: 0; font-size: 1.8rem; color: $heading-dark; }
+  .profile-position { color: $muted; margin: 0 0 12px; }
+
+  .profile-contact {
+    list-style: none; margin: 0 0 16px; padding: 0;
+    li { margin: 2px 0; }
+    i { width: 1.4em; color: $crimson; }
+  }
+
+  .profile-buttons { display: flex; gap: 8px; flex-wrap: wrap; margin: 0; }
+}
+
+.button-outline {
+  background: transparent;
+  color: $crimson;
+  border: 1px solid $crimson;
+  &:hover { background: $crimson; color: #fff; }
+}
+
+.profile-note { color: $muted; font-size: 0.9rem; }
+.profile-pubs li { margin-bottom: 8px; font-size: 0.95rem; }
+.entry-content ul { padding-left: 1.3em; }
+.entry-content li { margin-bottom: 4px; }
+
+// Members
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 36px 28px;
+  margin-bottom: 24px;
+}
+
+.member-card {
+  text-align: center;
+
+  .member-photo {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 6px;
+    background: $bg-soft;
+  }
+
+  .member-name { margin: 14px 0 4px; font-size: 1.1rem; }
+  p { margin: 2px 0; font-size: 0.88rem; }
+  .member-role { color: $crimson; font-weight: 600; }
+  .member-email, .member-topic { color: $muted; }
+  .member-email a { color: $muted; word-break: break-all; }
+  .member-email a:hover { color: $crimson; }
+  .member-topic { margin-top: 6px; line-height: 1.5; }
+  .member-links { margin-top: 6px; }
+  .member-links a { margin: 0 5px; font-size: 1.05rem; color: $muted; }
+  .member-links a:hover { color: $crimson; }
+}
+
+// Publication
+.pub-list {
+  padding-left: 1.2em;
+  li { margin-bottom: 16px; }
+  .pub-title { font-weight: 600; color: $heading-dark; }
+  .pub-link { font-size: 0.85rem; margin-right: 4px; }
+}
+
+@media (max-width: 600px) {
+  .news-grid { grid-template-columns: 1fr; }
+  .news-grid .news-date { border-bottom: 0; padding-bottom: 0; }
+}
+
+// Bold words in news items (written as **text** in _data/news.yml)
+.news-text strong { color: $purple; font-weight: 700; }
+
+// ---------- News page: tabs + Facebook gallery ----------
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid $border;
+
+  .tab-btn {
+    padding: 10px 18px;
+    margin-bottom: -1px;
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    font: inherit;
+    font-weight: 600;
+    color: $muted;
+    cursor: pointer;
+
+    &:hover { color: $crimson; }
+    &.active { color: $crimson; border-bottom-color: $crimson; }
+  }
+
+  .fb-follow {
+    margin-left: auto;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1877f2;
+    &:hover { color: darken(#1877f2, 10%); }
+  }
+}
+
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+
+.fb-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); // 350px = Facebook minimum post width
+  gap: 24px;
+  align-items: start;
+}
+
+.fb-card {
+  min-height: 200px;
+  overflow: hidden;
+
+  .fb-post, .fb-post > span, .fb-post iframe { display: block; max-width: 100%; }
+}
+
+@media (max-width: 600px) {
+  .tabs .fb-follow { display: none; }
+}
+
+.about .join-box .join-email { color: $crimson; font-weight: 600; }

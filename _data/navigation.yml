@@ -1,0 +1,15 @@
+# Top menu (also repeated in the footer bottom bar)
+- title: Home
+  url: /
+- title: News
+  url: /news/
+- title: Professor
+  url: /professor/
+- title: Members
+  url: /members/
+- title: Research
+  url: /research/
+- title: Publication
+  url: /publication/
+- title: Software & Code
+  url: /software/

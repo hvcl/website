@@ -1,0 +1,18 @@
+{% assign p = include.person %}
+<div class="member-card">
+  <img class="member-photo" src="{{ p.photo | default: '/img/anonymous.jpg' | relative_url }}" alt="{{ p.name }}" loading="lazy">
+  <h3 class="member-name">{% if p.homepage %}<a href="{{ p.homepage }}" target="_blank" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+  {% if p.role %}<p class="member-role">{{ p.role }}</p>{% endif %}
+  {% if p.email %}<p class="member-email"><i class="fa-solid fa-envelope"></i> <a href="mailto:{{ p.email }}">{{ p.email }}</a></p>{% endif %}
+  {% if p.topic %}<p class="member-topic">{{ p.topic }}</p>{% endif %}
+  {% if p.homepage or p.page or p.scholar or p.cv or p.github or p.linkedin %}
+  <p class="member-links">
+    {% if p.homepage %}<a href="{{ p.homepage }}" target="_blank" rel="noopener" title="Homepage"><i class="fa-solid fa-house"></i></a>{% endif %}
+    {% if p.page %}<a href="{{ p.page }}" target="_blank" rel="noopener" title="Page"><i class="fa-solid fa-globe"></i></a>{% endif %}
+    {% if p.scholar %}<a href="{{ p.scholar }}" target="_blank" rel="noopener" title="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a>{% endif %}
+    {% if p.cv %}<a href="{{ p.cv }}" target="_blank" rel="noopener" title="CV"><i class="fa-solid fa-file-lines"></i></a>{% endif %}
+    {% if p.github %}<a href="{{ p.github }}" target="_blank" rel="noopener" title="GitHub"><i class="fa-brands fa-github"></i></a>{% endif %}
+    {% if p.linkedin %}<a href="{{ p.linkedin }}" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>{% endif %}
+  </p>
+  {% endif %}
+</div>

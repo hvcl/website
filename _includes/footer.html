@@ -1,0 +1,21 @@
+<footer class="site-footer">
+  <div class="site-footer-widgets">
+    <div class="site-container footer-content">
+      <div class="footer-logos">
+        <img src="{{ '/img/hvcl-logo-footer.png' | relative_url }}" class="footer-logo-hvcl" alt="HVCL">
+        <div class="vertical-bar"></div>
+        <img src="{{ '/img/ku-informatics-logo.png' | relative_url }}" class="footer-logo-ku" alt="Korea University College of Informatics">
+      </div>
+      <p class="footer-address">
+        <strong>Address:</strong> {{ site.address }}<br>
+        <strong>Email:</strong> <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="site-footer-bottom-bar">
+    <div class="site-container">
+      <div class="bottom-left">&copy; {{ 'now' | date: '%Y' }} {{ site.lab_name }}</div>
+    </div>
+  </div>
+</footer>
