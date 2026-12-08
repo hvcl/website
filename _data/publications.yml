@@ -1,10 +1,1432 @@
-# Newest first. links: any number of {name, url}
-- year: YYYY
-  authors: Author A, Author B
-  title: Paper title
-  venue: Venue
+# Publications, newest first (grouped by year on the page, in file order).
+# keywords: any of the filter buttons below (exact spelling), several allowed.
+#   Scientific Visualization, Information Visualization, Visual Analytics, VR/AR,
+#   Biomedical Visualization, Connectomics, Biomedical Imaging, Image Processing,
+#   Histopathology, Deep Learning, Parallel Computing/GPGPU, Bioinformatics, Other
+# image: /img/publications/<file> (thumbnail, ~600px wide). Optional.
+# archive: put an entry in the collapsed "View More (before 2011)" section instead of the year list,
+#   under one of: Journal Papers, Peer Reviewed Conference Papers, Book Chapters, Patents.
+#   Archive entries have no keywords (they are not filtered).
+# links: any number of {name, url}. Prefer arXiv / DOI / publisher links.
+#   PDFs we host (no arXiv) go in the publications/ folder, linked as:
+#   /publications/<file>.pdf
+
+- year: 2027
+  title: 'SWAP-INR: Implicit Neural Representation with Switchable Attention Paths for Time-varying Multivariate Scientific Data Compression'
+  authors: Hyunsoo Son*, Jeonghyun Noh*, Chaoli Wang, Won-Ki Jeong
+  venue: IEEE/CVF Winter Conference on Applications of Computer Vision – WACV 2027
+  keywords:
+  - Deep Learning
+  - Scientific Visualization
+  image: "/img/publications/2027-swap-inr-implicit-neural-representation-with-switc.jpg"
+
+- year: 2027
+  title: Improving Diffusion-Based Augmentation for Data-Scarce Image Classification via Mask-Guided Reference Attention and Repulsive Noise Optimization
+  authors: Hyun-Jic Oh*, GaYeon Koh*, Won-Ki Jeong
+  venue: IEEE/CVF Winter Conference on Applications of Computer Vision – WACV 2027
+  keywords:
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2027-improving-diffusion-based-augmentation-for-data-sc.jpg"
   links:
-    - name: Paper
-      url: "#"
-    - name: Code
-      url: "#"
+  - name: Code
+    url: https://github.com/hvcl/MGRAttn-RNO
+
+- year: 2026
+  title: Automatic Transfer Function Design via MLLM-Assisted 2D Semantic Decomposition
+  authors: Haejin Jeong, Won-Ki Jeong
+  venue: IEEE VIS 2026
+  keywords:
+  - Scientific Visualization
+  image: "/img/publications/2026-automatic-transfer-function-design-via-mllm-assist.jpg"
+  links:
+  - name: Paper
+    url: /publications/VIS2026_Automatic_TF.pdf
+  - name: Project Page
+    url: https://hjjeong-hvcl.github.io/automatic-transfer-function-project/
+
+- year: 2026
+  title: 'Super-Gaussian: Interactive Scene Editing for 3D Gaussian Splatting and NLI-Based Volume Visualization in Virtual Reality'
+  authors: Suemin Jeon, Kaiyuan Tang, Chaoli Wang, Won-Ki Jeong
+  venue: IEEE VIS 2026
+  keywords:
+  - VR/AR
+  - Scientific Visualization
+  image: "/img/publications/2026-super-gaussian-interactive-scene-editing-for-3d-ga.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/abs/2608.04475
+  - name: Project Page
+    url: https://smin0136.github.io/super-gaussian-project/
+  - name: Code
+    url: https://github.com/smin0136/super-gaussian-project/
+
+- year: 2026
+  title: 'ESVR: 3D Ellipsoid-based Sparse Volume Rendering via Structure-aware Primitive Learning and Per-primitive Ray Sampling'
+  authors: Suemin Jeon*, Youjin Kim*, Jungwoo Park, Kyungryun Lee, Won-Ki Jeong
+  venue: IEEE VIS 2026
+  keywords:
+  - Scientific Visualization
+  - Deep Learning
+  image: "/img/publications/2026-esvr-3d-ellipsoid-based-sparse-volume-rendering-vi.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/abs/2608.05564
+  - name: Code
+    url: https://github.com/hvcl/ESVR
+
+- year: 2026
+  title: Multi-Disease Abdominal CT Classification Using AttentionPooling Based on CT Foundation Model Features
+  authors: Gangsu Kim*, Jaehyo Kwak*, Jiyeong Bae*, Won-Ki Jeong
+  venue: the Korea Computer Congress 2026
+  keywords:
+  - Biomedical Imaging
+  - Deep Learning
+  - Image Processing
+  image: "/img/publications/2026-multi-disease-abdominal-ct-classification-using-at.jpg"
+  links:
+  - name: Paper
+    url: /publications/KCC2026_Multi_Disease_Abdominal_CT.pdf
+
+- year: 2026
+  title: Collaborative Multimodal-Device Framework for Microscopy Volume Visualization
+  authors: Suemin Jeon, JunYoung Choi, Dong Hyun Yoon, Won-Ki Jeong
+  venue: the Korea Computer Congress 2026
+  keywords:
+  - Biomedical Visualization
+  - VR/AR
+  - Scientific Visualization
+  image: "/img/publications/2026-collaborative-multimodal-device-framework-for-micr.jpg"
+  links:
+  - name: Paper
+    url: /publications/KCC2026_Collaborative_Multimodal_Device.pdf
+
+- year: 2026
+  title: 'LaGuadia: Language-Guided Adaptive Distillation from Pathology Foundation Models'
+  authors: Gangsu Kim, Won-Ki Jeong
+  venue: Medical Image Computing and Computer Assisted Intervention – MICCAI 2026
+  keywords:
+  - Biomedical Imaging
+  - Histopathology
+  - Deep Learning
+  image: "/img/publications/2026-laguadia-language-guided-adaptive-distillation-fro.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/pdf/2607.11257
+  - name: Code
+    url: https://github.com/hvcl/LaGuadia
+
+- year: 2026
+  title: Zero-shot CT Super-Resolution using Diffusion-based 2D Projection Priors and Signed 3D Gaussians
+  authors: Jeonghyun Noh*, Hyun-Jic Oh*, Won-Ki Jeong
+  venue: Medical Image Computing and Computer Assisted Intervention – MICCAI 2026 [Early accept:~9%]
+  keywords:
+  - Biomedical Imaging
+  - Deep Learning
+  - Image Processing
+  image: "/img/publications/2026-zero-shot-ct-super-resolution-using-diffusion-base.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/pdf/2508.15151
+  - name: Code
+    url: https://github.com/hvcl/3DCT_SR_DDNM_NAB-GS
+  - name: HuggingFace
+    url: https://huggingface.co/Hyun-Jic/ddnm-xray512-ct-projection-prior
+
+- year: 2026
+  title: 'LRMIL: Efficient Low-Resolution Multiple Instance Learning via High-Resolution Knowledge Distillation for Whole Slide Image Classification'
+  authors: Yonghan Shin, Won-Ki Jeong
+  venue: Medical Image Computing and Computer Assisted Intervention – MICCAI 2026 [Early accept:~9%]
+  keywords:
+  - Biomedical Imaging
+  - Histopathology
+  - Deep Learning
+  image: "/img/publications/2026-lrmil-efficient-low-resolution-multiple-instance-l.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/pdf/2606.06864
+  - name: Code
+    url: https://github.com/hvcl/LRMIL
+
+- year: 2026
+  title: Virtual Multiplex Staining for Histological Images using a Marker-wise Conditioned Diffusion Model
+  authors: Hyun-Jic Oh, Junsik Kim, Zhiyi Shi, Yichen Wu, Yu-An Chen, Peter K.Sorger, Hanspeter Pfister, Won-Ki Jeong
+  venue: Association for the Advancement of Artificial Intelligence - AAAI 2026
+  keywords:
+  - Histopathology
+  - Deep Learning
+  - Image Processing
+  image: "/img/publications/2026-virtual-multiplex-staining-for-histological-images.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/abs/2508.14681
+  - name: Code
+    url: https://github.com/hvcl/DiffVS
+
+- year: 2025
+  title: 'PatHME: Hierarchical Multi-Expert Knowledge Distillation for Whole Slide Image Analysis'
+  authors: Jing Wei Tan, Gangsu Kim, Won-Ki Jeong
+  venue: IEEE Access
+  keywords:
+  - Biomedical Imaging
+  - Histopathology
+  - Deep Learning
+  image: "/img/publications/2025-pathme-hierarchical-multi-expert-knowledge-distill.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/document/11164664
+
+- year: 2025
+  title: 'HID-CON: weakly supervised intrahepatic cholangiocarcinoma subtype classification of whole slide images using contrastive hidden class detection'
+  authors: Jing Wei Tan, Kyoungbun Lee, Won-Ki Jeong
+  venue: SPIE Journal of Medical Imaging 2025
+  keywords:
+  - Biomedical Imaging
+  - Histopathology
+  - Deep Learning
+  image: "/img/publications/2025-hid-con-weakly-supervised-intrahepatic-cholangioca.jpg"
+  links:
+  - name: Paper
+    url: https://doi.org/10.1117/1.JMI.12.6.061402
+
+- year: 2025
+  title: 'MC-INR: Efficient Encoding of Multivariate Scientific Simulation Data using Meta-Learning and Clustered Implicit Neural Representations'
+  authors: Hyunsoo Son, Jeonghyun Noh, Suemin Jeon, Chaoli Wang, Won-Ki Jeong
+  venue: IEEE VIS 2025 (Short Paper Session)
+  keywords:
+  - Scientific Visualization
+  - Visual Analytics
+  - Deep Learning
+  image: "/img/publications/2025-mc-inr-efficient-encoding-of-multivariate-scientif.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/abs/2507.02494
+
+- year: 2025
+  title: 'XROps: A Visual Workflow Management System for Dynamic Immersive Analytics'
+  authors: Suemin Jeon, JunYoung Choi, Haejin Jeong, Won-Ki Jeong
+  venue: IEEE Transactions on Visualization and Computer Graphics
+  keywords:
+  - VR/AR
+  - Visual Analytics
+  image: "/img/publications/2025-xrops-a-visual-workflow-management-system-for-dyna.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/abs/2507.10043
+  - name: Demo
+    url: https://vience.io/xrops
+
+- year: 2025
+  title: Synthetic Data Augmentation using Pre-trained Diffusion Models for Long-tailed Food Image Classification
+  authors: GaYeon Koh*, Hyun-Jic Oh*, Jeonghyun Noh, Won-Ki Jeong
+  venue: CVPR2025 MetaFood Workshop
+  keywords:
+  - Deep Learning
+  - Image Processing
+  image: "/img/publications/2025-synthetic-data-augmentation-using-pre-trained-diff.jpg"
+  links:
+  - name: Link
+    url: https://arxiv.org/abs/2506.01368
+  - name: Paper
+    url: https://arxiv.org/pdf/2506.01368
+  - name: Code
+    url: https://github.com/hvcl/DiSC_DS
+
+- year: 2025
+  title: Optimal Dimensionality Selection Using Hull Heatmaps for Single-Cell Analysis
+  authors: Haejin Jeong, Hyoung-oh Jeong, Semin Lee, Won-Ki Jeong
+  venue: Computer Graphics Forum
+  keywords:
+  - Visual Analytics
+  - Bioinformatics
+  image: "/img/publications/2025-optimal-dimensionality-selection-using-hull-heatma.jpg"
+  links:
+  - name: Paper
+    url: https://onlinelibrary.wiley.com/doi/10.1111/cgf.70151
+
+- year: 2025
+  title: 'S2L-CM: Scribble-supervised nuclei segmentation in histopathology images using contrastive regularization and pixel-level multiple instance learning'
+  authors: Hyun-Jic Oh*, Seonghui Min*, Won-Ki Jeong
+  venue: Computers in Biology and Medicine
+  keywords:
+  - Image Processing
+  - Histopathology
+  - Deep Learning
+  image: "/img/publications/2025-s2l-cm-scribble-supervised-nuclei-segmentation-in.jpg"
+  links:
+  - name: Paper
+    url: https://www.sciencedirect.com/science/article/pii/S0010482525006444
+  - name: Code
+    url: https://github.com/hvcl/S2L-CM
+
+- year: 2024
+  title: Intuitive Design of Deep Learning Models through Visual Feedback
+  authors: JunYoung Choi, Sohee Park, GaYeon Koh, Youngseo Kim, Won-Ki Jeong
+  venue: IEEE VIS 2024 (Short Paper Session)
+  keywords:
+  - Deep Learning
+  - Visual Analytics
+  image: "/img/publications/2024-intuitive-design-of-deep-learning-models-through-v.jpg"
+  links:
+  - name: Paper
+    url: /publications/VIS2024_Intuitive_Design_of_DL_Models_short.pdf
+  - name: Demo
+    url: https://vience.io/vience-canvas/mlops/sample
+
+- year: 2024
+  title: Co-synthesis of Histopathology Nuclei Image-Label Pairs using a Context-Conditioned Joint Diffusion Model
+  authors: Seonghui Min*, Hyun-Jic Oh*, Won-Ki Jeong
+  venue: European Conference on Computer Vision - ECCV 2024
+  keywords:
+  - Deep Learning
+  - Image Processing
+  - Histopathology
+  image: "/img/publications/2024-co-synthesis-of-histopathology-nuclei-image-label.jpg"
+  links:
+  - name: Paper
+    url: http://arxiv.org/abs/2407.14434
+  - name: Code
+    url: https://github.com/hvcl/CoSyn-ContextCondNucAug
+
+- year: 2024
+  title: Controllable and Efficient Multi-Class Pathology Nuclei Data Augmentation using Text-Conditioned Diffusion Models
+  authors: Hyun-Jic Oh, Won-Ki Jeong
+  venue: Medical Image Computing and Computer Assisted Intervention – MICCAI 2024
+  keywords:
+  - Deep Learning
+  - Image Processing
+  - Histopathology
+  image: "/img/publications/2024-controllable-and-efficient-multi-class-pathology-n.jpg"
+  links:
+  - name: Paper
+    url: http://arxiv.org/abs/2407.14426
+  - name: Code
+    url: https://github.com/hvcl/ConNucDA
+
+- year: 2024
+  title: Reference-free Axial Super-resolution of 3D Microscopy Images using Implicit Neural Representation with a 2D Diffusion Prior
+  authors: Kyungryun Lee, Won-Ki Jeong
+  venue: Medical Image Computing and Computer Assisted Intervention – MICCAI 2024
+  keywords:
+  - Biomedical Imaging
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2024-reference-free-axial-super-resolution-of-3d-micros.jpg"
+  links:
+  - name: Paper
+    url: https://www.arxiv.org/abs/2408.08616
+
+- year: 2024
+  title: Clinical-grade Multi-Organ Pathology Report Generation for Multi-scale Whole Slide Images via a Semantically Guided Medical Text Foundation Model
+  authors: Jing Wei Tan, SeungKyu Kim, Eunsu Kim, Sung Hak Lee, Sangjeong Ahn, Won-Ki Jeong
+  venue: Medical Image Computing and Computer Assisted Intervention – MICCAI 2024
+  keywords:
+  - Histopathology
+  - Deep Learning
+  image: "/img/publications/2024-clinical-grade-multi-organ-pathology-report-genera.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/abs/2409.15574
+
+- year: 2024
+  title: 'Connecto-informatics at the mesoscale: current advances in image processing and analysis for mapping the brain connectivity'
+  authors: Yoon Kyoung Choi, Linqing Feng, Won-Ki Jeong, Jinhyun Kim
+  venue: Brain Informatics
+  keywords:
+  - Bioinformatics
+  - Image Processing
+  - Connectomics
+  image: "/img/publications/2024-connecto-informatics-at-the-mesoscale-current-adva.jpg"
+  links:
+  - name: Paper
+    url: https://braininformatics.springeropen.com/articles/10.1186/s40708-024-00228-9
+
+- year: 2023
+  title: Reference-Free Isotropic 3D EM Reconstruction using Diffusion Models
+  authors: Kyungryun Lee, Won-ki Jeong
+  venue: MICCAI Workshop on Deep Generative Models - DGM4MICCAI 2023
+  keywords:
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2023-reference-free-isotropic-3d-em-reconstruction-usin.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/abs/2308.01594
+
+- year: 2023
+  title: Evaluation and improvement of Segment Anything Model for interactive histopathology image segmentation
+  authors: SeungKyu Kim, Hyun-Jic Oh, Seonghui Min and Won-Ki Jeong
+  venue: MICCAI 1st International Workshop on Foundation Models for General Medical AI - MedAGI 2023
+  keywords:
+  - Image Processing
+  - Histopathology
+  - Deep Learning
+  image: "/img/publications/2023-evaluation-and-improvement-of-segment-anything-mod.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/abs/2310.10493
+
+- year: 2023
+  title: 'Breaking Down the Technical Barrier: Visual Programming Driven Dynamic Immersive Analytics using XROps'
+  authors: Suemin Jeon, JunYoung Choi, Haejin Jeong, Won-Ki Jeong
+  venue: IEEE VIS Poster
+  keywords:
+  - VR/AR
+  image: "/img/publications/2023-breaking-down-the-technical-barrier-visual-program.jpg"
+  links:
+  - name: Paper
+    url: /publications/VIS2023_XROps_poster.pdf
+
+- year: 2023
+  title: 'ZoomISEG: Interactive Multi-Scale Fusion for Histopathology Whole Slide Image Segmentation'
+  authors: Seonghui Min, Won-Ki Jeong
+  venue: Journal of the Korea Computer Graphics Society
+  keywords:
+  - Histopathology
+  - Deep Learning
+  image: "/img/publications/2023-zoomiseg-interactive-multi-scale-fusion-for-histop.jpg"
+  links:
+  - name: Paper
+    url: /publications/KCGS2023_ZoomISEG.pdf
+  - name: DOI
+    url: https://doi.org/10.15701/kcgs.2023.29.3.127
+
+- year: 2023
+  title: 'PAIP 2020: Microsatellite instability prediction in colorectal cancer'
+  authors: Kyungmo Kim, Kyoungbun Lee, Sungduk Cho, Dong Un Kang, Seongkeun Park, Yunsook Kang, Hyunjeong Kim, Gheeyoung Choe, Kyung Chul Moon, Kyu Sang Lee, Jeong Hwan Park, Choyeon Hong, Ramin Nateghi, Fattaneh Pourakpour, Xiyue Wang, Sen Yang, Seyed Alireza Fatemi Jahromi, Alisghar Khani, Hwa-Rang Kim, Doo-Hyun Choi, Chang Hee Han, Jin Tae Kwak, Fan Zhang, Bing Han, David Joon Ho, Gyeong Hoon Kang, Se Young Chun u, Won-Ki Jeong, Peom Park, Jinwook Choi
+  venue: Medical Image Analysis
+  keywords:
+  - Image Processing
+  - Histopathology
+  - Deep Learning
+  image: "/img/publications/2023-paip-2020-microsatellite-instability-prediction-in.jpg"
+  links:
+  - name: Paper
+    url: https://www.sciencedirect.com/science/article/pii/S1361841523001469?dgcid=author
+
+- year: 2023
+  title: Histopathology Image Classification using Deep Manifold Contrastive Learning
+  authors: Jing Wei Tan, Won-Ki Jeong
+  venue: Medical Image Computing and Computer Assisted Intervention – MICCAI 2023
+  keywords:
+  - Histopathology
+  - Biomedical Imaging
+  image: "/img/publications/2023-histopathology-image-classification-using-deep-man.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/abs/2306.14459
+  - name: Poster
+    url: https://hvcl.korea.ac.kr/wp-content/papercite-data/pdf/12410_Final%20Poster.pdf
+
+- year: 2023
+  title: 'DiffMix: Diffusion Model-based Data Synthesis for Nuclei Segmentation and Classification in Imbalanced Pathology Image Datasets'
+  authors: Hyun-Jic Oh, Won-Ki Jeong
+  venue: Medical Image Computing and Computer Assisted Intervention – MICCAI 2023
+  keywords:
+  - Histopathology
+  - Deep Learning
+  image: "/img/publications/2023-diffmix-diffusion-model-based-data-synthesis-for-n.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/abs/2306.14132
+  - name: Poster
+    url: https://hvcl.korea.ac.kr/wp-content/papercite-data/pdf/MICCAI2023%20-%2032466%20poster%20with%20QR%20code.pdf
+  - name: Code
+    url: https://github.com/hvcl/DiffMix
+
+- year: 2023
+  title: Dimensionality Explorer for Single-Cell Analysis
+  authors: Haejin Jeong, Hyoung-oh Jeong, Semin Lee, Won-Ki Jeong
+  venue: 2023 IEEE Pacific Visualization Symposium (PacificVis)
+  keywords:
+  - Visual Analytics
+  image: "/img/publications/2023-dimensionality-explorer-for-single-cell-analysis.jpg"
+  links:
+  - name: Paper
+    url: /publications/PacificVis2023_Dimensionality_Explorer.pdf
+
+- year: 2023
+  title: Multi-Scale Contrastive Learning with Attention for Histopathology Image Classification
+  authors: Jing Wei Tan, Khoa Tuan Nguyen, Kyoungbun Lee, Won-Ki Jeong
+  venue: SPIE Journal of Medical Imaging 2023
+  keywords:
+  - Histopathology
+  - Biomedical Imaging
+  image: "/img/publications/2023-multi-scale-contrastive-learning-with-attention-fo.jpg"
+  links:
+  - name: Paper
+    url: /publications/SPIE2023_Multi_Scale_Contrastive_Learning.pdf
+
+- year: 2023
+  title: 'CGAM: Click-Guided Attention Module for Interactive Pathology Image Segmentation via Backpropagating Refinement'
+  authors: Seonghui Min, Won-Ki Jeong
+  venue: 2023 IEEE 20th International Symposium on Biomedical Imaging (ISBI)
+  keywords:
+  - Histopathology
+  - Deep Learning
+  image: "/img/publications/2023-cgam-click-guided-attention-module-for-interactive.jpg"
+  links:
+  - name: Paper
+    url: https://arxiv.org/abs/2307.01015
+
+- year: 2023
+  title: Undersampled MRI Reconstruction using Switchable Interdependent Self-Cooperative Learning without Paired Training Data
+  authors: Suemin Jeon, Kanggeun Lee, Won-Ki Jeong
+  venue: 2023 IEEE 20th International Symposium on Biomedical Imaging (ISBI)
+  keywords:
+  - Biomedical Imaging
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2023-undersampled-mri-reconstruction-using-switchable-i.jpg"
+  links:
+  - name: Paper
+    url: /publications/ISBI2023_Switchable_ISCL.pdf
+
+- year: 2023
+  title: 'MitoVis: A Unified Visual Analytics System for End-to-End Neuronal Mitochondria Analysis'
+  authors: JunYoung Choi; Hyun-Jic Oh; Hakjun Lee; Suyeon Kim; Seok-Kyu Kwon; Won-Ki Jeong
+  venue: IEEE Transactions on Visualization and Computer Graphics
+  keywords:
+  - Visual Analytics
+  - Biomedical Visualization
+  - Deep Learning
+  image: "/img/publications/2023-mitovis-a-unified-visual-analytics-system-for-end.jpg"
+  links:
+  - name: Paper
+    url: https://doi.org/10.1109/TVCG.2022.3233548
+  - name: Video
+    url: https://doi.org/10.1109/TVCG.2022.3233548/mm1
+  - name: Site
+    url: https://sites.google.com/view/mitovis
+
+- year: 2023
+  title: Biomolecular condensate assembly of nArgBP2 tunes its functionality to manifest the structural plasticity of dendritic spines
+  authors: Eunji Cho, Sang-Eun Lee, Unghwi Lee, Yuna Goh, Seonyoung Jeong, Junyoung Choi, Won-Ki Jeong & Sunghoe Chang
+  venue: Experimental & Molecular Medicine
+  keywords:
+  - Bioinformatics
+  image: "/img/publications/2023-biomolecular-condensate-assembly-of-nargbp2-tunes.jpg"
+  links:
+  - name: Paper
+    url: https://www.nature.com/articles/s12276-022-00918-6
+
+- year: 2022
+  title: 'RAMP: response-aware multi-task learning with contrastive regularization for cancer drug response prediction'
+  authors: Kanggeun Lee, Dongbin Cho, Jinho Jang, Kang Choi, Hyoung-oh Jeong, Jiwon Seo, Won-Ki Jeong, Semin Lee
+  venue: Briefings in Bioinformatics
+  keywords:
+  - Deep Learning
+  - Bioinformatics
+  image: "/img/publications/2022-ramp-response-aware-multi-task-learning-with-contr.jpg"
+  links:
+  - name: Paper
+    url: https://academic.oup.com/bib/advance-article/doi/10.1093/bib/bbac504/6865135
+
+- year: 2022
+  title: Virtual Air Conditioner’s Airflow Simulation and Visualization in AR
+  authors: Joohwan Chae , Donghan Kim , Wooseok Jeong , Eunchan Jo , Won-Ki Jeong , JunYoung Choi , Seung-wook Kim , Myoung Gon Kim , Jae-Won Lee , Hyechan Lee , JungHyun Han
+  venue: 'VRST ''22: Proceedings of the 28th ACM Symposium on Virtual Reality Software and Technology'
+  keywords:
+  - VR/AR
+  image: "/img/publications/2022-virtual-air-conditioner-s-airflow-simulation-and-v.jpg"
+  links:
+  - name: Paper
+    url: https://dl.acm.org/doi/abs/10.1145/3562939.3565615
+
+- year: 2022
+  title: 'DXplorer: A Unified Visualization Framework for Interactive Dendritic Spine Analysis using 3D Morphological Features'
+  authors: JunYoung Choi; Sang-Eun Lee; YeIn Lee; Eunji Cho; Sunghoe Chang; Won-Ki Jeong
+  venue: IEEE Transactions on Visualization and Computer Graphics
+  keywords:
+  - Visual Analytics
+  - Biomedical Visualization
+  image: "/img/publications/2022-dxplorer-a-unified-visualization-framework-for-int.jpg"
+  links:
+  - name: Link
+    url: https://hvcl.korea.ac.kr/?page_id=4999
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/9555234
+  - name: Code
+    url: https://github.com/hvcl/SpineAnalysis_public
+  - name: Video
+    url: https://doi.org/10.1109/TVCG.2021.3116656/mm1
+
+- year: 2022
+  title: 'MitoVis: A Unified Visual Analytics System for End-to-End Neuronal Mitochondria Analysis'
+  authors: JunYoung Choi; Hyun-Jic Oh; Hakjun Lee; Suyeon Kim; Seok-Kyu Kwon; Won-Ki Jeong
+  venue: IEEE VIS Poster
+  keywords:
+  - Visual Analytics
+  - Biomedical Visualization
+  - Deep Learning
+  image: "/img/publications/2022-mitovis-a-unified-visual-analytics-system-for-end.jpg"
+  links:
+  - name: Site
+    url: https://sites.google.com/view/mitovis
+
+- year: 2022
+  title: 'Noise2Kernel: Adaptive Self-Supervised Blind Denoising Using a Dilated Convolutional Kernel Architecture'
+  authors: Kanggeun Lee and Won-Ki Jeong
+  venue: Sensors
+  keywords:
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2022-noise2kernel-adaptive-self-supervised-blind-denois.jpg"
+  links:
+  - name: Paper
+    url: https://www.mdpi.com/1424-8220/22/11/4255
+
+- year: 2022
+  title: 'HoloInset: 3D Biomedical Image Data Exploration through Augmented Hologram Insets'
+  authors: JunYoung Choi; HaeJin Jeong; Won-Ki Jeong
+  venue: 2022 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)
+  keywords:
+  - Biomedical Visualization
+  - VR/AR
+  image: "/img/publications/2022-holoinset-3d-biomedical-image-data-exploration-thr.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/9757540
+  - name: Video
+    url: https://www.youtube.com/watch?v=g1FrGxDQrAQ
+
+- year: 2022
+  title: 'MG-FIM: A Multi-GPU FIM using Adaptive Domain Decomposition'
+  authors: Sumin Hong, Ganghee Jang, and Won-Ki Jeong
+  venue: SIAM Journal on Scientific Computing
+  keywords:
+  - Parallel Computing/GPGPU
+  image: "/img/publications/2022-mg-fim-a-multi-gpu-fim-using-adaptive-domain-decom.jpg"
+  links:
+  - name: Paper
+    url: https://epubs.siam.org/doi/abs/10.1137/21M1414644
+
+- year: 2022
+  title: Scribble-supervised Cell Segmentation Using Multiscale Contrastive Regularization
+  authors: Hyun-Jic Oh; Kanggeun Lee; Won-Ki Jeong
+  venue: 2022 IEEE 19th International Symposium on Biomedical Imaging (ISBI)
+  keywords:
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2022-scribble-supervised-cell-segmentation-using-multis.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/9761608
+  - name: Code
+    url: https://github.com/hvcl/ScribbleCont
+
+- year: 2021
+  title: Neuron Tracing-and Deep Learning-guided Interactive Proofreading for Neuron Structure Segmentation
+  authors: JunYoung Choi and Won-Ki Jeong
+  venue: Journal of the Korea Computer Graphics Society
+  keywords:
+  - Biomedical Visualization
+  - Deep Learning
+  image: "/img/publications/2021-neuron-tracing-and-deep-learning-guided-interactiv.jpg"
+  links:
+  - name: Paper
+    url: https://doi.org/10.15701/kcgs.2021.27.4.1
+
+- year: 2021
+  title: 'ISCL: Interdependent Self-Cooperative Learning for Unpaired Image Denoising'
+  authors: Kanggeun Lee and Won-ki Jeong
+  venue: IEEE Transactions on Medical Imaging
+  keywords:
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2021-iscl-interdependent-self-cooperative-learning-for.jpg"
+  links:
+  - name: Link
+    url: https://ieeexplore.ieee.org/document/9478781
+  - name: Paper
+    url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9478781
+
+- year: 2021
+  title: Development and operation of a digital platform for sharing pathology image data
+  authors: Yunsook Kang, Yoo Jung Kim, Seongkeun Park, Gun Ro, Choyeon Hong, Hyungjoon Jang, Sungduk Cho, Won Jae Hong, Dong Un Kang, Jonghoon Chun, Kyoungbun Lee, Gyeong Hoon Kang, Kyoung Chul Moon, Gheeyoung Choe, Kyu Sang Lee, Jeong Hwan Park, Won-Ki Jeong, Se Young Chun, Peom Park & Jinwook Choi
+  venue: BMC Medical Informatics and Decision Making
+  keywords:
+  - Histopathology
+  image: "/img/publications/2021-development-and-operation-of-a-digital-platform-fo.jpg"
+  links:
+  - name: Paper
+    url: https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01466-1
+
+- year: 2021
+  title: 'ZeVis: A Visual Analytics System for Exploration of a Larval Zebrafish Brain in Serial-Section Electron Microscopy Images'
+  authors: Junyoung Choi, David Grant Colburn Hildebrand, Jungmin Moon, Tran Minh Quan, Tran Anh Tuan, Sungahn Ko, and Won-Ki Jeong
+  venue: IEEE Access
+  keywords:
+  - Visual Analytics
+  - Connectomics
+  image: "/img/publications/2021-zevis-a-visual-analytics-system-for-exploration-of.jpg"
+  links:
+  - name: Link
+    url: https://hvcl.korea.ac.kr/?page_id=5523
+  - name: Paper
+    url: https://ieeexplore.ieee.org/document/9440958
+  - name: Code
+    url: https://github.com/hvcl/ZeVisProject-public
+  - name: Video
+    url: https://ieeexplore.ieee.org/ielx7/6287639/9312710/9440958/graphical_abstract/access-gavideo-3084066.mp4
+
+- year: 2021
+  title: Quantitative three-dimensional image analysis of the superior canal after surgical plugging to treat superior semicircular canal dehiscence
+  authors: Sang-Yeon Lee, Yein Lee, JunYoung Choi, Yun Jung Bae, MinJu Kim, Jae-Jin Song, Byung Yoon Choi, Won-Ki Jeong & Ja-Won Koo
+  venue: Open Access
+  keywords:
+  - Biomedical Visualization
+  image: "/img/publications/2021-quantitative-three-dimensional-image-analysis-of-t.jpg"
+  links:
+  - name: Paper
+    url: https://www.nature.com/articles/s41598-021-95063-x
+
+- year: 2021
+  title: 'ColorRL: Reinforced Coloring for End-to-End Instance Segmentation'
+  authors: Tran Anh Tuan, Nguyen Tuan Khoa, Tran Minh Quan, Won-Ki Jeong
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  keywords:
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2021-colorrl-reinforced-coloring-for-end-to-end-instanc.jpg"
+  links:
+  - name: Paper
+    url: https://openaccess.thecvf.com/content/CVPR2021/html/Tuan_ColorRL_Reinforced_Coloring_for_End-to-End_Instance_Segmentation_CVPR_2021_paper.html
+
+- year: 2021
+  title: Improving the Accuracy of Intrahepatic Cholangiocarcinoma Subtype Classification by Hidden Class Detection via Label Smoothing
+  authors: Jing Wei Tan; Kanggeun Lee; Kyoungbun Lee; Won-Ki Jeong
+  venue: 2021 IEEE 18th International Symposium on Biomedical Imaging (podium presentation, ISBI 2021)
+  keywords:
+  - Histopathology
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2021-improving-the-accuracy-of-intrahepatic-cholangioca.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/9434095
+
+- year: 2021
+  title: 'DeepScribble: Interactive Pathology Image Segmentation Using Deep Neural Networks with Scribbles'
+  authors: Sungduk Cho; Hyungjoon Jang; Jing Wei Tan; Won-Ki Jeong
+  venue: 2021 IEEE 18th International Symposium on Biomedical Imaging (ISBI 2021)
+  keywords:
+  - Histopathology
+  - Deep Learning
+  image: "/img/publications/2021-deepscribble-interactive-pathology-image-segmentat.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/9434105
+
+- year: 2021
+  title: Neuron Segmentation using Incomplete and Noisy Labels via Adaptive Learning with Structure Priors
+  authors: Chanmin Park; Kanggeun Lee; Su Yeon Kim; Fatma Sema Canbakis Cecen; Seok-Kyu Kwon; Won-Ki Jeong
+  venue: 2021 IEEE 18th International Symposium on Biomedical Imaging (ISBI 2021)
+  keywords:
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2021-neuron-segmentation-using-incomplete-and-noisy-lab.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/9434102
+
+- year: 2021
+  title: 'DeepHCS++: Bright-field to fluorescence microscopy image conversion using multi-task learning with adversarial losses for label-free high-content screening'
+  authors: Gyuhyun Lee, Jeong-Woo Oh, Nam-Gu Her , Won-Ki Jeong
+  venue: Medical Image Analysis
+  keywords:
+  - Biomedical Imaging
+  - Deep Learning
+  image: "/img/publications/2021-deephcs-bright-field-to-fluorescence-microscopy-im.jpg"
+  links:
+  - name: Link
+    url: https://www.sciencedirect.com/science/article/pii/S1361841521000414
+  - name: Paper
+    url: https://www.sciencedirect.com/science/article/pii/S1361841521000414?dgcid=author&fbclid=IwAR3H9cm0-VP6LjXjFJ_hfvhLh_IkdKBouFvXojYpLHj6GWm5OcinFXXy5h0
+
+- year: 2020
+  title: Assessment of the Impact of Sand Mining on Bottom Morphology in the Mekong River in An Giang Province, Vietnam, Using a Hydro-Morphological Model with GPU Computing
+  authors: Tran Thi Kim, Nguyen Thi Mai Huong, Nguyen Dam Quoc Huy, Pham Anh Tai, Sumin Hong, Tran Minh Quan, Nguyen Thi Bay, Won-Ki Jeong and Nguyen Ky Phung
+  venue: Water
+  keywords:
+  - Parallel Computing/GPGPU
+  image: "/img/publications/2020-assessment-of-the-impact-of-sand-mining-on-bottom.jpg"
+  links:
+  - name: Paper
+    url: https://www.mdpi.com/2073-4441/12/10/2912
+
+- year: 2020
+  title: 'PAIP 2019: Liver Cancer Segmentation Challenge'
+  authors: Kim, Yoo Jung, Hyungjoon Jang, Kyoungbun Lee, Seongkeun Park, Sung-Gyu Min, Choyeon Hong, Jeong Hwan Park et al.
+  venue: Medical Image Analysis
+  keywords:
+  - Histopathology
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2020-paip-2019-liver-cancer-segmentation-challenge.jpg"
+  links:
+  - name: Link
+    url: https://doi.org/10.1016/j.media.2020.101854
+  - name: Paper
+    url: https://www.sciencedirect.com/science/article/pii/S1361841520302188?via%3Dihub
+
+- year: 2020
+  title: 'Scribble2Label: Scribble-Supervised Cell Segmentation via Self-Generating Pseudo-Labels with Consistency'
+  authors: Hyeonsoo Lee, and Won-Ki Jeong
+  venue: 'Medical Image Computing and Computer Assisted Intervention–MICCAI 2020: 23rd International Conference'
+  keywords:
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2020-scribble2label-scribble-supervised-cell-segmentati.jpg"
+  links:
+  - name: Link
+    url: https://doi.org/10.1007/978-3-030-59710-8_2
+  - name: Paper
+    url: https://arxiv.org/pdf/2006.12890.pdf
+
+- year: 2020
+  title: Distributed Interactive Visualization using GPU-Optimized Spark
+  authors: Sumin Hong, Junyoung Choi, and Won-Ki Jeong
+  venue: IEEE Transactions on Visualization and Computer Graphics
+  keywords:
+  - Parallel Computing/GPGPU
+  - Scientific Visualization
+  image: "/img/publications/2020-distributed-interactive-visualization-using-gpu-op.jpg"
+  links:
+  - name: Link
+    url: https://hvcl.korea.ac.kr/?p=1752
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/9079657
+
+- year: 2019
+  title: Removing Imaging Artifacts in Electron Microscopy using an Asymmetrically Cyclic Adversarial Network without Paired Training Data
+  authors: Tran Minh Quan; David Grant Colburn Hildebrand; Kanggeun Lee; Logan A. Thomas; Aaron T. Kuan; Wei-Chung Allen Lee; Won-Ki Jeong
+  venue: Proceedings of the IEEE International Conference on Computer Vision Workshops
+  keywords:
+  - Image Processing
+  - Deep Learning
+  image: "/img/publications/2019-removing-imaging-artifacts-in-electron-microscopy.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/9022346
+
+- year: 2019
+  title: 'CPEM: Accurate cancer type classification based on somatic alterations using an ensemble of a random forest and a deep neural network'
+  authors: Kanggeun Lee, Hyoung-oh Jeong, Semin Lee & Won-Ki Jeong
+  venue: Scientific Reports
+  keywords:
+  - Bioinformatics
+  - Deep Learning
+  image: "/img/publications/2019-cpem-accurate-cancer-type-classification-based-on.jpg"
+  links:
+  - name: Paper
+    url: https://www.nature.com/articles/s41598-019-53034-3
+
+- year: 2019
+  title: Interactive Dendritic Spine Analysis Based on 3D Morphological Features
+  authors: JunYoung Choi; Sang-Eun Lee; Eunji Cho; Yutaro Kashiwagi; Shigeo Okabe; Sunghoe Chang; Won-Ki Jeong
+  venue: IEEE VIS
+  keywords:
+  - Visual Analytics
+  image: "/img/publications/2019-interactive-dendritic-spine-analysis-based-on-3d-m.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/8933795
+
+- year: 2019
+  title: 'Gadget Arms: Interactive Data Visualization using Hand Gesture in Extended Reality'
+  authors: JunYoung Choi, HaeJin Jeong, Won-Ki Jeong
+  venue: Journal of the korea Computer Graphics Society
+  keywords:
+  - VR/AR
+  - Information Visualization
+  image: "/img/publications/2019-gadget-arms-interactive-data-visualization-using-h.jpg"
+  links:
+  - name: Paper
+    url: https://koreascience.kr/article/JAKO201917550768748.page
+
+- year: 2019
+  title: Frequency-splitting Dynamic MRI Reconstruction using Multi-scale 3D Convolutional Sparse Coding and Automatic Parameter Selection.
+  authors: Thanh Nguyen-Duc, Tran Minh Quan, Won-Ki Jeong
+  venue: Medical Image Analysis
+  keywords:
+  - Biomedical Imaging
+  image: "/img/publications/2019-frequency-splitting-dynamic-mri-reconstruction-usi.jpg"
+  links:
+  - name: Paper
+    url: https://www.sciencedirect.com/science/article/pii/S1361841519300155
+
+- year: 2019
+  title: Weakly Supervised Learning in Deformable EM Image Registration using Slice Interpolation
+  authors: Thanh Nguyen-Duc; Inwan Yoo; Logan Thomas; Aaron Kuan; Wei-chung Lee; Won-Ki Jeong
+  venue: 2019 IEEE 16th International Symposium Biomedical Imaging (ISBI 2019)
+  keywords:
+  - Biomedical Imaging
+  - Deep Learning
+  image: "/img/publications/2019-weakly-supervised-learning-in-deformable-em-image.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/8759290
+
+- year: 2019
+  title: 'DXR: A Toolkit for Building Immersive Data Visualizations'
+  authors: Ronell Sicat; Jiabao Li; Junyoung Choi; Maxime Cordeil; Won-Ki Jeong; Benjamin Bach; Hanspeter Pfister
+  venue: IEEE Transactions on Visualization & Computer Graphics
+  keywords:
+  - VR/AR
+  - Information Visualization
+  image: "/img/publications/2019-dxr-a-toolkit-for-building-immersive-data-visualiz.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/8440858
+
+- year: 2018
+  title: Compressed Sensing MRI Reconstruction using Generative Adversarial Networks with Cyclic Loss
+  authors: Tran Minh Quan; Thanh Nguyen-Duc; Won-Ki Jeong
+  venue: IEEE Transactions on Medical Imaging
+  keywords:
+  - Biomedical Imaging
+  image: "/img/publications/2018-compressed-sensing-mri-reconstruction-using-genera.jpg"
+  links:
+  - name: Link
+    url: http://archive.ismrm.org/2018/3370.html
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/8327637
+
+- year: 2018
+  title: Improvement Depth Perception of Volume Rendering using Virtual Reality
+  authors: JunYoung Choi, HaeJin Jeong, Won-ki Jeong
+  venue: Journal of the Korea Computer Graphics Society.
+  keywords:
+  - VR/AR
+  - Scientific Visualization
+  image: "/img/publications/2018-improvement-depth-perception-of-volume-rendering-u.jpg"
+  links:
+  - name: Link
+    url: https://koreascience.kr/article/JAKO201817840890541.page
+  - name: Paper
+    url: https://doi.org/10.15701/kcgs.2018.24.2.29
+
+- year: 2018
+  title: 'DeepHCS: Bright-Field to Fluorescence Microscopy Image Conversion Using Deep Learning for Label-Free High-Content Screening'
+  authors: Gyuhyun Lee, Jeong-Woo Oh, Mi-Sun Kang, Nam-Gu Her, Myoung-Hee Kim & Won-Ki Jeong
+  venue: Medical Image Computing and Computer Assisted Intervention – MICCAI 2018
+  keywords:
+  - Biomedical Imaging
+  - Deep Learning
+  image: "/img/publications/2018-deephcs-bright-field-to-fluorescence-microscopy-im.jpg"
+  links:
+  - name: Paper
+    url: https://link.springer.com/chapter/10.1007/978-3-030-00934-2_38
+
+- year: 2018
+  title: Compressed Sensing MRI Reconstruction Using a Generative Adversarial Network With a Cyclic Loss
+  authors: Tran Minh Quan; Thanh Nguyen-Duc; Won-Ki Jeong
+  venue: IEEE Transactions on Medical Imaging
+  keywords:
+  - Biomedical Imaging
+  image: "/img/publications/2018-compressed-sensing-mri-reconstruction-using-a-gene.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/8327637
+
+- year: 2018
+  title: Compressed sensing dynamic MRI reconstruction using multi-scale 3D convolutional sparse coding with elastic net regularization
+  authors: Thanh Nguyen-Duc; Won-Ki Jeong
+  venue: 2018 IEEE 15th International Symposium on Biomedical Imaging (ISBI 2018)
+  keywords:
+  - Biomedical Imaging
+  image: "/img/publications/2018-compressed-sensing-dynamic-mri-reconstruction-usin.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/8363586
+
+- year: 2017
+  title: Probabilistic Volume Rendering using Hierarchical 3D Convolutional Sparse Coding
+  authors: JunYoung Choi, Tran Minh Quan, Haejin Jeong, Won-Ki Jeong
+  venue: the Korea Computer Graphics Society
+  keywords:
+  - Scientific Visualization
+  image: "/img/publications/2017-probabilistic-volume-rendering-using-hierarchical.jpg"
+  links:
+  - name: Link
+    url: https://hvcl.korea.ac.kr/?page_id=4986
+
+- year: 2017
+  title: 'ssEMnet: Serial-Section Electron Microscopy Image Registration Using a Spatial Transformer Network with Learned Features'
+  authors: Inwan Yoo, David G. C. Hildebrand, Willie F. Tobin, Wei-Chung Allen Lee & Won-Ki Jeong
+  venue: 'Deep Learning in Medical Image Analysis and Multimodal Learning for Clinical Decision Support: Third International Workshop, DLMIA 2017, and 7th International Workshop, ML-CDS 2017, Held in Conjunction with MICCAI 2017'
+  keywords:
+  - Biomedical Imaging
+  - Deep Learning
+  image: "/img/publications/2017-ssemnet-serial-section-electron-microscopy-image-r.jpg"
+  links:
+  - name: Paper
+    url: https://link.springer.com/chapter/10.1007/978-3-319-67558-9_29
+
+- year: 2017
+  title: t-SNE based Clustering Analysis for Drug Response Measurement of Glioblastoma
+  authors: Sungmin Lee, Minsuk Choi, Jangho Lee, GyuHyun Lee, Won-Ki Jeong, Sungroh Yoon
+  venue: the Korea Computer Graphics Society
+  keywords:
+  - Bioinformatics
+  image: "/img/publications/2017-t-sne-based-clustering-analysis-for-drug-response.jpg"
+  links:
+  - name: Link
+    url: https://www.dbpia.co.kr/pdf/pdfView?nodeId=NODE07207358
+  - name: Paper
+    url: https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE07207358&googleIPSandBox=false&mark=0&useDate=&ipRange=false&accessgl=Y&language=ko_KR&hasTopBanner=true
+
+- year: 2017
+  title: An Intelligent System Approach for Robust Volume Rendering using Hierarchical 3D Convolutional Sparse Coding
+  authors: Tran Minh Quan; Junyoung Choi; Haejin Jeong; Won-Ki Jeong
+  venue: IEEE Transactions on Visualization and Computer Graphics (IEEE VIS 2017)
+  keywords:
+  - Scientific Visualization
+  image: "/img/publications/2017-an-intelligent-system-approach-for-robust-volume-r.jpg"
+  links:
+  - name: Link
+    url: https://hvcl.korea.ac.kr/?page_id=4986
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/8019819
+  - name: Video
+    url: https://player.vimeo.com/video/230835524
+
+- year: 2017
+  title: GPU in-memory processing using Spark for iterative computation
+  authors: Sumin Hong; Woohyuk Choi; Won-Ki Jeong
+  venue: 2017 17th IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGRID)
+  keywords:
+  - Parallel Computing/GPGPU
+  image: "/img/publications/2017-gpu-in-memory-processing-using-spark-for-iterative.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/7973686
+
+- year: 2017
+  title: Whole-brain serial-section electron microscopy in larval zebrafish
+  authors: David Grant Colburn Hildebrand, Marcelo Cicconet, Russel Miguel Torres, Woohyuk Choi, Tran Minh Quan, Jungmin Moon, Arthur Willis Wetzel, Andrew Scott Champion, Brett Jesse Graham, Owen Randlett, George Scott Plummer, Ruben Portugues, Isaac Henry Bianco, Stephan Saalfeld, Alexander David Baden, Kunal Lillaney, Randal Burns, Joshua Tzvi Vogelstein, Alexander Franz Schier, Wei-Chung Allen Lee, Won-Ki Jeong, Jeff William Lichtman & Florian Engert
+  venue: Nature
+  keywords:
+  - Connectomics
+  image: "/img/publications/2017-whole-brain-serial-section-electron-microscopy-in.jpg"
+  links:
+  - name: Paper
+    url: https://www.nature.com/articles/nature22356
+
+- year: 2017
+  title: A Group-Ordered Fast Iterative Method for Eikonal Equations
+  authors: Sumin Hong; Won-Ki Jeong
+  venue: IEEE Transactions on Parallel and Distributed Systems
+  keywords:
+  - Parallel Computing/GPGPU
+  image: "/img/publications/2017-a-group-ordered-fast-iterative-method-for-eikonal.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/7469401
+
+- year: 2016
+  title: 'Vispark: GPU-Accelerated Distributed Visual Computing Using Spark'
+  authors: Woohyuk Choi, Sumin Hong, and Won-Ki Jeong
+  venue: SIAM Journal on Scientific Computing
+  keywords:
+  - Parallel Computing/GPGPU
+  image: "/img/publications/2016-vispark-gpu-accelerated-distributed-visual-computi.jpg"
+  links:
+  - name: Paper
+    url: https://epubs.siam.org/doi/abs/10.1137/15M1026407
+
+- year: 2016
+  title: 명시야 현미경 영상에서의 세포 분할을위한 이중 사전 학습 기법
+  authors: Gyuhyun Lee, Tran Minh Quan, Won-Ki Jeong
+  keywords:
+  - Image Processing
+  image: "/img/publications/2016-.jpg"
+  links:
+  - name: Link
+    url: https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE06749184&mark=0&useDate=&ipRange=N&accessgl=Y&language=ko_KR&hasTopBanner=true
+  - name: Paper
+    url: https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE06749184&googleIPSandBox=false&mark=0&useDate=&ipRange=false&accessgl=Y&language=ko_KR&hasTopBanner=true
+
+- year: 2016
+  title: Compressed Sensing Dynamic MRI Reconstruction Using GPU-accelerated 3D Convolutional Sparse Coding
+  authors: Tran Minh Quan & Won-Ki Jeong
+  venue: Medical Image Computing and Computer-Assisted Intervention - MICCAI 2016
+  keywords:
+  - Biomedical Imaging
+  image: "/img/publications/2016-compressed-sensing-dynamic-mri-reconstruction-usin.jpg"
+  links:
+  - name: Paper
+    url: https://link.springer.com/chapter/10.1007/978-3-319-46726-9_56
+
+- year: 2016
+  title: A Multi-GPU Fast Iterative Method for Eikonal Equations Using On-the-fly Adaptive Domain Decomposition.
+  authors: Sumin Hong, Won-Ki Jeong
+  venue: ICCS 2016. The International Conference on Computational Science
+  keywords:
+  - Parallel Computing/GPGPU
+  image: "/img/publications/2016-a-multi-gpu-fast-iterative-method-for-eikonal-equa.jpg"
+  links:
+  - name: Paper
+    url: https://www.sciencedirect.com/science/article/pii/S1877050916306676
+
+- year: 2016
+  title: A Fast Discrete Wavelet Transform Using Hybrid Parallelism on GPUs
+  authors: Tran Minh Quan; Won-Ki Jeong
+  venue: IEEE Transactions on Parallel and Distributed Systems
+  keywords:
+  - Parallel Computing/GPGPU
+  image: "/img/publications/2016-a-fast-discrete-wavelet-transform-using-hybrid-par.jpg"
+  links:
+  - name: Link
+    url: https://www.sciencedirect.com/science/article/pii/S1877050916306676
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/7422119
+
+- year: 2016
+  title: Compressed sensing reconstruction of dynamic contrast enhanced MRI using GPU-accelerated convolutional sparse coding
+  authors: Tran Minh Quan; Won-Ki Jeong
+  venue: 2016 IEEE 13th International Symposium on Biomedical Imaging (ISBI)
+  keywords:
+  - Biomedical Imaging
+  image: "/img/publications/2016-compressed-sensing-reconstruction-of-dynamic-contr.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/7493321
+
+- year: 2015
+  title: Exploiting Massive Parallelism for Indexing Multi-Dimensional Datasets on the GPU
+  authors: Jinwoong Kim; Won-Ki Jeong; Beomseok Nam
+  venue: IEEE Transactions on Parallel and Distributed Systems
+  keywords:
+  - Parallel Computing/GPGPU
+  image: "/img/publications/2015-exploiting-massive-parallelism-for-indexing-multi.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/6876171
+
+- year: 2015
+  title: Multi-GPU Reconstruction of Dynamic Compressed Sensing MRI
+  authors: Tran Minh Quan, Sohyun Han, Hyungjoon Cho & Won-Ki Jeong
+  venue: Medical Image Computing and Computer-Assisted Intervention – MICCAI 2015
+  keywords:
+  - Parallel Computing/GPGPU
+  - Biomedical Imaging
+  image: "/img/publications/2015-multi-gpu-reconstruction-of-dynamic-compressed-sen.jpg"
+  links:
+  - name: Paper
+    url: https://link.springer.com/chapter/10.1007/978-3-319-24574-4_58
+
+- year: 2014
+  title: 'Vivaldi: A Domain-Specific Language for Volume Processing and Visualization on Distributed Heterogeneous Systems'
+  authors: Hyungsuk Choi; Woohyuk Choi; Tran Minh Quan; David G. C. Hildebrand; Hanspeter Pfister; Won-Ki Jeong
+  venue: IEEE Transactions on Visualization and Computer Graphics
+  keywords:
+  - Parallel Computing/GPGPU
+  image: "/img/publications/2014-vivaldi-a-domain-specific-language-for-volume-proc.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/6875916/
+
+- year: 2014
+  title: A Fast Mixed-Band Lifting Wavelet Transform on the GPU
+  authors: Tran Minh Quan; Won-Ki Jeong
+  venue: 2014 IEEE International Conference on Image Processing (ICIP)
+  keywords:
+  - Parallel Computing/GPGPU
+  image: "/img/publications/2014-a-fast-mixed-band-lifting-wavelet-transform-on-the.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/7025247
+
+- year: 2013
+  title: 'Exploring the Connectome: Petascale Volume Visualization of Microscopy Data Streams'
+  authors: Johanna Beyer; Markus Hadwiger; Ali Al-Awami; Won-Ki Jeong; Narayanan Kasthuri; Jeff W. Lichtman; Hanspeter Pfister
+  venue: IEEE Computer Graphics and Applications
+  keywords:
+  - Connectomics
+  - Scientific Visualization
+  image: "/img/publications/2013-exploring-the-connectome-petascale-volume-visualiz.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/6562713
+
+- year: 2013
+  title: A Collaborative Digital Pathology System for Multi-Touch Mobile and Desktop Computing Platforms
+  authors: W. Jeong, J. Schneider, A. Hansen, M. Lee, S. G. Turney, B. E. Faulkner-Jones, J. L. Hecht, R. Najarian, E. Yee, J. W. Lichtman, H. Pfister
+  venue: Computer Graphics Forum
+  keywords:
+  - Histopathology
+  - Scientific Visualization
+  image: "/img/publications/2013-a-collaborative-digital-pathology-system-for-multi.jpg"
+  links:
+  - name: Paper
+    url: https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.12137
+
+- year: 2012
+  title: Interactive Volume Exploration of Petascale Microscopy Data Streams Using a Visualization-Driven Virtual Memory Approach
+  authors: Markus Hadwiger; Johanna Beyer; Won-Ki Jeong; Hanspeter Pfister
+  venue: IEEE Transactions on Visualization and Computer Graphics
+  keywords:
+  - Scientific Visualization
+  image: "/img/publications/2012-interactive-volume-exploration-of-petascale-micros.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/6327233
+
+- year: 2011
+  title: A Fast Iterative Method for Solving the Eikonal Equation on Triangulated Surfaces
+  authors: Zhisong Fu, Won-Ki Jeong, Yongsheng Pan, Robert M. Kirby, and Ross T. Whitaker
+  venue: SIAM Journal on Scientific Computing
+  keywords:
+  - Parallel Computing/GPGPU
+  image: "/img/publications/2011-a-fast-iterative-method-for-solving-the-eikonal-eq.jpg"
+  links:
+  - name: Paper
+    url: https://epubs.siam.org/doi/abs/10.1137/100788951
+
+- year: 2011
+  title: 'Markov surfaces: A probabilistic framework for user-assisted three-dimensional image segmentation'
+  authors: Yongsheng Pan, Won-Ki Jeong, Ross Whitaker
+  venue: Computer Vision and Image Understanding
+  keywords:
+  - Image Processing
+  image: "/img/publications/2011-markov-surfaces-a-probabilistic-framework-for-user.jpg"
+  links:
+  - name: Paper
+    url: https://www.sciencedirect.com/science/article/pii/S1077314211001408
+
+- year: 2011
+  title: Display-aware Image Editing
+  authors: Won-Ki Jeong; Micah K. Johnson; Insu Yu; Jan Kautz; Hanspeter Pfister; Sylvain Paris
+  venue: 2011 IEEE International Conference on Computational Photography (ICCP)
+  keywords:
+  - Image Processing
+  image: "/img/publications/2011-display-aware-image-editing.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/5753125
+
+- year: 2011
+  title: Neural process reconstruction from sparse user scribbles
+  authors: Mike Roberts, Won-Ki Jeong, Amelio Vázquez-Reina, Markus Unger, Horst Bischof, Jeff Lichtman & Hanspeter Pfister
+  venue: Medical Image Computing and Computer-Assisted Intervention – MICCAI 2011
+  keywords:
+  - Image Processing
+  image: "/img/publications/2011-neural-process-reconstruction-from-sparse-user-scr.jpg"
+  links:
+  - name: Paper
+    url: https://link.springer.com/chapter/10.1007/978-3-642-23623-5_78
+
+- year: 2010
+  title: Interactive Histology of Large-Scale Biomedical Image Stacks
+  authors: Won-Ki Jeong; Jens Schneider; Stephen Turney; Beverly E Faulkner-Jones; Dominik Meyer; Rudiger Westermann; R. Clay Reid; Jeff Lichtman, Hanspeter Pfister
+  venue: IEEE Transactions on Visualization and Computer Graphics
+  archive: Journal Papers
+  image: "/img/publications/2010-interactive-histology-of-large-scale-biomedical-im.jpg"
+  links:
+  - name: Link
+    url: https://ieeexplore.ieee.org/document/5613479
+  - name: Paper
+    url: http://dx.doi.org/10.1109/TVCG.2010.168
+
+- year: 2010
+  title: 'Ssecrett and NeuroTrace: Interactive Visualization and Analysis Tools for Large-Scale Neuroscience Data Sets'
+  authors: Won-Ki Jeong; Johanna Beyer; Markus Hadwiger; Rusty Blue; Charles Law; Amelio Vázquez-Reina; R. Clay Reid; Jeff Lichtman; Hanspeter Pfister
+  venue: IEEE Computer Graphics and Applications
+  archive: Journal Papers
+  image: "/img/publications/2010-ssecrett-and-neurotrace-interactive-visualization.jpg"
+  links:
+  - name: Paper
+    url: http://dx.doi.org/10.1109/MCG.2010.56
+
+- year: 2009
+  title: Scalable and Interactive Segmentation and Visualization of Neural Processes in EM Datasets
+  authors: Won-Ki Jeong; Johanna Beyer; Markus Hadwiger; Amelio Vazquez; Hanspeter Pfister; Ross T. Whitaker
+  venue: IEEE Transactions on Visualization and Computer Graphics
+  archive: Journal Papers
+  image: "/img/publications/2009-scalable-and-interactive-segmentation-and-visualiz.jpg"
+  links:
+  - name: Paper
+    url: http://dx.doi.org/10.1109/TVCG.2009.178
+
+- year: 2009
+  title: Curvature-based anisotropic geodesic distance computation for parametric and implicit surfaces
+  authors: Joon-Kyung Seong, Won-Ki Jeong & Elaine Cohen
+  venue: The Visual Computer
+  archive: Journal Papers
+  image: "/img/publications/2009-curvature-based-anisotropic-geodesic-distance-comp.jpg"
+  links:
+  - name: Paper
+    url: http://link.springer.com/article/10.1007/s00371-009-0362-0
+
+- year: 2008
+  title: A Fast Iterative Method for Eikonal Equations
+  authors: Won-Ki Jeong and Ross T. Whitaker
+  venue: SIAM Journal on Scientific Computing
+  archive: Journal Papers
+  image: "/img/publications/2008-a-fast-iterative-method-for-eikonal-equations.jpg"
+  links:
+  - name: Paper
+    url: http://dx.doi.org/10.1137/060670298
+
+- year: 2007
+  title: Interactive Visualization of Volumetric White Matter Connectivity in DT-MRI Using a Parallel-Hardware Hamilton-Jacobi Solver
+  authors: Won-Ki Jeong; P. Thomas Fletcher; Ran Tao; Ross Whitaker
+  venue: IEEE Transactions on Visualization and Computer Graphics
+  archive: Journal Papers
+  image: "/img/publications/2007-interactive-visualization-of-volumetric-white-matt.jpg"
+  links:
+  - name: Paper
+    url: http://dx.doi.org/10.1109/TVCG.2007.70571
+
+- year: 2007
+  title: Direct Reconstruction of a Displaced Subdivision Surface from Unorganized Points
+  authors: Won-Ki Jeong and Chang-Hun Kim
+  venue: Graphical Models
+  archive: Journal Papers
+  image: "/img/publications/2007-direct-reconstruction-of-a-displaced-subdivision-s.jpg"
+  links:
+  - name: Paper
+    url: http://www.sciencedirect.com/science/article/pii/S1524070302905722
+
+- year: 2009
+  title: 'Markov Surfaces: A Probabilistic Framework for User-Assisted Three-Dimensional Image Segmentation'
+  authors: Pan, Yongsheng and Jeong, Won-Ki and Whitaker, Ross T.
+  venue: Probabilistic Models For Medical Image Analysis (MICCAI'09)
+  archive: Peer Reviewed Conference Papers
+  image: "/img/publications/2009-markov-surfaces-a-probabilistic-framework-for-user.jpg"
+  links:
+  - name: Paper
+    url: https://backend.orbit.dtu.dk/ws/portalfiles/portal/60117884/Probabilistic_Models_For_Medical_Image_Analysis.pdf#page=64
+
+- year: 2008
+  title: Anisotropic geodesic distance computation for parametric surfaces
+  authors: Seong, Joon-Kyung and Jeong, Won-Ki and Cohen, Elaine
+  venue: IEEE International Conference on Shape Modeling and Applications (SMI)
+  archive: Peer Reviewed Conference Papers
+  image: "/img/publications/2008-anisotropic-geodesic-distance-computation-for-para.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/4547968
+
+- year: 2007
+  title: A volumetric approach to quantifying region-to-region white matter connectivity in diffusion tensor MRI
+  authors: Fletcher, P. Thomas and Tao, Ran and Jeong, Won-Ki and Whitaker, Ross T.
+  venue: Proceedings of the 20th international conference on Information processing in medical imaging (IPMI'07)
+  archive: Peer Reviewed Conference Papers
+  image: "/img/publications/2007-a-volumetric-approach-to-quantifying-region-to-reg.jpg"
+  links:
+  - name: Paper
+    url: http://dl.acm.org/citation.cfm?id=1770424.1770457
+
+- year: 2006
+  title: Interactive 3D seismic fault detection on the Graphics Hardware
+  authors: Jeong, Won-Ki and Whitaker, Ross and Dobin, Mark
+  venue: Proceedings of International Workshop on Volume Graphics
+  archive: Peer Reviewed Conference Papers
+  image: "/img/publications/2006-interactive-3d-seismic-fault-detection-on-the-grap.jpg"
+  links:
+  - name: Link
+    url: https://diglib.eg.org/handle/10.2312/VG.VG06.111-118
+  - name: Paper
+    url: https://diglib.eg.org/xmlui/bitstream/handle/10.2312/VG.VG06.111-118/111-118.pdf?sequence=1
+
+- year: 2005
+  title: Surface Reconstruction Based on Neural Meshes
+  authors: Ivrissimtzis, Ioannis and Jeong, Won-Ki and Whitaker, Ross and Dobin, Mark
+  venue: Proceedings of Mathematical Methods for Curves and Surfaces
+  archive: Peer Reviewed Conference Papers
+  image: "/img/publications/2005-surface-reconstruction-based-on-neural-meshes.jpg"
+  links:
+  - name: Paper
+    url: http://cg.postech.ac.kr/papers/Surface-reconstruction-based-on-neural-meshes.pdf
+
+- year: 2004
+  title: Neural Mesh Ensembles
+  authors: Ivrissimtzis, Ioannis and Lee, Yunjin and Lee, Seungyong and Jeong, Won-Ki and Seidel, Hans-Peter
+  venue: Proceedings of the 3D Data Processing, Visualization, and Transmission, 2nd International Symposium (3DPVT'04)
+  archive: Peer Reviewed Conference Papers
+  image: "/img/publications/2004-neural-mesh-ensembles.jpg"
+  links:
+  - name: Paper
+    url: http://dx.doi.org/10.1109/3DPVT.2004.87
+
+- year: 2003
+  title: 'Neural Meshes: Statistical Learning Based on Normals'
+  authors: Jeong, Won-Ki and Ivrissimtzis, Ioannis and Seidel, Hans-Peter
+  venue: Proceedings of the 11th Pacific Conference on Computer Graphics and Applications (PG'03)
+  archive: Peer Reviewed Conference Papers
+  image: "/img/publications/2003-neural-meshes-statistical-learning-based-on-normal.jpg"
+  links:
+  - name: Paper
+    url: http://dl.acm.org/citation.cfm?id=946250.946985
+
+- year: 2003
+  title: Using growing cell structures for surface reconstruction
+  authors: Ivrissimtzis, Ioannis and Jeong, Won-Ki and Seidel, Hans-Peter
+  venue: Shape Modeling International
+  archive: Peer Reviewed Conference Papers
+  image: "/img/publications/2003-using-growing-cell-structures-for-surface-reconstr.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/1199604
+
+- year: 2002
+  title: Subdivision surface simplification
+  authors: Jeong, Won-Ki and Kahler, Kolja and Seidel, Hans-Peter
+  venue: 10th Pacific Conference on Computer Graphics and Applications
+  archive: Peer Reviewed Conference Papers
+  image: "/img/publications/2002-subdivision-surface-simplification.jpg"
+  links:
+  - name: Paper
+    url: https://ieeexplore.ieee.org/abstract/document/1167907
+
+- year: 2002
+  title: Automatic Generation of Subdivision Surface Head Models from Point Cloud Data
+  authors: Jeong, Won-Ki and Kahler, Kolja and Haber, Jörg and Seidel, Hans-peter
+  venue: In Graphics Interface 2002 Conf. Proc
+  archive: Peer Reviewed Conference Papers
+  image: "/img/publications/2002-automatic-generation-of-subdivision-surface-head-m.jpg"
+  links:
+  - name: Paper
+    url: https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=eb6ead013ff72299f36cfd2211f5e66b8b32e3f7
+
+- year: 2001
+  title: Direct reconstruction of displaced subdivision surface from unorganized points
+  authors: Jeong, Won-Ki and Kim, Chang-Hun
+  venue: Ninth Pacific Conference on Computer Graphics and Applications
+  archive: Peer Reviewed Conference Papers
+  image: "/img/publications/2001-direct-reconstruction-of-displaced-subdivision-sur.jpg"
+  links:
+  - name: Paper
+    url: https://www.sciencedirect.com/science/article/pii/S1524070302905722
+
+- year: 2011
+  title: 'Chapter 46: Medical Image Processing using {GPU}-Accelerated ITK image filters'
+  authors: Jeong, Won-Ki and Pfister, Hanspeter and Fatica, Massimiliano
+  venue: NVIDIA GPU Computing Gems Emerald Edition
+  archive: Book Chapters
+  image: "/img/publications/2011-chapter-46-medical-image-processing-using-gpu-acce.jpg"
+  links:
+  - name: Book Chapter
+    url: https://www.sciencedirect.com/science/article/pii/B9780123849885000462
+
+- year: 2011
+  title: 'Chapter49: GPU-accelerated Brain Connectivity Reconstruction and Visualization in Large-Scale Electron Micrographs'
+  authors: Jeong, Won-Ki and Pfister, Hanspeter and Beyer, Johanna and Hadwiger, Markus
+  venue: NVIDIA GPU Computing Gems Emerald Edition
+  archive: Book Chapters
+  image: "/img/publications/2011-chapter49-gpu-accelerated-brain-connectivity-recon.jpg"
+  links:
+  - name: Book Chapter
+    url: https://www.sciencedirect.com/science/article/pii/B9780123849885000498
+
+- year: 2009
+  title: Fast Iterative Method For Processing Hamilton-Jacobi Equations
+  authors: Jeong, Won-Ki and Whitaker, Ross T.
+  archive: Patents
+  image: "/img/publications/2009-fast-iterative-method-for-processing-hamilton-jaco.jpg"
+  links:
+  - name: Patent
+    url: http://www.patentlens.net/patentlens/patent/WO_2009_059045_A2/en/

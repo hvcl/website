@@ -1,6 +1,6 @@
 {% assign p = include.person %}
 <div class="member-card">
-  <img class="member-photo" src="{{ p.photo | default: '/img/anonymous.jpg' | relative_url }}" alt="{{ p.name }}" loading="lazy">
+  {% if p.photo %}<img class="member-photo" src="{{ p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy">{% else %}<div class="member-photo member-photo-empty" aria-hidden="true"><i class="fa-solid fa-user"></i></div>{% endif %}
   <h3 class="member-name">{% if p.homepage %}<a href="{{ p.homepage }}" target="_blank" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
   {% if p.role %}<p class="member-role">{{ p.role }}</p>{% endif %}
   {% if p.email %}<p class="member-email"><i class="fa-solid fa-envelope"></i> <a href="mailto:{{ p.email }}">{{ p.email }}</a></p>{% endif %}

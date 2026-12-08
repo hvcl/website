@@ -21,7 +21,7 @@ permalink: /news/
   <div class="fb-grid">
     {% for post in site.data.facebook %}
     <div class="fb-card">
-      <div class="fb-post" data-href="{{ post.url }}" data-show-text="true"></div>
+      <div class="fb-post" data-href="{{ post.url }}" data-show-text="true" data-lazy="true"></div>
     </div>
     {% endfor %}
   </div>
@@ -50,6 +50,16 @@ permalink: /news/
       var w = Math.max(350, Math.min(750, Math.floor(card.clientWidth)));
       card.querySelector('.fb-post').setAttribute('data-width', w);
     });
+
+    // Keep the grey placeholder on each card until its post's iframe has loaded.
+    var grid = document.querySelector('.fb-grid');
+    new MutationObserver(function () {
+      grid.querySelectorAll('.fb-card:not(.is-loaded) iframe:not([data-watched])').forEach(function (f) {
+        f.setAttribute('data-watched', '');
+        f.addEventListener('load', function () { f.closest('.fb-card').classList.add('is-loaded'); });
+      });
+    }).observe(grid, { childList: true, subtree: true });
+
     var s = document.createElement('script');
     s.async = true; s.defer = true; s.crossOrigin = 'anonymous';
     s.src = 'https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v27.0';

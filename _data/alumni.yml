@@ -1,0 +1,264 @@
+# Alumni page. Same fields as members.yml (shown with the same card).
+# group: Visiting Professor | Alumni  (shown in this order, then file order)
+# photo: /img/members/alumni/name.jpg (square, ~400x400). Omit for placeholder.
+# Optional links: homepage (name links here too), scholar, cv, github, linkedin, page
+
+# ---------- Visiting Professor ----------
+- name: Kyoungbun Lee
+  group: Visiting Professor
+  photo: /img/members/alumni/kyoungbun-lee.jpg
+  role: MD, Department of Pathology, Seoul National University Hospital
+  email: kblee@snuh.org
+  topic: Digital pathology, computer-aided diagnosis
+
+# ---------- Alumni ----------
+- name: Minmo Koo
+  group: Alumni
+  photo: /img/members/alumni/minmo-koo.jpg
+  role: Intern
+  email: firefox.koo@gmail.com
+  topic: Biomedical Image Processing Using Deep Learning
+
+- name: GaYeon Koh
+  group: Alumni
+  photo: /img/members/alumni/gayeon-koh.jpg
+  role: Master
+  email: gayeonkoh@korea.ac.kr
+  topic: Image Processing and Classification Using Deep Learning
+
+- name: Donghwan Seo
+  group: Alumni
+  photo: /img/members/alumni/donghwan-seo.jpg
+  role: Intern
+  email: skjs002@korea.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning, Computer Vision
+
+- name: Douyoung Kwon
+  group: Alumni
+  photo: /img/members/alumni/douyoung-kwon.jpg
+  role: Intern
+  email: douyoung@korea.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning
+
+- name: Jing Wei Tan
+  group: Alumni
+  photo: /img/members/alumni/jing-wei-tan.jpg
+  role: PhD
+  email: jingwei_92@korea.ac.kr
+  topic: Biomedical Image Processing and Classification Using Deep Learning
+
+- name: Kyung Ryun Lee
+  group: Alumni
+  photo: /img/members/alumni/kyung-ryun-lee.jpg
+  role: Master
+  email: krlee0000@korea.ac.kr
+  topic: Image Processing on Biomedical Images
+
+- name: SeungKyu Kim
+  group: Alumni
+  photo: /img/members/alumni/seungkyu-kim.jpg
+  role: Master
+  email: ksk8804@korea.ac.kr
+  topic: Biomedical Imaging
+
+- name: SangUk Park
+  group: Alumni
+  photo: /img/members/alumni/sanguk-park.jpg
+  role: Intern
+  email: park041465@korea.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning
+
+- name: Jaeyoung Heo
+  group: Alumni
+  photo: /img/members/alumni/jaeyoung-heo.jpg
+  role: Master
+  email: gjwodud1998@korea.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning
+
+- name: Byungju Chae
+  group: Alumni
+  photo: /img/members/alumni/byungju-chae.jpg
+  role: Master
+  email: bjchae9627@korea.ac.kr
+  topic: Image Reconstruction on Biomedical Images
+
+- name: Hakjun Lee
+  group: Alumni
+  photo: /img/members/alumni/hakjun-lee.jpg
+  role: Master
+  email: hjlee0413@korea.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning
+
+- name: JunYoung Choi
+  group: Alumni
+  photo: /img/members/alumni/junyoung-choi.jpg
+  role: MS-PhD / Postdoc
+  email: juny0603@gmail.com
+  topic: Visualization, Virtual/Augmented Reality, Machine Learning
+  homepage: https://sites.google.com/view/jychoi/
+
+- name: Seonghui Min
+  group: Alumni
+  photo: /img/members/alumni/seonghui-min.jpg
+  role: Master
+  email: qhrh01@korea.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning
+
+- name: Kanggeun Lee
+  group: Alumni
+  photo: /img/members/alumni/kanggeun-lee.jpg
+  role: MS-PhD / Research Professor
+  email: leekanggeun@gmail.com
+  topic: Image processing on biomedical images
+  cv: https://sites.google.com/view/king-carrot
+
+- name: YaeIn Lee
+  group: Alumni
+  photo: /img/members/alumni/yaein-lee.jpg
+  role: Master
+  email: yaeti1086@unist.ac.kr
+  topic: Graphics, Biomedical Image Processing
+
+- name: SeonHo Lee
+  group: Alumni
+  photo: /img/members/alumni/seonho-lee.jpg
+  role: Intern (2022)
+  email: glanceyes@naver.com
+  topic: Deep Learning Engineer, Backend Developer
+
+- name: YooMin Kang
+  group: Alumni
+  photo: /img/members/alumni/yoomin-kang.jpg
+  role: Intern (2022)
+  email: mintway0341@korea.ac.kr
+  topic: UI/UX Designer, Frontend Developer
+
+- name: Ganghee Jang
+  group: Alumni
+  photo: /img/members/alumni/ganghee-jang.jpg
+  role: Postdoc (2021 – 2022)
+  topic: Reinforcement Learning
+
+- name: Sungduk Cho
+  group: Alumni
+  photo: /img/members/alumni/sungduk-cho.jpg
+  role: Master (2020.03 – 2022.02)
+  email: castleduck@korea.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning
+  homepage: https://sites.google.com/view/castleduck
+
+- name: Gyuhyun Lee
+  group: Alumni
+  photo: /img/members/alumni/gyuhyun-lee.jpg
+  role: MS-PhD (2014.03 – 2021.02)
+  email: ghlee@unist.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning, Machine Learning
+
+- name: Hyungjoon Jang
+  group: Alumni
+  photo: /img/members/alumni/hyungjoon-jang.jpg
+  role: Master (2019.03 – 2021.02)
+  email: jhj0110@unist.ac.kr
+  topic: Biomedical Image Processing Using Deep Learning, Machine Learning
+
+- name: Nguyen Tuan Khoa
+  group: Alumni
+  photo: /img/members/alumni/nguyen-tuan-khoa.jpg
+  role: Master (2019.03 – 2021.02)
+  email: tuankhoanguyen94@gmail.com
+  topic: Image processing, Machine Learning
+
+- name: Hyeonsoo Lee
+  group: Alumni
+  photo: /img/members/alumni/hyeonsoo-lee.jpg
+  role: Master (2019.03 – 2021.02)
+  email: hslee1@unist.ac.kr
+  topic: Biomedical Image Processing and Classification Using Deep Learning
+
+- name: ChanMin Park
+  group: Alumni
+  photo: /img/members/alumni/chanmin-park.jpg
+  role: Master (2019.03 – 2021.02)
+  email: pcmin03@unist.ac.kr
+  topic: Compressed Sensing MRI, Deep learning
+
+- name: Sumin Hong
+  group: Alumni
+  photo: /img/members/alumni/sumin-hong.jpg
+  role: MS-PhD (2013.03 – 2020.02)
+  email: sumin246@unist.ac.kr
+  topic: Scientific computing & Parallel computing
+
+- name: Tran Minh Quan
+  group: Alumni
+  photo: /img/members/alumni/tran-minh-quan.jpg
+  role: MS-PhD (2012.03 – 2019.03)
+  email: quantm@unist.ac.kr
+  topic: Compressive Sensing MRI on a multi-GPU system
+
+- name: Jungmin Moon
+  group: Alumni
+  photo: /img/members/alumni/jungmin-moon.jpg
+  role: MS (2016.03 – 2019.02)
+  email: moonjm0408@gmail.com
+  topic: Visual Analytics, Volume rendering
+
+- name: Thanh Nguyen-Duc
+  group: Alumni
+  photo: /img/members/alumni/thanh-nguyen-duc.jpg
+  role: MS (2017.03 – 2019.02)
+  email: thanhnguyen.cse@gmail.com
+  topic: Image reconstruction and classification on biomedical images
+  linkedin: https://www.linkedin.com/in/thanh-nguyen-cse/
+
+- name: Euibin Bae
+  group: Alumni
+  photo: /img/members/alumni/euibin-bae.jpg
+  email: eubi8608@unist.ac.kr
+  topic: Volume Rendering, VR/AR
+
+- name: Tran Anh Tuan
+  group: Alumni
+  photo: /img/members/alumni/tran-anh-tuan.jpg
+  role: Undergraduate Student
+  email: anhtuanhsgs@gmail.com
+  topic: Image processing on biomedical images
+
+- name: Huong Mia Nguyen
+  group: Alumni
+  photo: /img/members/alumni/huong-mia-nguyen.jpg
+  role: Undergraduate Student
+  email: maihuongnt@unist.ac.kr
+  topic: Parallel Computing and Distributed System
+
+# No photo: shown as a plain list (name + role) under the cards
+- name: HyungSuk Choi
+  group: Alumni
+  role: MS, Oz-tec Co., Ltd.
+- name: Vladislav Donets
+  group: Alumni
+  role: Undergraduate Student, UNIST
+- name: Daehyeon Nam
+  group: Alumni
+  role: Undergraduate Student, UNIST
+- name: Dongho Lee
+  group: Alumni
+  role: Undergraduate Student, UNIST
+- name: Inwan Yoo
+  group: Alumni
+  role: MS, Lunit Inc.
+- name: Jaeyoung Kim
+  group: Alumni
+  role: Undergraduate Student, UNIST
+- name: Woohyuk Choi
+  group: Alumni
+  role: ABD, VUNO Inc.
+- name: MinKyeong Jeon
+  group: Alumni
+  role: Undergraduate Student
+- name: YoungHoon Shin
+  group: Alumni
+  role: Undergraduate Student, Seoul National University
+- name: Jihoon Heo
+  group: Alumni
+  role: Undergraduate Student

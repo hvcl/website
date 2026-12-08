@@ -1,0 +1,19 @@
+{% comment %} Links starting with "/" are files of this site (e.g. /publications/x.pdf): prefix the baseurl. {% endcomment %}
+{% assign pub = include.pub %}{% assign main = pub.links | first %}
+{% if main %}{% assign main_url = main.url %}{% assign c = main_url | slice: 0 %}{% if c == "/" %}{% assign main_url = main_url | relative_url %}{% endif %}{% endif %}
+<article class="pub-item{% unless pub.image %} no-thumb{% endunless %}" data-keywords="{{ pub.keywords | join: '|' }}">
+  {% if pub.image %}
+  <a class="pub-thumb" href="{{ pub.image | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ pub.image | relative_url }}" alt="" loading="lazy">
+  </a>
+  {% endif %}
+  <div class="pub-body">
+    {% if pub.keywords %}<div class="pub-tags">{% for k in pub.keywords %}<span>{{ k }}</span>{% endfor %}</div>{% endif %}
+    <h3 class="pub-title">{% if main %}<a href="{{ main_url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+    {% if pub.authors %}<p class="pub-authors"><i class="fa-solid fa-user"></i> {{ pub.authors }}</p>{% endif %}
+    {% if pub.venue %}<p class="pub-venue"><i class="fa-solid fa-book"></i> {{ pub.venue }}</p>{% endif %}
+    {% if pub.links %}
+    <p class="pub-links">{% for link in pub.links %}{% assign u = link.url %}{% assign c = u | slice: 0 %}{% if c == "/" %}{% assign u = u | relative_url %}{% endif %}<a href="{{ u }}" target="_blank" rel="noopener">{{ link.name }}</a>{% endfor %}</p>
+    {% endif %}
+  </div>
+</article>

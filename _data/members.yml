@@ -27,7 +27,7 @@
   role: MS-PhD.
   photo: /img/members/suemin-jeon.jpg
   email: orangeblush@korea.ac.kr
-  topic: Immersive Analytics, Visualization, Virtual/Augmented Reality & Image Processing on Biomedical Images
+  topic: Immersive Analytics, Scientific Visualization
   homepage: https://sites.google.com/view/suemin-cv?usp=sharing
   page: https://smin0136.github.io/smjeon.github.io/
   cv: https://hvcl.korea.ac.kr/Suemin_Jeon_CV.pdf   # hosted on the old site: move the PDF here before it goes away
@@ -79,7 +79,7 @@
   role: Master
   photo: /img/members/youjin-kim.jpg
   email: zinzinyou@korea.ac.kr
-  topic: Visualization
+  topic: Scientific Visualization
 
 - name: Jungwoo Park
   group: Graduate Students

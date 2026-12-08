@@ -1,0 +1,85 @@
+# Research page: areas (shown in this order), each with its topic cards.
+# image: /img/research/<file> (any aspect ratio; shown whole inside a 16:9 frame). Omit for no image.
+
+- area: Computer Vision
+  description: >-
+    Computer vision is the field of artificial intelligence that extracts useful information from images,
+    videos and other visual inputs. In particular, we focus on computer vision for medical imaging, which
+    generates meaningful information or insight by enhancing, classifying and segmenting images in the
+    medical domain. Computer vision in the medical domain has brought significant progress in simplifying
+    complex and challenging tasks.
+  topics:
+    - title: Biomedical Imaging
+      image: /img/research/compressed.jpg
+      text: Biomedical imaging derives quantitative information from biomedical images.
+    - title: Image Processing
+      image: /img/research/highlight1.jpg
+      text: >-
+        Image processing converts an image into digital form and operates on it to obtain useful information.
+        It mainly deals with recognition, sharpening and restoration, and pattern recognition.
+    - title: Histopathology
+      image: /img/research/histopathology.jpg
+      text: >-
+        Histopathology research uses deep learning to assist the digital analysis of tissue and cells under
+        the microscope through classification, regression and segmentation.
+    - title: Deep Learning
+      image: /img/research/deep_learning.jpg
+      text: >-
+        Interactive deep learning designs algorithms and intelligent user interfaces that enable machine
+        learning with human intervention and interaction.
+
+- area: Visualization
+  description: >-
+    Visualization is any technique for creating images, diagrams or animations to communicate a message.
+    Visual imagery has been an effective way to communicate both abstract and concrete ideas since the dawn
+    of humanity.
+  topics:
+    - title: Scientific Visualization
+      image: /img/research/bio_imag.jpg
+      text: >-
+        Scientific visualization represents raw scientific data as images, providing an external aid that
+        improves the interpretation of large data sets.
+    - title: Information Visualization
+      image: /img/research/visual_analytics.jpg
+      text: >-
+        Information visualization represents data in visual, informative ways to convey information and
+        enhance the interpretation of the given data.
+    - title: Visual Analytics
+      image: /img/research/dxplorer_web_teaser.jpg
+      text: >-
+        Visual analytics combines data visualization, human factors and data analysis to gain knowledge from
+        data through interactive human exploration.
+    - title: VR/AR
+      image: /img/research/VRAR.jpg
+      text: >-
+        VR/AR research enables highly immersive experiences in VR or AR environments by studying interaction
+        and perception. Our lab focuses on VR/AR in the medical domain, creating environments suited to
+        specific activities such as surgical navigation and neuron tracing. We also seek to establish the
+        next-generation mixed reality workspace by studying how VR/AR environments are used.
+    - title: Biomedical Visualization
+      image: /img/research/bio_vis.jpg
+      text: >-
+        Biomedical visualization is a multidisciplinary field that draws upon and integrates subject matter
+        from a variety of disciplines (e.g. anatomy, biochemistry, genetics, molecular and cell biology,
+        neuroscience, physiology and surgery, as well as art, graphic design, animation and computer science).
+    - title: Connectomics
+      image: /img/research/connecto.jpg
+      text: >-
+        Connectomics is the study of the brain's structural and functional connections between cells,
+        visualized as a connectome: a map of all neural connections in a brain. Connectomics can provide
+        insights into the brain and the many incurable diseases associated with it.
+
+- area: Parallel and Distributed Computing
+  description: >-
+    Distributed computing is often used in tandem with parallel computing. Parallel computing on a single
+    computer uses multiple processors to process tasks in parallel, whereas distributed parallel computing
+    uses multiple computing devices to process those tasks.
+  topics:
+    - title: Parallel Computing
+      image: /img/research/parallel.jpg
+      text: We increase the performance of visualization tasks through parallel computing.
+    - title: GPGPU
+      image: /img/research/sisc21.jpg
+      text: >-
+        General-purpose computing on graphics processing units (GPGPU) uses a graphics processing unit (GPU)
+        to perform computation traditionally handled by the central processing unit (CPU).

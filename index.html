@@ -8,7 +8,7 @@ home_news_count: 7
 </figure>
 
 <section class="home-block about">
-  <h2 class="section-title">ABOUT US</h2>
+  <h1 class="section-title">About Us</h1>
   <div class="about-body">
   <div class="about-text">
     <p class="about-lead">
@@ -37,12 +37,12 @@ home_news_count: 7
 </section>
 
 <section class="home-block news-band">
-  <h2 class="section-title">LATEST NEWS</h2>
+  <h1 class="section-title">Latest News</h1>
   <div class="news-grid">
     {% for item in site.data.news limit: page.home_news_count %}
       <span class="news-date">{{ item.date }}</span>
       <span class="news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
     {% endfor %}
   </div>
-  <p><a href="{{ '/news/' | relative_url }}">->View All News</a></p>
+  <p><a href="{{ '/news/' | relative_url }}"><i class="fa-solid fa-arrow-right"></i> View All News</a></p>
 </section>

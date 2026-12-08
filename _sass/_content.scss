@@ -7,10 +7,9 @@
 
 .section-title {
   margin: 0 0 20px;
-  font-family: $font-ui;
-  font-size: 1.05rem;
+  font-family: $font-serif;
+  font-size: 1.5rem;
   font-weight: 700;
-  letter-spacing: 1.5px;
   color: $crimson;
 }
 
@@ -120,6 +119,7 @@
 
   .entry-title {
     margin: 0;
+    font-family: $font-serif;
     font-size: 2.1rem;
     color: $heading-dark;
   }
@@ -185,6 +185,15 @@
     background: $bg-soft;
   }
 
+  // No photo: grey square with a person icon
+  .member-photo-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: darken($bg-soft, 18%);
+    font-size: 4.5rem;
+  }
+
   .member-name { margin: 14px 0 4px; font-size: 1.1rem; }
   p { margin: 2px 0; font-size: 0.88rem; }
   .member-role { color: $crimson; font-weight: 600; }
@@ -197,12 +206,209 @@
   .member-links a:hover { color: $crimson; }
 }
 
+// Research
+.research-area { margin-bottom: 48px; }
+
+// Section title in a soft tinted box, like the home page's Join Us box (without its left bar).
+// Used by Research areas and Members / Alumni groups: <h2 class="section-heading">
+.entry-content h2.section-heading {
+  margin: 40px 0 20px;
+  padding: 10px 22px;
+  background: $bg-soft;
+  border-bottom: 0;
+  border-left: 4px solid $crimson;
+  border-radius: 0 6px 6px 0;
+}
+.entry-content > h2.section-heading:first-child,
+.entry-content .research-area h2.section-heading { margin-top: 0; }
+
+.research-intro { margin: 0 0 24px; }
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 32px 28px;
+}
+
+.research-card {
+  .research-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;   // figures have mixed shapes: show them whole
+    background: $bg-soft;
+    border: 1px solid $border;
+    border-radius: 6px;
+  }
+
+  h3 { margin: 14px 0 6px; font-size: 1.1rem; }
+  p { margin: 0; font-size: 0.92rem; line-height: 1.6; color: $text; }
+}
+
+// Alumni: members without a card
+.entry-content .former-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 10px 28px;
+
+  li { margin: 0; }
+  strong { color: $heading-dark; font-weight: 600; }
+  span { display: block; color: $muted; font-size: 0.88rem; }
+}
+
+// Alumni without a photo: plain list under the cards
+.entry-content .alumni-list {
+  list-style: none;
+  padding: 24px 0 0;
+  margin: 8px 0 0;
+  border-top: 1px solid $border;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px 28px;
+
+  li { margin: 0; }
+  strong { color: $heading-dark; font-weight: 600; }
+  span { display: block; color: $muted; font-size: 0.88rem; }
+}
+
 // Publication
-.pub-list {
-  padding-left: 1.2em;
-  li { margin-bottom: 16px; }
-  .pub-title { font-weight: 600; color: $heading-dark; }
-  .pub-link { font-size: 0.85rem; margin-right: 4px; }
+// Keyword filter buttons, in a crimson-outlined "Categories" box
+.pub-filter-box {
+  padding: 18px 22px 20px;
+  margin-bottom: 12px;
+  // border: 1px solid $purple;
+  border-radius: 6px;
+  background: rgba($purple, 0.05);
+
+  .pub-filter { margin-bottom: 0; }
+}
+
+.entry-content .pub-filter-title {
+  margin: 0 0 12px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: $purple;
+}
+
+.pub-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.pub-filter-btn {
+  padding: 6px 14px;
+  font: inherit;
+  font-size: 0.85rem;
+  color: $text;
+  background: #fff;
+  border: 1px solid $border;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+
+  &:hover { border-color: $purple; color: $purple; }
+  &.active { background: $purple; border-color: $purple; color: #fff; }
+}
+
+.pub-year[hidden], .pub-item[hidden], .pub-archive[hidden] { display: none; }
+
+// "View More (before 2011)": collapsed archive, grouped by type
+.pub-archive {
+  margin-top: 40px;
+
+  > summary {
+    padding: 14px 22px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: $heading-dark;
+    text-align: center;
+    background: $bg-soft;
+    border-radius: 6px;
+    cursor: pointer;
+    list-style: none;
+    &::-webkit-details-marker { display: none; }
+    &::after { content: "\f078"; margin-left: 10px; font-family: "Font Awesome 6 Free"; font-weight: 900; font-size: 0.8em; }
+    &:hover { color: $crimson; }
+  }
+  &[open] > summary::after { content: "\f077"; }
+}
+.pub-empty { color: $muted; }
+
+// One publication: thumbnail left, details right
+.pub-item {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid $border;
+
+  &:last-child { border-bottom: 0; }
+  &.no-thumb { grid-template-columns: minmax(0, 1fr); }
+}
+
+.pub-thumb img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: $bg-soft;
+  border: 1px solid $border;
+  border-radius: 6px;
+}
+
+.pub-body {
+  p { margin: 2px 0; font-size: 0.92rem; line-height: 1.55; }
+  i { width: 1.1em; color: $muted; font-size: 0.85em; }
+}
+
+.pub-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+
+  span {
+    padding: 1px 9px;
+    font-size: 0.75rem;
+    color: $purple;
+    background: rgba($purple, 0.1);
+    border-radius: 999px;
+  }
+}
+
+.entry-content .pub-title {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  line-height: 1.45;
+  a { color: $heading-dark; }
+  a:hover { color: $crimson; }
+}
+
+.pub-venue { color: $muted; }
+
+.pub-links {
+  margin-top: 8px !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+
+  a {
+    padding: 2px 10px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border: 1px solid $crimson;
+    border-radius: 4px;
+    &:hover { background: $crimson; color: #fff; }
+  }
+}
+
+@media (max-width: 600px) {
+  .pub-item { grid-template-columns: 1fr; gap: 12px; }
+  .pub-thumb img { max-width: 320px; }
 }
 
 @media (max-width: 600px) {
@@ -260,6 +466,24 @@
   overflow: hidden;
 
   .fb-post, .fb-post > span, .fb-post iframe { display: block; max-width: 100%; }
+
+  // Grey shimmering placeholder until the Facebook post has loaded (JS adds .is-loaded).
+  &:not(.is-loaded) {
+    min-height: 420px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, $bg-soft 25%, darken($bg-soft, 4%) 50%, $bg-soft 75%);
+    background-size: 200% 100%;
+    animation: fb-shimmer 1.4s ease-in-out infinite;
+  }
+}
+
+@keyframes fb-shimmer {
+  from { background-position: 100% 0; }
+  to   { background-position: -100% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fb-card:not(.is-loaded) { animation: none; }
 }
 
 @media (max-width: 600px) {
