@@ -1,7 +1,11 @@
-{% comment %} Links starting with "/" are files of this site (e.g. /publications/x.pdf): prefix the baseurl. {% endcomment %}
+{% comment %}
+  Links starting with "/" are files of this site (e.g. /publications/x.pdf): prefix the baseurl.
+  Region: "domestic" if the venue mentions Korea (any case), otherwise "international".
+{% endcomment %}
 {% assign pub = include.pub %}{% assign main = pub.links | first %}
 {% if main %}{% assign main_url = main.url %}{% assign c = main_url | slice: 0 %}{% if c == "/" %}{% assign main_url = main_url | relative_url %}{% endif %}{% endif %}
-<article class="pub-item{% unless pub.image %} no-thumb{% endunless %}" data-keywords="{{ pub.keywords | join: '|' }}">
+{% assign venue_lc = pub.venue | downcase %}{% if venue_lc contains "korea" %}{% assign region = "domestic" %}{% else %}{% assign region = "international" %}{% endif %}
+<article class="pub-item{% unless pub.image %} no-thumb{% endunless %}" data-keywords="{{ pub.keywords | join: '|' }}" data-region="{{ region }}">
   {% if pub.image %}
   <a class="pub-thumb" href="{{ pub.image | relative_url }}" target="_blank" rel="noopener">
     <img src="{{ pub.image | relative_url }}" alt="" loading="lazy">

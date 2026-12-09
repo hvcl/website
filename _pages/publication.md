@@ -7,6 +7,16 @@ permalink: /publication/
 {% comment %} Content lives in _data/publications.yml. Keyword buttons, in this order: {% endcomment %}
 {% assign keywords = "Scientific Visualization|Information Visualization|Visual Analytics|VR/AR|Biomedical Visualization|Connectomics|Biomedical Imaging|Image Processing|Histopathology|Deep Learning|Parallel Computing/GPGPU|Bioinformatics|Other" | split: "|" %}
 
+{% comment %} International / Domestic tabs, same look as the News tabs. Domestic = venue mentions Korea. {% endcomment %}
+<div class="tabs" role="tablist">
+  <button class="tab-btn active" role="tab" data-region="international" aria-selected="true">
+    <i class="fa-solid fa-earth-americas"></i> International
+  </button>
+  <button class="tab-btn" role="tab" data-region="domestic" aria-selected="false">
+    <i class="fa-solid fa-location-dot"></i> Domestic
+  </button>
+</div>
+
 <div class="pub-filter-box">
 <h3 class="pub-filter-title" id="categories">Categories</h3>
 <div class="pub-filter" role="toolbar" aria-labelledby="categories">
@@ -24,7 +34,7 @@ permalink: /publication/
 </section>
 {% endfor %}
 
-<p class="pub-empty" hidden>No publications with this keyword.</p>
+<p class="pub-empty" hidden>No publications found.</p>
 
 {% comment %} Before 2011: collapsed, grouped by type, no keywords {% endcomment %}
 {% assign archive_groups = "Journal Papers|Peer Reviewed Conference Papers|Book Chapters|Patents" | split: "|" %}
@@ -43,20 +53,27 @@ permalink: /publication/
 
 <script>
 (function () {
+  var tabs = document.querySelectorAll('.tab-btn[data-region]');
   var btns = document.querySelectorAll('.pub-filter-btn');
   var items = document.querySelectorAll('.pub-year .pub-item');
   var years = document.querySelectorAll('.pub-year');
   var empty = document.querySelector('.pub-empty');
   var archive = document.querySelector('.pub-archive');
+  var region = 'international', keyword = '';
 
-  // Show only publications tagged with the keyword ("" = all); hide years left empty.
-  // The before-2011 archive has no keywords, so it is shown only for All.
-  function filter(keyword) {
-    archive.hidden = keyword !== '';
+  // Show publications of the selected tab and keyword ("" = all); hide years left empty.
+  // The before-2011 archive is all international and has no keywords: shown only for International + All.
+  function apply() {
+    archive.hidden = region !== 'international' || keyword !== '';
+    tabs.forEach(function (t) {
+      var on = t.dataset.region === region;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', on);
+    });
     btns.forEach(function (b) { b.classList.toggle('active', b.dataset.keyword === keyword); });
     items.forEach(function (it) {
       var tags = it.dataset.keywords.split('|');
-      it.hidden = keyword !== '' && tags.indexOf(keyword) === -1;
+      it.hidden = it.dataset.region !== region || (keyword !== '' && tags.indexOf(keyword) === -1);
     });
     var any = false;
     years.forEach(function (y) {
@@ -65,19 +82,31 @@ permalink: /publication/
       any = any || !!visible;
     });
     empty.hidden = any;
+
+    // Address: #domestic, #Deep%20Learning, #domestic/Deep%20Learning
+    var parts = [];
+    if (region === 'domestic') parts.push('domestic');
+    if (keyword) parts.push(encodeURIComponent(keyword));
+    history.replaceState(null, '', parts.length ? '#' + parts.join('/') : location.pathname);
   }
 
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () { region = t.dataset.region; apply(); });
+  });
   btns.forEach(function (b) {
     b.addEventListener('click', function () {
       // Clicking the active keyword again goes back to All, like the old site.
-      var k = b.classList.contains('active') ? '' : b.dataset.keyword;
-      filter(k);
-      history.replaceState(null, '', k ? '#' + encodeURIComponent(k) : location.pathname);
+      keyword = b.classList.contains('active') ? '' : b.dataset.keyword;
+      apply();
     });
   });
 
-  // /publication/#Deep%20Learning opens with that keyword selected.
-  var start = decodeURIComponent(location.hash.slice(1));
-  if (start && document.querySelector('.pub-filter-btn[data-keyword="' + start.replace(/"/g, '') + '"]')) filter(start);
+  // Open with the tab / keyword given in the address, if any.
+  location.hash.slice(1).split('/').forEach(function (p) {
+    p = decodeURIComponent(p);
+    if (p === 'domestic') region = 'domestic';
+    else if (p && document.querySelector('.pub-filter-btn[data-keyword="' + p.replace(/"/g, '') + '"]')) keyword = p;
+  });
+  apply();
 })();
 </script>
