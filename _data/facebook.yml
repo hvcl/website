@@ -1,31 +1,31 @@
 # Facebook posts shown in the News page "Gallery" tab, newest first.
 # url:    the post's address (Facebook post > ... > Embed, or copy link).
-# height: the post's height in px at 410px width. Easiest: Facebook post > ... > Embed,
-#         set width 410, and copy the height="..." number from the code it gives.
+# height: the post's height in px at 360px width. Easiest: Facebook post > ... > Embed,
+#         set width 360, and copy the height="..." number from the code it gives.
 #         Too small cuts off the bottom; too large leaves white space below.
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid0371oWr41nkL9F93cuMjmUEG7c63FoSvGYJZXDp31C9fMtjeHt4u5UEb17kcgW6tQ5l
-  height: 610
+  height: 579
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid0xJNVRrr4jcabaUgDoGTgSki2JyRhyar2p5Fbxqx6hfGnt82gDdkguNvryV4xeAZUl
-  height: 503
+  height: 461
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid0XQPszBjwqGJnFEyNbXFDfgSRsZosPoXYUixB5D4whuJtjjM8rYw7GbKPpKvxbfcxl
-  height: 571
-- url: https://www.facebook.com/hvcl.ku/posts/pfbid0woWaDGoee8G2ps3r8ApPsmDgCLk1aV4Vp81fNDRuvaNGG873eqB7bb4iTP9sSqCl
-  height: 333
+  height: 521
+# - url: https://www.facebook.com/hvcl.ku/posts/pfbid0woWaDGoee8G2ps3r8ApPsmDgCLk1aV4Vp81fNDRuvaNGG873eqB7bb4iTP9sSqCl
+#   height: 371
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid025s8JmCFY1oy1iePtjmfrANV12JtsXXqSWCWGtdZHTzjCePEbfuSjbZWy1N6tNM8Ll
-  height: 571
+  height: 521
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid031UZFyZ4iZ1N9jQj4C6Vi3FtcfiQTcQyxdx4WbY6fQxLhg64KQ5Hd9huGwXbk3pTNl
-  height: 571
+  height: 521
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid02NcDv6Yzcv89foAnEVegXWxF6Zf8JRXGfqWsD7Teosg6HfXdqpQXGzCRsxPzGZQoGl
-  height: 571
+  height: 521
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid032EMHv4MSfntvEWKYMAS9GUo52hv7dwZ7UCzeg2a2kseY9iExTeNXFnwFCornt56Xl
-  height: 571
+  height: 521
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid0EEMA2sSNCEm3LmSfTsgXEokGD9HuW4tvd2zfERxkPxnsT57Yh6k9A5wNL6yVPVvkl
-  height: 503
+  height: 461
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid02mnpPkZejAU5mDfy7NzYYqALyoLdJJwwMs9EBj52sHDkgs9vF8528FHw2rfnJeMw8l
-  height: 503
-- url: https://www.facebook.com/hvcl.ku/posts/pfbid0358rv9YGbJWBAyuTWGxbM2PmYFFP8zqFRwxWHtYgvcKQ1oP5EP8YUTXm1aPHWAmjhl
-  height: 314
+  height: 461
+# - url: https://www.facebook.com/hvcl.ku/posts/pfbid0358rv9YGbJWBAyuTWGxbM2PmYFFP8zqFRwxWHtYgvcKQ1oP5EP8YUTXm1aPHWAmjhl
+#   height: 371
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid02jaH4C2KzUR1cxEfMYSeSWh3errxxLaX9FU8Zc9AURyujLFippcjwRZDENFoub3URl
-  height: 542
+  height: 500
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid0eM7SRsitb6CXK581BwLNgGeZvFwLV7Gzz2tBxFesmxxJwv49U6jv8ay1hWZWmuU7l
-  height: 523
+  height: 481

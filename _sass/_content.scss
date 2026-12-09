@@ -467,10 +467,10 @@
 .tab-panel { display: none; }
 .tab-panel.active { display: block; }
 
-// Posts are fixed 410px-wide Facebook iframes (height set per post in _data/facebook.yml)
+// Posts are fixed 360px-wide Facebook iframes (height set per post in _data/facebook.yml)
 .fb-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(0, 410px));
+  grid-template-columns: repeat(auto-fill, minmax(0, 360px));
   justify-content: center;
   gap: 24px 32px;
   align-items: start;

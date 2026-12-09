@@ -18,15 +18,15 @@ permalink: /news/
 
 {% comment %}
   Each post is Facebook's embed iframe (no SDK), like the old site: its links ("See more", the post)
-  open Facebook in a new tab. Width is fixed at 410px; height comes from _data/facebook.yml.
+  open Facebook in a new tab. Width is fixed at 360px; height comes from _data/facebook.yml.
   The iframe src is set by the script below only when the Gallery tab is shown.
 {% endcomment %}
 <div class="tab-panel active" id="tab-gallery" role="tabpanel">
   <div class="fb-grid">
     {% for post in site.data.facebook %}
     <div class="fb-card" style="height: {{ post.height | default: 500 }}px">
-      <iframe data-src="https://www.facebook.com/plugins/post.php?href={{ post.url | url_encode }}&amp;show_text=true&amp;width=410"
-        width="410" height="{{ post.height | default: 500 }}" title="Facebook post" loading="lazy"
+      <iframe data-src="https://www.facebook.com/plugins/post.php?href={{ post.url | url_encode }}&amp;show_text=true&amp;width=360"
+        width="360" height="{{ post.height | default: 500 }}" title="Facebook post" loading="lazy"
         scrolling="no" frameborder="0" allowfullscreen="true"
         allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
     </div>
