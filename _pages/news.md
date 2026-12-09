@@ -16,12 +16,19 @@ permalink: /news/
   </a>
 </div>
 
-<div id="fb-root"></div>
+{% comment %}
+  Each post is Facebook's embed iframe (no SDK), like the old site: its links ("See more", the post)
+  open Facebook in a new tab. Width is fixed at 410px; height comes from _data/facebook.yml.
+  The iframe src is set by the script below only when the Gallery tab is shown.
+{% endcomment %}
 <div class="tab-panel active" id="tab-gallery" role="tabpanel">
   <div class="fb-grid">
     {% for post in site.data.facebook %}
-    <div class="fb-card">
-      <div class="fb-post" data-href="{{ post.url }}" data-show-text="true" data-lazy="true"></div>
+    <div class="fb-card" style="height: {{ post.height | default: 500 }}px">
+      <iframe data-src="https://www.facebook.com/plugins/post.php?href={{ post.url | url_encode }}&amp;show_text=true&amp;width=410"
+        width="410" height="{{ post.height | default: 500 }}" title="Facebook post" loading="lazy"
+        scrolling="no" frameborder="0" allowfullscreen="true"
+        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
     </div>
     {% endfor %}
   </div>
@@ -40,30 +47,17 @@ permalink: /news/
 (function () {
   var btns = document.querySelectorAll('.tab-btn');
 
-  // Facebook embeds: give each post the real width of its card (FB allows 350–750px),
-  // then load the SDK, which renders the posts and sizes their height automatically.
+  // Facebook embeds: start loading the post iframes the first time the Gallery tab is shown
+  // (the browser then loads each one lazily as it scrolls into view).
+  // Keep the grey placeholder on each card until its iframe has loaded.
   var fbLoaded = false;
   function loadFacebook() {
     if (fbLoaded) return;
     fbLoaded = true;
-    document.querySelectorAll('.fb-card').forEach(function (card) {
-      var w = Math.max(350, Math.min(750, Math.floor(card.clientWidth)));
-      card.querySelector('.fb-post').setAttribute('data-width', w);
+    document.querySelectorAll('.fb-card iframe[data-src]').forEach(function (f) {
+      f.addEventListener('load', function () { f.closest('.fb-card').classList.add('is-loaded'); });
+      f.src = f.getAttribute('data-src');
     });
-
-    // Keep the grey placeholder on each card until its post's iframe has loaded.
-    var grid = document.querySelector('.fb-grid');
-    new MutationObserver(function () {
-      grid.querySelectorAll('.fb-card:not(.is-loaded) iframe:not([data-watched])').forEach(function (f) {
-        f.setAttribute('data-watched', '');
-        f.addEventListener('load', function () { f.closest('.fb-card').classList.add('is-loaded'); });
-      });
-    }).observe(grid, { childList: true, subtree: true });
-
-    var s = document.createElement('script');
-    s.async = true; s.defer = true; s.crossOrigin = 'anonymous';
-    s.src = 'https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v27.0';
-    document.body.appendChild(s);
   }
 
   function show(name) {

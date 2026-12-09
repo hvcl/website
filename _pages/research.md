@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Research Areas
+title: Research
 permalink: /research/
 ---
 
@@ -11,13 +11,15 @@ permalink: /research/
   <p class="research-intro">{{ area.description }}</p>
   <div class="research-grid">
     {% for topic in area.topics %}
-    <div class="research-card">
-      {% if topic.image %}
-      <img class="research-image" src="{{ topic.image | relative_url }}" alt="{{ topic.title }}" loading="lazy">
-      {% endif %}
-      <h3>{{ topic.title }}</h3>
+    <details class="research-card">
+      <summary>
+        {% if topic.image %}
+        <img class="research-image" src="{{ topic.image | relative_url }}" alt="{{ topic.title }}" loading="lazy">
+        {% endif %}
+        <h3>{{ topic.title }}</h3>
+      </summary>
       <p>{{ topic.text }}</p>
-    </div>
+    </details>
     {% endfor %}
   </div>
 </section>

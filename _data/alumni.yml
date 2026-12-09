@@ -1,5 +1,5 @@
 # Alumni page. Same fields as members.yml (shown with the same card).
-# group: Visiting Professor | Alumni  (shown in this order, then file order)
+# group: Visiting Professor | Alumni | Admin  (shown in this order, then file order)
 # photo: /img/members/alumni/name.jpg (square, ~400x400). Omit for placeholder.
 # Optional links: homepage (name links here too), scholar, cv, github, linkedin, page
 
@@ -262,3 +262,11 @@
 - name: Jihoon Heo
   group: Alumni
   role: Undergraduate Student
+
+# ---------- Admin ----------
+- name: Sunhee Lee
+  group: Admin
+  photo: /img/members/alumni/sunhee-lee.jpg
+  role: Admin
+  email: sunnysunny@korea.ac.kr
+

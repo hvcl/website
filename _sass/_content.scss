@@ -54,31 +54,17 @@
   }
 
   p { margin: 0 0 12px; }
+  strong { color: #111; font-weight: 700; }
+
+  // Nicer line breaks: keep each field name ("Image Processing") on one line,
+  // and let the browser balance the lines so the last one isn't a short leftover.
+  .about-text p { text-wrap: pretty; }
+  .about-text strong { white-space: nowrap; }
 
   .about-lead {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
     line-height: 1.65;
     color: $heading-dark;
-    strong { color: #111; font-weight: 700; }
-  }
-
-  .tag-list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-
-    li {
-      padding: 5px 14px;
-      border: 1px solid rgba($crimson, 0.3);
-      border-radius: 999px;
-      background: rgba($crimson, 0.05);
-      color: $crimson;
-      font-size: 0.88rem;
-      font-weight: 600;
-    }
   }
 
   .join-box {
@@ -105,11 +91,12 @@
 }
 
 .home .site-footer { margin-top: 0; }
-.home .site-footer-widgets { background: #fff; }
 
 @media (max-width: 800px) {
   .about .about-body { grid-template-columns: 1fr; gap: 24px; }
 }
+.home .site-footer-widgets { background: #fff; }
+
 
 // ---------- Sub pages ----------
 .entry-header {
@@ -241,7 +228,34 @@
     border-radius: 6px;
   }
 
-  h3 { margin: 14px 0 6px; font-size: 1.1rem; }
+  // Click a card (image or title) to show its description
+  > summary {
+    cursor: pointer;
+    list-style: none;
+    &::-webkit-details-marker { display: none; }
+    &:hover h3 { color: $crimson; }
+  }
+
+  h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin: 14px 0 6px;
+    font-size: 1.2rem;
+    transition: color 0.15s;
+
+    &::after {               // chevron: points down when closed, up when open
+      content: "\f078";
+      font-family: "Font Awesome 6 Free";
+      font-weight: 900;
+      font-size: 0.75rem;
+      color: $muted;
+      transition: transform 0.2s;
+    }
+  }
+  &[open] h3::after { transform: rotate(180deg); }
+
   p { margin: 0; font-size: 0.92rem; line-height: 1.6; color: $text; }
 }
 
@@ -315,7 +329,6 @@
 }
 
 .pub-year[hidden], .pub-item[hidden], .pub-archive[hidden] { display: none; }
-
 // "View More (before 2011)": collapsed archive, grouped by type
 .pub-archive {
   margin-top: 40px;
@@ -355,7 +368,7 @@
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: contain;
-  background: $bg-soft;
+  background: #fff;
   border: 1px solid $border;
   border-radius: 6px;
 }
@@ -454,22 +467,23 @@
 .tab-panel { display: none; }
 .tab-panel.active { display: block; }
 
+// Posts are fixed 410px-wide Facebook iframes (height set per post in _data/facebook.yml)
 .fb-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); // 350px = Facebook minimum post width
-  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(0, 410px));
+  justify-content: center;
+  gap: 24px 32px;
   align-items: start;
 }
 
 .fb-card {
-  min-height: 200px;
+  max-width: 100%;
   overflow: hidden;
 
-  .fb-post, .fb-post > span, .fb-post iframe { display: block; max-width: 100%; }
+  iframe { display: block; max-width: 100%; border: 0; }
 
   // Grey shimmering placeholder until the Facebook post has loaded (JS adds .is-loaded).
   &:not(.is-loaded) {
-    min-height: 420px;
     border-radius: 8px;
     background: linear-gradient(90deg, $bg-soft 25%, darken($bg-soft, 4%) 50%, $bg-soft 75%);
     background-size: 200% 100%;

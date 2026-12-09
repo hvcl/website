@@ -19,7 +19,7 @@ permalink: /publication/
 {% assign by_year = recent | group_by: "year" %}
 {% for group in by_year %}
 <section class="pub-year">
-  <h2 class="section-heading">{{ group.name }}</h2>
+  <h2>{{ group.name }}</h2>
   {% for pub in group.items %}{% include pub-item.html pub=pub %}{% endfor %}
 </section>
 {% endfor %}

@@ -5,7 +5,7 @@ permalink: /alumni/
 ---
 
 {% comment %} Content lives in _data/alumni.yml {% endcomment %}
-{% assign groups = "Visiting Professor|Alumni" | split: "|" %}
+{% assign groups = "Visiting Professor|Alumni|Admin" | split: "|" %}
 {% for group in groups %}
   {% assign people = site.data.alumni | where: "group", group %}
   {% if people.size > 0 %}
