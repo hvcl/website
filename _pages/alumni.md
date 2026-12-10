@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Alumni
+title: Former Members
 permalink: /alumni/
 ---
 
