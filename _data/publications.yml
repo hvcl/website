@@ -34,6 +34,8 @@
   - Deep Learning
   image: "/img/publications/2027-improving-diffusion-based-augmentation-for-data-sc.jpg"
   links:
+  - name: Paper
+    url: https://arxiv.org/abs/2611.04242
   - name: Code
     url: https://github.com/hvcl/MGRAttn-RNO
 
