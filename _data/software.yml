@@ -5,6 +5,20 @@
 # keywords:    same names as the Publication page categories
 # description: one line (optional)
 
+- year: 2027
+  title: SWAP-INR
+  url: https://github.com/hvcl/SWAP-INR
+  image: /img/publications/2027-swap-inr-implicit-neural-representation-with-switc.jpg
+  keywords: [Deep Learning, Scientific Visualization]
+  description: Implicit Neural Representation with Switchable Attention Paths for Time-varying Multivariate Scientific Data Compression
+
+- year: 2027
+  title: MGRAttn-RNO
+  url: https://github.com/hvcl/MGRAttn-RNO
+  image: /img/publications/2027-improving-diffusion-based-augmentation-for-data-sc.jpg
+  keywords: [Image Processing, Deep Learning]
+  description: Improving Diffusion-Based Augmentation for Data-Scarce Image Classification via Mask-Guided Reference Attention and Repulsive Noise Optimization
+
 - year: 2026
   title: Super-Gaussian
   url: https://github.com/smin0136/super-gaussian-project/
