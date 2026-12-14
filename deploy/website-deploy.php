@@ -64,9 +64,12 @@ function fetch($url, $file = null) {
 
 $canDownload = function_exists('curl_init') || ini_get('allow_url_fopen');
 $hashSet = (bool) preg_match('/^[0-9a-f]{64}$/', $TOKEN_SHA256);
+// How to unpack: the zip extension if enabled, otherwise PHP's built-in Phar with a .tar.gz.
+$unpack = class_exists('ZipArchive') ? 'zip'
+        : (class_exists('PharData') && extension_loaded('zlib') ? 'tar.gz' : '');
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    echo 'zip support: ', class_exists('ZipArchive') ? 'yes' : 'NO', "\n";
+    echo 'unpack support: ', $unpack ? "yes ($unpack)" : 'NO', "\n";
     echo 'download support: ', $canDownload ? 'yes' : 'NO', "\n";
     echo 'web root writable: ', is_writable(__DIR__) ? 'yes' : 'NO', "\n";
     echo 'secret hash set: ', $hashSet ? 'yes' : 'NO', "\n";
@@ -75,7 +78,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 
 $given = $_SERVER['HTTP_X_DEPLOY_TOKEN'] ?? '';
 if (!$hashSet || !hash_equals($TOKEN_SHA256, hash('sha256', $given))) stop(403, 'Forbidden');
-if (!class_exists('ZipArchive')) stop(500, 'PHP zip extension is not enabled');
+if (!$unpack) stop(500, 'PHP cannot unpack archives (no zip extension, no Phar with zlib)');
 if (!$canDownload) stop(500, 'PHP cannot download files (no curl, allow_url_fopen off)');
 
 set_time_limit(300);
@@ -98,20 +101,31 @@ for ($try = 0; $try < 5; $try++) {
 if (!preg_match('/^[0-9a-f]{40}$/', $sha)) stop(502, 'Could not get the latest build from GitHub');
 if ($expected !== '' && $sha !== $expected) stop(409, "GitHub shows build $sha, not $expected yet; run the workflow again");
 
-$zipFile = __DIR__ . '/website-deploy.zip';
+$archive = __DIR__ . '/website-deploy.' . $unpack;
 $tmpDir  = __DIR__ . '/website-deploy.tmp';
 $oldDir  = __DIR__ . '/website-deploy.old';
 remove_dir($tmpDir);
 remove_dir($oldDir);
 
 // 2. Download it and unpack into a temporary folder.
-if (!fetch("https://codeload.github.com/$REPO/zip/$sha", $zipFile)) { @unlink($zipFile); stop(502, 'Download failed'); }
-$zip = new ZipArchive();
-if ($zip->open($zipFile) !== true) { @unlink($zipFile); stop(500, 'Downloaded file is not a zip'); }
-$ok = $zip->extractTo($tmpDir);
-$zip->close();
-@unlink($zipFile);
-if (!$ok) { remove_dir($tmpDir); stop(500, 'Unzip failed'); }
+$format = $unpack === 'zip' ? 'zip' : 'tar.gz';
+if (!fetch("https://codeload.github.com/$REPO/$format/$sha", $archive)) { @unlink($archive); stop(502, 'Download failed'); }
+try {
+    if ($unpack === 'zip') {
+        $zip = new ZipArchive();
+        if ($zip->open($archive) !== true) throw new Exception('not a zip');
+        $ok = $zip->extractTo($tmpDir);
+        $zip->close();
+        if (!$ok) throw new Exception('extract failed');
+    } else {
+        (new PharData($archive))->extractTo($tmpDir, null, true);
+    }
+} catch (Throwable $e) {
+    @unlink($archive);
+    remove_dir($tmpDir);
+    stop(500, 'Unpack failed: ' . $e->getMessage());
+}
+@unlink($archive);
 
 // GitHub's zip has one top folder (e.g. website-<sha>/); the site is inside it.
 $inner = glob($tmpDir . '/*', GLOB_ONLYDIR);

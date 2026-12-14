@@ -29,3 +29,4 @@ exclude:
   - Gemfile.lock
   - LICENSE
   - deploy # server script (website-deploy.php), uploaded to the server by hand
+  - vendor # gems installed by the GitHub build (.github/workflows/deploy.yml)
