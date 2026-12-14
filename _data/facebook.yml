@@ -3,6 +3,12 @@
 # height: the post's height in px at 360px width. Easiest: Facebook post > ... > Embed,
 #         set width 360, and copy the height="..." number from the code it gives.
 #         Too small cuts off the bottom; too large leaves white space below.
+# LinkedIn posts go in the same list. For url, use the src="..." address from
+# LinkedIn's Embed code (https://www.linkedin.com/embed/feed/update/urn:li:...).
+# height: same as Facebook, the height in px on the page (360px wide card). LinkedIn's
+# Embed code gives it for 504px width: multiply that number by 0.714 (360 / 504).
+- url: https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7537096836545880065?collapsed=1
+  height: 395
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid0371oWr41nkL9F93cuMjmUEG7c63FoSvGYJZXDp31C9fMtjeHt4u5UEb17kcgW6tQ5l
   height: 579
 - url: https://www.facebook.com/hvcl.ku/posts/pfbid0xJNVRrr4jcabaUgDoGTgSki2JyRhyar2p5Fbxqx6hfGnt82gDdkguNvryV4xeAZUl

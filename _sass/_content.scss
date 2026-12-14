@@ -373,6 +373,13 @@
   border-radius: 6px;
 }
 
+// Software & Code: figures are mostly wide pipelines, so a shorter 2:1 thumbnail and tighter rows
+.pub-item.software-item {
+  padding: 14px 0;
+  align-items: center;
+  .pub-thumb img { aspect-ratio: 2 / 1; }
+}
+
 .pub-body {
   p { margin: 2px 0; font-size: 0.92rem; line-height: 1.55; }
   i { width: 1.1em; color: $muted; font-size: 0.85em; }
@@ -481,6 +488,10 @@
   overflow: hidden;
 
   iframe { display: block; max-width: 100%; border: 0; }
+
+  // LinkedIn: drawn at 504px width, shrunk to the 360px card.
+  &.is-linkedin { width: 360px; }
+  &.is-linkedin iframe { max-width: none; transform: scale(calc(360 / 504)); transform-origin: 0 0; }
 
   // Grey shimmering placeholder until the Facebook post has loaded (JS adds .is-loaded).
   &:not(.is-loaded) {

@@ -11,9 +11,12 @@ permalink: /news/
   <button class="tab-btn" role="tab" data-tab="list" aria-selected="false">
     <i class="fa-solid fa-list"></i> Timeline
   </button>
-  <a class="fb-follow" href="https://www.facebook.com/hvcl.ku/" target="_blank" rel="noopener">
-    <i class="fa-brands fa-facebook"></i> Follow us on Facebook
+  <a class="fb-follow" href="https://www.linkedin.com/company/hvcl-korea-university/home" target="_blank" rel="noopener">
+    <i class="fa-brands fa-linkedin"></i> Follow us on LinkedIn
   </a>
+  <!-- <a class="fb-follow" href="https://www.facebook.com/hvcl.ku/" target="_blank" rel="noopener">
+    <i class="fa-brands fa-facebook"></i> Follow us on Facebook
+  </a> -->
 </div>
 
 {% comment %}
@@ -24,12 +27,22 @@ permalink: /news/
 <div class="tab-panel active" id="tab-gallery" role="tabpanel">
   <div class="fb-grid">
     {% for post in site.data.facebook %}
-    <div class="fb-card" style="height: {{ post.height | default: 500 }}px">
+    {% assign h = post.height | default: 500 %}
+    {% if post.url contains "linkedin.com" %}
+    {% comment %} LinkedIn is too wide for 360px: drawn at 504px, then scaled down to 360px. height (as for Facebook) is the card height on the page; the iframe is drawn taller by the same ratio. {% endcomment %}
+    <div class="fb-card is-linkedin" style="height: {{ h }}px">
+      <iframe data-src="{{ post.url }}"
+        width="504" height="{{ h | times: 504 | divided_by: 360 }}" title="LinkedIn post" loading="lazy" scrolling="no"
+        frameborder="0" allowfullscreen="true"></iframe>
+    </div>
+    {% else %}
+    <div class="fb-card" style="height: {{ h }}px">
       <iframe data-src="https://www.facebook.com/plugins/post.php?href={{ post.url | url_encode }}&amp;show_text=true&amp;width=360"
-        width="360" height="{{ post.height | default: 500 }}" title="Facebook post" loading="lazy"
+        width="360" height="{{ h }}" title="Facebook post" loading="lazy"
         scrolling="no" frameborder="0" allowfullscreen="true"
         allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
     </div>
+    {% endif %}
     {% endfor %}
   </div>
 </div>

@@ -1,0 +1,124 @@
+# Software & Code page, newest first (grouped by year in this order).
+# title:       project name (links to url)
+# url:         code repository or demo page
+# image:       /img/software/<file>.jpg (any aspect ratio; shown whole in the thumbnail)
+# keywords:    same names as the Publication page categories
+# description: one line (optional)
+
+- year: 2026
+  title: Super-Gaussian
+  url: https://github.com/smin0136/super-gaussian-project/
+  image: /img/software/super-gaussian.jpg
+  keywords: [VR/AR, Scientific Visualization]
+  description: Interactive Scene Editing for 3D Gaussian Splatting and NLI-Based Volume Visualization in Virtual Reality
+
+- year: 2026
+  title: ESVR
+  url: https://github.com/hvcl/ESVR
+  image: /img/software/esvr.jpg
+  keywords: [Scientific Visualization, Deep Learning]
+  description: 3D Ellipsoid-based Sparse Volume Rendering via Structure-aware Primitive Learning and Per-primitive Ray Sampling
+
+- year: 2026
+  title: LaGuadia
+  url: https://github.com/hvcl/LaGuadia
+  image: /img/software/laguadia.jpg
+  keywords: [Biomedical Imaging, Histopathology, Deep Learning]
+  description: Language-Guided Adaptive Distillation from Pathology Foundation Models
+
+- year: 2026
+  title: LRMIL
+  url: https://github.com/hvcl/LRMIL
+  image: /img/software/lrmil.jpg
+  keywords: [Biomedical Imaging, Histopathology, Deep Learning]
+  description: Efficient Low-Resolution Multiple Instance Learning via High-Resolution Knowledge Distillation for Whole Slide Image Classification
+
+- year: 2026
+  title: Zero-shot CT Super-Resolution using Diffusion-based 2D Projection Priors and Signed 3D Gaussians
+  url: https://github.com/hvcl/3DCT_SR_DDNM_NAB-GS
+  image: /img/software/ct-sr-gaussians.jpg
+  keywords: [Biomedical Imaging, Deep Learning, Image Processing]
+
+- year: 2026
+  title: DiffVS
+  url: https://github.com/hvcl/DiffVS
+  image: /img/software/diffvs.jpg
+  keywords: [Biomedical Imaging, Histopathology, Image Processing, Deep Learning]
+  description: Generating multiplex staining images from H&E images using a marker-wise conditioned diffusion model with single-step inference
+
+- year: 2025
+  title: DiSC-DS
+  url: https://github.com/hvcl/DiSC_DS
+  image: /img/software/disc-ds.jpg
+  keywords: [Image Processing, Deep Learning]
+  description: Augmenting long-tailed food image datasets with pretrained diffusion models to improve intra-class diversity and inter-class separation
+
+- year: 2025
+  title: S2L-CM
+  url: https://github.com/hvcl/S2L-CM
+  image: /img/software/s2l-cm.jpg
+  keywords: [Biomedical Imaging, Histopathology, Image Processing, Deep Learning]
+  description: Scribble-supervised nuclei segmentation using multiscale contrastive regularization and pixel-level multiple instance learning
+
+- year: 2025
+  title: HID-CON
+  url: https://github.com/hvcl/HID-CON
+  image: /img/software/hid-con.jpg
+  keywords: [Biomedical Imaging, Deep Learning, Histopathology]
+  description: Filtering out low-confidence patch to improve the slide-level classification
+
+- year: 2025
+  title: PatHME
+  url: https://github.com/hvcl/PatHME
+  image: /img/software/pathme.jpg
+  keywords: [Biomedical Imaging, Deep Learning, Histopathology]
+  description: Aligning multi-expert features and integrating multiscale features
+
+- year: 2025
+  title: Pathology Report Generation Pipeline
+  url: https://hvcl.korea.ac.kr:8080
+  image: /img/software/pathology-report.jpg
+  keywords: [Deep Learning, Histopathology]
+  description: Generate pathology report using uploaded Whole Slide Image file
+
+- year: 2024
+  title: CoSyn
+  url: https://github.com/hvcl/CoSyn-ContextCondNucAug
+  image: /img/software/cosyn.jpg
+  keywords: [Biomedical Imaging, Histopathology, Image Processing, Deep Learning]
+  description: Jointly synthesizing nuclei images, semantic labels, and distance maps conditioned on nucleus centroid layouts and text prompts
+
+- year: 2024
+  title: ConNucDA
+  url: https://github.com/hvcl/ConNucDA
+  image: /img/software/connucda.jpg
+  keywords: [Biomedical Imaging, Histopathology, Image Processing, Deep Learning]
+  description: Controllable multi-class nuclei label and image synthesis using text-conditioned diffusion models for pathology data augmentation
+
+- year: 2024
+  title: INR-diffusion
+  url: https://github.com/hvcl/INR-diffusion-MICCAI2024
+  image: /img/software/inr-diffusion.jpg
+  keywords: [Biomedical Imaging, Image Processing, Deep Learning]
+  description: Reference-free enhancement of 3D microscopy axial resolution using 2D diffusion priors
+
+- year: 2023
+  title: Deep Manifold Contrastive Learning
+  url: https://github.com/hvcl/Deep-Manifold-Contrastive-Learning
+  image: /img/software/deep-manifold.jpg
+  keywords: [Biomedical Imaging, Histopathology]
+  description: Generating more discriminative features using manifold learning
+
+- year: 2023
+  title: DiffMix
+  url: https://github.com/hvcl/DiffMix
+  image: /img/software/diffmix.jpg
+  keywords: [Biomedical Imaging, Histopathology, Image Processing, Deep Learning]
+  description: Synthesizing class-balanced and diverse nuclei training samples with a semantic-label-conditioned diffusion model for segmentation and classification
+
+- year: 2022
+  title: ScribbleCont
+  url: https://github.com/hvcl/ScribbleCont
+  image: /img/software/scribblecont.jpg
+  keywords: [Biomedical Imaging, Image Processing, Deep Learning]
+  description: Learning cell segmentation from sparse scribble annotations using multiscale contrastive regularization

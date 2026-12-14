@@ -544,8 +544,8 @@
   - Biomedical Visualization
   image: "/img/publications/2022-dxplorer-a-unified-visualization-framework-for-int.jpg"
   links:
-  - name: Link
-    url: https://hvcl.korea.ac.kr/?page_id=4999
+  # - name: Link
+  #   url: https://hvcl.korea.ac.kr/?page_id=4999
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/9555234
   - name: Code
@@ -663,8 +663,8 @@
   - Connectomics
   image: "/img/publications/2021-zevis-a-visual-analytics-system-for-exploration-of.jpg"
   links:
-  - name: Link
-    url: https://hvcl.korea.ac.kr/?page_id=5523
+  # - name: Link
+  #   url: https://hvcl.korea.ac.kr/?page_id=5523
   - name: Paper
     url: https://ieeexplore.ieee.org/document/9440958
   - name: Code
@@ -795,8 +795,8 @@
   - Scientific Visualization
   image: "/img/publications/2020-distributed-interactive-visualization-using-gpu-op.jpg"
   links:
-  - name: Link
-    url: https://hvcl.korea.ac.kr/?p=1752
+  # - name: Link
+  #   url: https://hvcl.korea.ac.kr/?p=1752
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/9079657
 
@@ -951,8 +951,8 @@
   - Scientific Visualization
   image: "/img/publications/2017-probabilistic-volume-rendering-using-hierarchical.jpg"
   links:
-  - name: Link
-    url: https://hvcl.korea.ac.kr/?page_id=4986
+  # - name: Link
+  #   url: https://hvcl.korea.ac.kr/?page_id=4986
 
 - year: 2017
   title: 'ssEMnet: Serial-Section Electron Microscopy Image Registration Using a Spatial Transformer Network with Learned Features'
@@ -987,8 +987,8 @@
   - Scientific Visualization
   image: "/img/publications/2017-an-intelligent-system-approach-for-robust-volume-r.jpg"
   links:
-  - name: Link
-    url: https://hvcl.korea.ac.kr/?page_id=4986
+  # - name: Link
+  #   url: https://hvcl.korea.ac.kr/?page_id=4986
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/8019819
   - name: Video

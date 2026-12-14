@@ -1,0 +1,59 @@
+# Builds the site and puts it on hvcl.korea.ac.kr/website/.
+# Runs on every push to main, or by hand: Actions tab > Deploy > Run workflow.
+#
+# 1. Builds the site (same as a local production build).
+# 2. Pushes the built files to the "deploy" branch (only the built site, overwritten each time).
+# 3. Calls website-deploy.php on the server, which downloads that branch
+#    and replaces the server's website/ folder.
+#
+# Needs the repository secret DEPLOY_TOKEN (Settings > Secrets and variables > Actions),
+# with the same value as $TOKEN in the server's website-deploy.php.
+
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# A newer push cancels a deploy still waiting to run, so the last push always wins.
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - name: Build
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+
+      - name: Push built site to the deploy branch
+        id: push
+        working-directory: _site
+        run: |
+          git init -q -b deploy
+          git add -A
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" \
+            commit -q -m "Build of ${GITHUB_SHA}"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" deploy
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Tell the server to update
+        run: |
+          curl -fsS --max-time 300 -X POST \
+            -H "X-Deploy-Token: ${{ secrets.DEPLOY_TOKEN }}" \
+            --data "sha=${{ steps.push.outputs.sha }}" \
+            https://hvcl.korea.ac.kr/website-deploy.php
