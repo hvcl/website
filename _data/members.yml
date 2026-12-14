@@ -28,9 +28,9 @@
   photo: /img/members/suemin-jeon.jpg
   email: orangeblush@korea.ac.kr
   topic: Immersive Analytics, Scientific Visualization
-  homepage: https://sites.google.com/view/suemin-cv?usp=sharing
-  page: https://smin0136.github.io/smjeon.github.io/
-  cv: https://hvcl.korea.ac.kr/Suemin_Jeon_CV.pdf   # hosted on the old site: move the PDF here before it goes away
+  homepage: https://smin0136.github.io/smjeon.github.io/
+  cv: https://hvcl.korea.ac.kr/Suemin_Jeon_CV.pdf   # hosted on the old site
+  linkedin: https://www.linkedin.com/in/sueminjeon913/
 
 - name: Gangsu Kim
   group: Graduate Students
