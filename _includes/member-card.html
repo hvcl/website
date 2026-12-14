@@ -10,7 +10,7 @@
     {% if p.homepage %}<a href="{{ p.homepage }}" target="_blank" rel="noopener" title="Homepage"><i class="fa-solid fa-house"></i></a>{% endif %}
     {% if p.page %}<a href="{{ p.page }}" target="_blank" rel="noopener" title="Page"><i class="fa-solid fa-globe"></i></a>{% endif %}
     {% if p.scholar %}<a href="{{ p.scholar }}" target="_blank" rel="noopener" title="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a>{% endif %}
-    {% if p.cv %}<a href="{{ p.cv }}" target="_blank" rel="noopener" title="CV"><i class="fa-solid fa-file-lines"></i></a>{% endif %}
+    {% if p.cv %}<a href="{% if p.cv contains "://" %}{{ p.cv }}{% else %}{{ p.cv | relative_url }}{% endif %}" target="_blank" rel="noopener" title="CV"><i class="fa-solid fa-file-lines"></i></a>{% endif %}
     {% if p.github %}<a href="{{ p.github }}" target="_blank" rel="noopener" title="GitHub"><i class="fa-brands fa-github"></i></a>{% endif %}
     {% if p.linkedin %}<a href="{{ p.linkedin }}" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>{% endif %}
   </p>

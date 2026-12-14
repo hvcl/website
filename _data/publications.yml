@@ -3,13 +3,13 @@
 #   Scientific Visualization, Information Visualization, Visual Analytics, VR/AR,
 #   Biomedical Visualization, Connectomics, Biomedical Imaging, Image Processing,
 #   Histopathology, Deep Learning, Parallel Computing/GPGPU, Bioinformatics, Other
-# image: /img/publications/<file> (thumbnail, ~600px wide). Optional.
+# image: /assets/img/publications/<file> (thumbnail, ~600px wide). Optional.
 # archive: put an entry in the collapsed "View More (before 2011)" section instead of the year list,
 #   under one of: Journal Papers, Peer Reviewed Conference Papers, Book Chapters, Patents.
 #   Archive entries have no keywords (they are not filtered).
 # links: any number of {name, url}. Prefer arXiv / DOI / publisher links.
 #   PDFs we host (no arXiv) go in the publications/ folder, linked as:
-#   /publications/<file>.pdf
+#   /assets/papers/<file>.pdf
 
 - year: 2027
   title: 'SWAP-INR: Implicit Neural Representation with Switchable Attention Paths for Time-varying Multivariate Scientific Data Compression'
@@ -18,7 +18,7 @@
   keywords:
   - Deep Learning
   - Scientific Visualization
-  image: "/img/publications/2027-swap-inr-implicit-neural-representation-with-switc.jpg"
+  image: "/assets/img/publications/2027-swap-inr-implicit-neural-representation-with-switc.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2611.04423
@@ -32,7 +32,7 @@
   keywords:
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2027-improving-diffusion-based-augmentation-for-data-sc.jpg"
+  image: "/assets/img/publications/2027-improving-diffusion-based-augmentation-for-data-sc.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2611.04242
@@ -45,10 +45,10 @@
   venue: IEEE VIS 2026
   keywords:
   - Scientific Visualization
-  image: "/img/publications/2026-automatic-transfer-function-design-via-mllm-assist.jpg"
+  image: "/assets/img/publications/2026-automatic-transfer-function-design-via-mllm-assist.jpg"
   links:
   - name: Paper
-    url: /publications/VIS2026_Automatic_TF.pdf
+    url: /assets/papers/VIS2026_Automatic_TF.pdf
   - name: Project Page
     url: https://hjjeong-hvcl.github.io/automatic-transfer-function-project/
 
@@ -59,7 +59,7 @@
   keywords:
   - VR/AR
   - Scientific Visualization
-  image: "/img/publications/2026-super-gaussian-interactive-scene-editing-for-3d-ga.jpg"
+  image: "/assets/img/publications/2026-super-gaussian-interactive-scene-editing-for-3d-ga.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2608.04475
@@ -75,7 +75,7 @@
   keywords:
   - Scientific Visualization
   - Deep Learning
-  image: "/img/publications/2026-esvr-3d-ellipsoid-based-sparse-volume-rendering-vi.jpg"
+  image: "/assets/img/publications/2026-esvr-3d-ellipsoid-based-sparse-volume-rendering-vi.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2608.05564
@@ -90,10 +90,10 @@
   - Biomedical Imaging
   - Deep Learning
   - Image Processing
-  image: "/img/publications/2026-multi-disease-abdominal-ct-classification-using-at.jpg"
+  image: "/assets/img/publications/2026-multi-disease-abdominal-ct-classification-using-at.jpg"
   links:
   - name: Paper
-    url: /publications/KCC2026_Multi_Disease_Abdominal_CT.pdf
+    url: /assets/papers/KCC2026_Multi_Disease_Abdominal_CT.pdf
 
 - year: 2026
   title: Collaborative Multimodal-Device Framework for Microscopy Volume Visualization
@@ -103,10 +103,10 @@
   - Biomedical Visualization
   - VR/AR
   - Scientific Visualization
-  image: "/img/publications/2026-collaborative-multimodal-device-framework-for-micr.jpg"
+  image: "/assets/img/publications/2026-collaborative-multimodal-device-framework-for-micr.jpg"
   links:
   - name: Paper
-    url: /publications/KCC2026_Collaborative_Multimodal_Device.pdf
+    url: /assets/papers/KCC2026_Collaborative_Multimodal_Device.pdf
 
 - year: 2026
   title: 'LaGuadia: Language-Guided Adaptive Distillation from Pathology Foundation Models'
@@ -116,7 +116,7 @@
   - Biomedical Imaging
   - Histopathology
   - Deep Learning
-  image: "/img/publications/2026-laguadia-language-guided-adaptive-distillation-fro.jpg"
+  image: "/assets/img/publications/2026-laguadia-language-guided-adaptive-distillation-fro.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/pdf/2607.11257
@@ -131,7 +131,7 @@
   - Biomedical Imaging
   - Deep Learning
   - Image Processing
-  image: "/img/publications/2026-zero-shot-ct-super-resolution-using-diffusion-base.jpg"
+  image: "/assets/img/publications/2026-zero-shot-ct-super-resolution-using-diffusion-base.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/pdf/2508.15151
@@ -148,7 +148,7 @@
   - Biomedical Imaging
   - Histopathology
   - Deep Learning
-  image: "/img/publications/2026-lrmil-efficient-low-resolution-multiple-instance-l.jpg"
+  image: "/assets/img/publications/2026-lrmil-efficient-low-resolution-multiple-instance-l.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/pdf/2606.06864
@@ -163,7 +163,7 @@
   - Histopathology
   - Deep Learning
   - Image Processing
-  image: "/img/publications/2026-virtual-multiplex-staining-for-histological-images.jpg"
+  image: "/assets/img/publications/2026-virtual-multiplex-staining-for-histological-images.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2508.14681
@@ -178,7 +178,7 @@
   - Biomedical Imaging
   - Histopathology
   - Deep Learning
-  image: "/img/publications/2025-pathme-hierarchical-multi-expert-knowledge-distill.jpg"
+  image: "/assets/img/publications/2025-pathme-hierarchical-multi-expert-knowledge-distill.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/document/11164664
@@ -191,7 +191,7 @@
   - Biomedical Imaging
   - Histopathology
   - Deep Learning
-  image: "/img/publications/2025-hid-con-weakly-supervised-intrahepatic-cholangioca.jpg"
+  image: "/assets/img/publications/2025-hid-con-weakly-supervised-intrahepatic-cholangioca.jpg"
   links:
   - name: Paper
     url: https://doi.org/10.1117/1.JMI.12.6.061402
@@ -203,7 +203,7 @@
   keywords:
   - Scientific Visualization
   - Deep Learning
-  image: "/img/publications/2025-mc-inr-efficient-encoding-of-multivariate-scientif.jpg"
+  image: "/assets/img/publications/2025-mc-inr-efficient-encoding-of-multivariate-scientif.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2507.02494
@@ -215,7 +215,7 @@
   keywords:
   - VR/AR
   - Visual Analytics
-  image: "/img/publications/2025-xrops-a-visual-workflow-management-system-for-dyna.jpg"
+  image: "/assets/img/publications/2025-xrops-a-visual-workflow-management-system-for-dyna.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2507.10043
@@ -229,7 +229,7 @@
   keywords:
   - Deep Learning
   - Image Processing
-  image: "/img/publications/2025-synthetic-data-augmentation-using-pre-trained-diff.jpg"
+  image: "/assets/img/publications/2025-synthetic-data-augmentation-using-pre-trained-diff.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/pdf/2506.01368
@@ -243,7 +243,7 @@
   keywords:
   - Visual Analytics
   - Bioinformatics
-  image: "/img/publications/2025-optimal-dimensionality-selection-using-hull-heatma.jpg"
+  image: "/assets/img/publications/2025-optimal-dimensionality-selection-using-hull-heatma.jpg"
   links:
   - name: Paper
     url: https://onlinelibrary.wiley.com/doi/10.1111/cgf.70151
@@ -256,7 +256,7 @@
   - Image Processing
   - Histopathology
   - Deep Learning
-  image: "/img/publications/2025-s2l-cm-scribble-supervised-nuclei-segmentation-in.jpg"
+  image: "/assets/img/publications/2025-s2l-cm-scribble-supervised-nuclei-segmentation-in.jpg"
   links:
   - name: Paper
     url: https://www.sciencedirect.com/science/article/pii/S0010482525006444
@@ -270,10 +270,10 @@
   keywords:
   - Deep Learning
   - Visual Analytics
-  image: "/img/publications/2024-intuitive-design-of-deep-learning-models-through-v.jpg"
+  image: "/assets/img/publications/2024-intuitive-design-of-deep-learning-models-through-v.jpg"
   links:
   - name: Paper
-    url: /publications/VIS2024_Intuitive_Design_of_DL_Models_short.pdf
+    url: /assets/papers/VIS2024_Intuitive_Design_of_DL_Models_short.pdf
   - name: Demo
     url: https://vience.io/vience-canvas/mlops/sample
 
@@ -285,7 +285,7 @@
   - Deep Learning
   - Image Processing
   - Histopathology
-  image: "/img/publications/2024-co-synthesis-of-histopathology-nuclei-image-label.jpg"
+  image: "/assets/img/publications/2024-co-synthesis-of-histopathology-nuclei-image-label.jpg"
   links:
   - name: Paper
     url: http://arxiv.org/abs/2407.14434
@@ -300,7 +300,7 @@
   - Deep Learning
   - Image Processing
   - Histopathology
-  image: "/img/publications/2024-controllable-and-efficient-multi-class-pathology-n.jpg"
+  image: "/assets/img/publications/2024-controllable-and-efficient-multi-class-pathology-n.jpg"
   links:
   - name: Paper
     url: http://arxiv.org/abs/2407.14426
@@ -315,7 +315,7 @@
   - Biomedical Imaging
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2024-reference-free-axial-super-resolution-of-3d-micros.jpg"
+  image: "/assets/img/publications/2024-reference-free-axial-super-resolution-of-3d-micros.jpg"
   links:
   - name: Paper
     url: https://www.arxiv.org/abs/2408.08616
@@ -327,7 +327,7 @@
   keywords:
   - Histopathology
   - Deep Learning
-  image: "/img/publications/2024-clinical-grade-multi-organ-pathology-report-genera.jpg"
+  image: "/assets/img/publications/2024-clinical-grade-multi-organ-pathology-report-genera.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2409.15574
@@ -340,7 +340,7 @@
   - Bioinformatics
   - Image Processing
   - Connectomics
-  image: "/img/publications/2024-connecto-informatics-at-the-mesoscale-current-adva.jpg"
+  image: "/assets/img/publications/2024-connecto-informatics-at-the-mesoscale-current-adva.jpg"
   links:
   - name: Paper
     url: https://braininformatics.springeropen.com/articles/10.1186/s40708-024-00228-9
@@ -352,7 +352,7 @@
   keywords:
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2023-reference-free-isotropic-3d-em-reconstruction-usin.jpg"
+  image: "/assets/img/publications/2023-reference-free-isotropic-3d-em-reconstruction-usin.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2308.01594
@@ -365,7 +365,7 @@
   - Image Processing
   - Histopathology
   - Deep Learning
-  image: "/img/publications/2023-evaluation-and-improvement-of-segment-anything-mod.jpg"
+  image: "/assets/img/publications/2023-evaluation-and-improvement-of-segment-anything-mod.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2310.10493
@@ -376,10 +376,10 @@
   venue: IEEE VIS Poster
   keywords:
   - VR/AR
-  image: "/img/publications/2023-breaking-down-the-technical-barrier-visual-program.jpg"
+  image: "/assets/img/publications/2023-breaking-down-the-technical-barrier-visual-program.jpg"
   links:
   - name: Paper
-    url: /publications/VIS2023_XROps_poster.pdf
+    url: /assets/papers/VIS2023_XROps_poster.pdf
 
 - year: 2023
   title: 'ZoomISEG: Interactive Multi-Scale Fusion for Histopathology Whole Slide Image Segmentation'
@@ -388,10 +388,10 @@
   keywords:
   - Histopathology
   - Deep Learning
-  image: "/img/publications/2023-zoomiseg-interactive-multi-scale-fusion-for-histop.jpg"
+  image: "/assets/img/publications/2023-zoomiseg-interactive-multi-scale-fusion-for-histop.jpg"
   links:
   - name: Paper
-    url: /publications/KCGS2023_ZoomISEG.pdf
+    url: /assets/papers/KCGS2023_ZoomISEG.pdf
   - name: DOI
     url: https://doi.org/10.15701/kcgs.2023.29.3.127
 
@@ -403,7 +403,7 @@
   - Image Processing
   - Histopathology
   - Deep Learning
-  image: "/img/publications/2023-paip-2020-microsatellite-instability-prediction-in.jpg"
+  image: "/assets/img/publications/2023-paip-2020-microsatellite-instability-prediction-in.jpg"
   links:
   - name: Paper
     url: https://www.sciencedirect.com/science/article/pii/S1361841523001469?dgcid=author
@@ -415,12 +415,12 @@
   keywords:
   - Histopathology
   - Biomedical Imaging
-  image: "/img/publications/2023-histopathology-image-classification-using-deep-man.jpg"
+  image: "/assets/img/publications/2023-histopathology-image-classification-using-deep-man.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2306.14459
   - name: Poster
-    url: /publications/poster/MICCAI2023_Deep_Manifold_Contrastive_poster.pdf
+    url: /assets/papers/poster/MICCAI2023_Deep_Manifold_Contrastive_poster.pdf
 
 - year: 2023
   title: 'DiffMix: Diffusion Model-based Data Synthesis for Nuclei Segmentation and Classification in Imbalanced Pathology Image Datasets'
@@ -429,12 +429,12 @@
   keywords:
   - Histopathology
   - Deep Learning
-  image: "/img/publications/2023-diffmix-diffusion-model-based-data-synthesis-for-n.jpg"
+  image: "/assets/img/publications/2023-diffmix-diffusion-model-based-data-synthesis-for-n.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2306.14132
   - name: Poster
-    url: /publications/poster/MICCAI2023_DiffMix_poster.pdf
+    url: /assets/papers/poster/MICCAI2023_DiffMix_poster.pdf
   - name: Code
     url: https://github.com/hvcl/DiffMix
 
@@ -444,10 +444,10 @@
   venue: 2023 IEEE Pacific Visualization Symposium (PacificVis)
   keywords:
   - Visual Analytics
-  image: "/img/publications/2023-dimensionality-explorer-for-single-cell-analysis.jpg"
+  image: "/assets/img/publications/2023-dimensionality-explorer-for-single-cell-analysis.jpg"
   links:
   - name: Paper
-    url: /publications/PacificVis2023_Dimensionality_Explorer.pdf
+    url: /assets/papers/PacificVis2023_Dimensionality_Explorer.pdf
 
 - year: 2023
   title: Multi-Scale Contrastive Learning with Attention for Histopathology Image Classification
@@ -456,10 +456,10 @@
   keywords:
   - Histopathology
   - Biomedical Imaging
-  image: "/img/publications/2023-multi-scale-contrastive-learning-with-attention-fo.jpg"
+  image: "/assets/img/publications/2023-multi-scale-contrastive-learning-with-attention-fo.jpg"
   links:
   - name: Paper
-    url: /publications/SPIE2023_Multi_Scale_Contrastive_Learning.pdf
+    url: /assets/papers/SPIE2023_Multi_Scale_Contrastive_Learning.pdf
 
 - year: 2023
   title: 'CGAM: Click-Guided Attention Module for Interactive Pathology Image Segmentation via Backpropagating Refinement'
@@ -468,7 +468,7 @@
   keywords:
   - Histopathology
   - Deep Learning
-  image: "/img/publications/2023-cgam-click-guided-attention-module-for-interactive.jpg"
+  image: "/assets/img/publications/2023-cgam-click-guided-attention-module-for-interactive.jpg"
   links:
   - name: Paper
     url: https://arxiv.org/abs/2307.01015
@@ -481,10 +481,10 @@
   - Biomedical Imaging
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2023-undersampled-mri-reconstruction-using-switchable-i.jpg"
+  image: "/assets/img/publications/2023-undersampled-mri-reconstruction-using-switchable-i.jpg"
   links:
   - name: Paper
-    url: /publications/ISBI2023_Switchable_ISCL.pdf
+    url: /assets/papers/ISBI2023_Switchable_ISCL.pdf
 
 - year: 2023
   title: 'MitoVis: A Unified Visual Analytics System for End-to-End Neuronal Mitochondria Analysis'
@@ -494,7 +494,7 @@
   - Visual Analytics
   - Biomedical Visualization
   - Deep Learning
-  image: "/img/publications/2023-mitovis-a-unified-visual-analytics-system-for-end.jpg"
+  image: "/assets/img/publications/2023-mitovis-a-unified-visual-analytics-system-for-end.jpg"
   links:
   - name: Paper
     url: https://doi.org/10.1109/TVCG.2022.3233548
@@ -509,7 +509,7 @@
   venue: Experimental & Molecular Medicine
   keywords:
   - Bioinformatics
-  image: "/img/publications/2023-biomolecular-condensate-assembly-of-nargbp2-tunes.jpg"
+  image: "/assets/img/publications/2023-biomolecular-condensate-assembly-of-nargbp2-tunes.jpg"
   links:
   - name: Paper
     url: https://www.nature.com/articles/s12276-022-00918-6
@@ -521,7 +521,7 @@
   keywords:
   - Deep Learning
   - Bioinformatics
-  image: "/img/publications/2022-ramp-response-aware-multi-task-learning-with-contr.jpg"
+  image: "/assets/img/publications/2022-ramp-response-aware-multi-task-learning-with-contr.jpg"
   links:
   - name: Paper
     url: https://academic.oup.com/bib/advance-article/doi/10.1093/bib/bbac504/6865135
@@ -532,7 +532,7 @@
   venue: 'VRST ''22: Proceedings of the 28th ACM Symposium on Virtual Reality Software and Technology'
   keywords:
   - VR/AR
-  image: "/img/publications/2022-virtual-air-conditioner-s-airflow-simulation-and-v.jpg"
+  image: "/assets/img/publications/2022-virtual-air-conditioner-s-airflow-simulation-and-v.jpg"
   links:
   - name: Paper
     url: https://dl.acm.org/doi/abs/10.1145/3562939.3565615
@@ -544,7 +544,7 @@
   keywords:
   - Visual Analytics
   - Biomedical Visualization
-  image: "/img/publications/2022-dxplorer-a-unified-visualization-framework-for-int.jpg"
+  image: "/assets/img/publications/2022-dxplorer-a-unified-visualization-framework-for-int.jpg"
   links:
   # - name: Link
   #   url: https://hvcl.korea.ac.kr/?page_id=4999
@@ -563,7 +563,7 @@
   - Visual Analytics
   - Biomedical Visualization
   - Deep Learning
-  image: "/img/publications/2022-mitovis-a-unified-visual-analytics-system-for-end.jpg"
+  image: "/assets/img/publications/2022-mitovis-a-unified-visual-analytics-system-for-end.jpg"
   links:
   - name: Site
     url: https://sites.google.com/view/mitovis
@@ -575,7 +575,7 @@
   keywords:
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2022-noise2kernel-adaptive-self-supervised-blind-denois.jpg"
+  image: "/assets/img/publications/2022-noise2kernel-adaptive-self-supervised-blind-denois.jpg"
   links:
   - name: Paper
     url: https://www.mdpi.com/1424-8220/22/11/4255
@@ -587,7 +587,7 @@
   keywords:
   - Biomedical Visualization
   - VR/AR
-  image: "/img/publications/2022-holoinset-3d-biomedical-image-data-exploration-thr.jpg"
+  image: "/assets/img/publications/2022-holoinset-3d-biomedical-image-data-exploration-thr.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/9757540
@@ -600,7 +600,7 @@
   venue: SIAM Journal on Scientific Computing
   keywords:
   - Parallel Computing/GPGPU
-  image: "/img/publications/2022-mg-fim-a-multi-gpu-fim-using-adaptive-domain-decom.jpg"
+  image: "/assets/img/publications/2022-mg-fim-a-multi-gpu-fim-using-adaptive-domain-decom.jpg"
   links:
   - name: Paper
     url: https://epubs.siam.org/doi/abs/10.1137/21M1414644
@@ -612,7 +612,7 @@
   keywords:
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2022-scribble-supervised-cell-segmentation-using-multis.jpg"
+  image: "/assets/img/publications/2022-scribble-supervised-cell-segmentation-using-multis.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/9761608
@@ -626,7 +626,7 @@
   keywords:
   - Biomedical Visualization
   - Deep Learning
-  image: "/img/publications/2021-neuron-tracing-and-deep-learning-guided-interactiv.jpg"
+  image: "/assets/img/publications/2021-neuron-tracing-and-deep-learning-guided-interactiv.jpg"
   links:
   - name: Paper
     url: https://doi.org/10.15701/kcgs.2021.27.4.1
@@ -638,7 +638,7 @@
   keywords:
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2021-iscl-interdependent-self-cooperative-learning-for.jpg"
+  image: "/assets/img/publications/2021-iscl-interdependent-self-cooperative-learning-for.jpg"
   links:
   # - name: Link
   #   url: https://ieeexplore.ieee.org/document/9478781
@@ -651,7 +651,7 @@
   venue: BMC Medical Informatics and Decision Making
   keywords:
   - Histopathology
-  image: "/img/publications/2021-development-and-operation-of-a-digital-platform-fo.jpg"
+  image: "/assets/img/publications/2021-development-and-operation-of-a-digital-platform-fo.jpg"
   links:
   - name: Paper
     url: https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-021-01466-1
@@ -663,7 +663,7 @@
   keywords:
   - Visual Analytics
   - Connectomics
-  image: "/img/publications/2021-zevis-a-visual-analytics-system-for-exploration-of.jpg"
+  image: "/assets/img/publications/2021-zevis-a-visual-analytics-system-for-exploration-of.jpg"
   links:
   # - name: Link
   #   url: https://hvcl.korea.ac.kr/?page_id=5523
@@ -680,7 +680,7 @@
   venue: Open Access
   keywords:
   - Biomedical Visualization
-  image: "/img/publications/2021-quantitative-three-dimensional-image-analysis-of-t.jpg"
+  image: "/assets/img/publications/2021-quantitative-three-dimensional-image-analysis-of-t.jpg"
   links:
   - name: Paper
     url: https://www.nature.com/articles/s41598-021-95063-x
@@ -692,7 +692,7 @@
   keywords:
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2021-colorrl-reinforced-coloring-for-end-to-end-instanc.jpg"
+  image: "/assets/img/publications/2021-colorrl-reinforced-coloring-for-end-to-end-instanc.jpg"
   links:
   - name: Paper
     url: https://openaccess.thecvf.com/content/CVPR2021/html/Tuan_ColorRL_Reinforced_Coloring_for_End-to-End_Instance_Segmentation_CVPR_2021_paper.html
@@ -705,7 +705,7 @@
   - Histopathology
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2021-improving-the-accuracy-of-intrahepatic-cholangioca.jpg"
+  image: "/assets/img/publications/2021-improving-the-accuracy-of-intrahepatic-cholangioca.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/9434095
@@ -717,7 +717,7 @@
   keywords:
   - Histopathology
   - Deep Learning
-  image: "/img/publications/2021-deepscribble-interactive-pathology-image-segmentat.jpg"
+  image: "/assets/img/publications/2021-deepscribble-interactive-pathology-image-segmentat.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/9434105
@@ -729,7 +729,7 @@
   keywords:
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2021-neuron-segmentation-using-incomplete-and-noisy-lab.jpg"
+  image: "/assets/img/publications/2021-neuron-segmentation-using-incomplete-and-noisy-lab.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/9434102
@@ -741,7 +741,7 @@
   keywords:
   - Biomedical Imaging
   - Deep Learning
-  image: "/img/publications/2021-deephcs-bright-field-to-fluorescence-microscopy-im.jpg"
+  image: "/assets/img/publications/2021-deephcs-bright-field-to-fluorescence-microscopy-im.jpg"
   links:
   # - name: Link
   #   url: https://www.sciencedirect.com/science/article/pii/S1361841521000414
@@ -754,7 +754,7 @@
   venue: Water
   keywords:
   - Parallel Computing/GPGPU
-  image: "/img/publications/2020-assessment-of-the-impact-of-sand-mining-on-bottom.jpg"
+  image: "/assets/img/publications/2020-assessment-of-the-impact-of-sand-mining-on-bottom.jpg"
   links:
   - name: Paper
     url: https://www.mdpi.com/2073-4441/12/10/2912
@@ -767,7 +767,7 @@
   - Histopathology
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2020-paip-2019-liver-cancer-segmentation-challenge.jpg"
+  image: "/assets/img/publications/2020-paip-2019-liver-cancer-segmentation-challenge.jpg"
   links:
   # - name: Link
   #   url: https://doi.org/10.1016/j.media.2020.101854
@@ -781,7 +781,7 @@
   keywords:
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2020-scribble2label-scribble-supervised-cell-segmentati.jpg"
+  image: "/assets/img/publications/2020-scribble2label-scribble-supervised-cell-segmentati.jpg"
   links:
   # - name: Link
   #   url: https://doi.org/10.1007/978-3-030-59710-8_2
@@ -795,7 +795,7 @@
   keywords:
   - Parallel Computing/GPGPU
   - Scientific Visualization
-  image: "/img/publications/2020-distributed-interactive-visualization-using-gpu-op.jpg"
+  image: "/assets/img/publications/2020-distributed-interactive-visualization-using-gpu-op.jpg"
   links:
   # - name: Link
   #   url: https://hvcl.korea.ac.kr/?p=1752
@@ -809,7 +809,7 @@
   keywords:
   - Image Processing
   - Deep Learning
-  image: "/img/publications/2019-removing-imaging-artifacts-in-electron-microscopy.jpg"
+  image: "/assets/img/publications/2019-removing-imaging-artifacts-in-electron-microscopy.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/9022346
@@ -821,7 +821,7 @@
   keywords:
   - Bioinformatics
   - Deep Learning
-  image: "/img/publications/2019-cpem-accurate-cancer-type-classification-based-on.jpg"
+  image: "/assets/img/publications/2019-cpem-accurate-cancer-type-classification-based-on.jpg"
   links:
   - name: Paper
     url: https://www.nature.com/articles/s41598-019-53034-3
@@ -832,7 +832,7 @@
   venue: IEEE VIS
   keywords:
   - Visual Analytics
-  image: "/img/publications/2019-interactive-dendritic-spine-analysis-based-on-3d-m.jpg"
+  image: "/assets/img/publications/2019-interactive-dendritic-spine-analysis-based-on-3d-m.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/8933795
@@ -844,7 +844,7 @@
   keywords:
   - VR/AR
   - Information Visualization
-  image: "/img/publications/2019-gadget-arms-interactive-data-visualization-using-h.jpg"
+  image: "/assets/img/publications/2019-gadget-arms-interactive-data-visualization-using-h.jpg"
   links:
   - name: Paper
     url: https://koreascience.kr/article/JAKO201917550768748.page
@@ -855,7 +855,7 @@
   venue: Medical Image Analysis
   keywords:
   - Biomedical Imaging
-  image: "/img/publications/2019-frequency-splitting-dynamic-mri-reconstruction-usi.jpg"
+  image: "/assets/img/publications/2019-frequency-splitting-dynamic-mri-reconstruction-usi.jpg"
   links:
   - name: Paper
     url: https://www.sciencedirect.com/science/article/pii/S1361841519300155
@@ -867,7 +867,7 @@
   keywords:
   - Biomedical Imaging
   - Deep Learning
-  image: "/img/publications/2019-weakly-supervised-learning-in-deformable-em-image.jpg"
+  image: "/assets/img/publications/2019-weakly-supervised-learning-in-deformable-em-image.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/8759290
@@ -879,7 +879,7 @@
   keywords:
   - VR/AR
   - Information Visualization
-  image: "/img/publications/2019-dxr-a-toolkit-for-building-immersive-data-visualiz.jpg"
+  image: "/assets/img/publications/2019-dxr-a-toolkit-for-building-immersive-data-visualiz.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/8440858
@@ -890,7 +890,7 @@
   venue: IEEE Transactions on Medical Imaging
   keywords:
   - Biomedical Imaging
-  image: "/img/publications/2018-compressed-sensing-mri-reconstruction-using-genera.jpg"
+  image: "/assets/img/publications/2018-compressed-sensing-mri-reconstruction-using-genera.jpg"
   links:
   - name: Link
     url: http://archive.ismrm.org/2018/3370.html
@@ -904,7 +904,7 @@
   keywords:
   - VR/AR
   - Scientific Visualization
-  image: "/img/publications/2018-improvement-depth-perception-of-volume-rendering-u.jpg"
+  image: "/assets/img/publications/2018-improvement-depth-perception-of-volume-rendering-u.jpg"
   links:
   - name: Link
     url: https://koreascience.kr/article/JAKO201817840890541.page
@@ -918,7 +918,7 @@
   keywords:
   - Biomedical Imaging
   - Deep Learning
-  image: "/img/publications/2018-deephcs-bright-field-to-fluorescence-microscopy-im.jpg"
+  image: "/assets/img/publications/2018-deephcs-bright-field-to-fluorescence-microscopy-im.jpg"
   links:
   - name: Paper
     url: https://link.springer.com/chapter/10.1007/978-3-030-00934-2_38
@@ -929,7 +929,7 @@
   venue: IEEE Transactions on Medical Imaging
   keywords:
   - Biomedical Imaging
-  image: "/img/publications/2018-compressed-sensing-mri-reconstruction-using-a-gene.jpg"
+  image: "/assets/img/publications/2018-compressed-sensing-mri-reconstruction-using-a-gene.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/8327637
@@ -940,7 +940,7 @@
   venue: 2018 IEEE 15th International Symposium on Biomedical Imaging (ISBI 2018)
   keywords:
   - Biomedical Imaging
-  image: "/img/publications/2018-compressed-sensing-dynamic-mri-reconstruction-usin.jpg"
+  image: "/assets/img/publications/2018-compressed-sensing-dynamic-mri-reconstruction-usin.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/8363586
@@ -951,7 +951,7 @@
   venue: the Korea Computer Graphics Society
   keywords:
   - Scientific Visualization
-  image: "/img/publications/2017-probabilistic-volume-rendering-using-hierarchical.jpg"
+  image: "/assets/img/publications/2017-probabilistic-volume-rendering-using-hierarchical.jpg"
   links:
   # - name: Link
   #   url: https://hvcl.korea.ac.kr/?page_id=4986
@@ -963,7 +963,7 @@
   keywords:
   - Biomedical Imaging
   - Deep Learning
-  image: "/img/publications/2017-ssemnet-serial-section-electron-microscopy-image-r.jpg"
+  image: "/assets/img/publications/2017-ssemnet-serial-section-electron-microscopy-image-r.jpg"
   links:
   - name: Paper
     url: https://link.springer.com/chapter/10.1007/978-3-319-67558-9_29
@@ -974,7 +974,7 @@
   venue: the Korea Computer Graphics Society
   keywords:
   - Bioinformatics
-  image: "/img/publications/2017-t-sne-based-clustering-analysis-for-drug-response.jpg"
+  image: "/assets/img/publications/2017-t-sne-based-clustering-analysis-for-drug-response.jpg"
   links:
   # - name: Link
   #   url: https://www.dbpia.co.kr/pdf/pdfView?nodeId=NODE07207358
@@ -987,7 +987,7 @@
   venue: IEEE Transactions on Visualization and Computer Graphics (IEEE VIS 2017)
   keywords:
   - Scientific Visualization
-  image: "/img/publications/2017-an-intelligent-system-approach-for-robust-volume-r.jpg"
+  image: "/assets/img/publications/2017-an-intelligent-system-approach-for-robust-volume-r.jpg"
   links:
   # - name: Link
   #   url: https://hvcl.korea.ac.kr/?page_id=4986
@@ -1002,7 +1002,7 @@
   venue: 2017 17th IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing (CCGRID)
   keywords:
   - Parallel Computing/GPGPU
-  image: "/img/publications/2017-gpu-in-memory-processing-using-spark-for-iterative.jpg"
+  image: "/assets/img/publications/2017-gpu-in-memory-processing-using-spark-for-iterative.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/7973686
@@ -1013,7 +1013,7 @@
   venue: Nature
   keywords:
   - Connectomics
-  image: "/img/publications/2017-whole-brain-serial-section-electron-microscopy-in.jpg"
+  image: "/assets/img/publications/2017-whole-brain-serial-section-electron-microscopy-in.jpg"
   links:
   - name: Paper
     url: https://www.nature.com/articles/nature22356
@@ -1024,7 +1024,7 @@
   venue: IEEE Transactions on Parallel and Distributed Systems
   keywords:
   - Parallel Computing/GPGPU
-  image: "/img/publications/2017-a-group-ordered-fast-iterative-method-for-eikonal.jpg"
+  image: "/assets/img/publications/2017-a-group-ordered-fast-iterative-method-for-eikonal.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/7469401
@@ -1035,7 +1035,7 @@
   venue: SIAM Journal on Scientific Computing
   keywords:
   - Parallel Computing/GPGPU
-  image: "/img/publications/2016-vispark-gpu-accelerated-distributed-visual-computi.jpg"
+  image: "/assets/img/publications/2016-vispark-gpu-accelerated-distributed-visual-computi.jpg"
   links:
   - name: Paper
     url: https://epubs.siam.org/doi/abs/10.1137/15M1026407
@@ -1045,7 +1045,7 @@
   authors: Gyuhyun Lee, Tran Minh Quan, Won-Ki Jeong
   keywords:
   - Image Processing
-  image: "/img/publications/2016-.jpg"
+  image: "/assets/img/publications/2016-.jpg"
   links:
   # - name: Link
   #   url: https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE06749184&mark=0&useDate=&ipRange=N&accessgl=Y&language=ko_KR&hasTopBanner=true
@@ -1058,7 +1058,7 @@
   venue: Medical Image Computing and Computer-Assisted Intervention - MICCAI 2016
   keywords:
   - Biomedical Imaging
-  image: "/img/publications/2016-compressed-sensing-dynamic-mri-reconstruction-usin.jpg"
+  image: "/assets/img/publications/2016-compressed-sensing-dynamic-mri-reconstruction-usin.jpg"
   links:
   - name: Paper
     url: https://link.springer.com/chapter/10.1007/978-3-319-46726-9_56
@@ -1069,7 +1069,7 @@
   venue: ICCS 2016. The International Conference on Computational Science
   keywords:
   - Parallel Computing/GPGPU
-  image: "/img/publications/2016-a-multi-gpu-fast-iterative-method-for-eikonal-equa.jpg"
+  image: "/assets/img/publications/2016-a-multi-gpu-fast-iterative-method-for-eikonal-equa.jpg"
   links:
   - name: Paper
     url: https://www.sciencedirect.com/science/article/pii/S1877050916306676
@@ -1080,7 +1080,7 @@
   venue: IEEE Transactions on Parallel and Distributed Systems
   keywords:
   - Parallel Computing/GPGPU
-  image: "/img/publications/2016-a-fast-discrete-wavelet-transform-using-hybrid-par.jpg"
+  image: "/assets/img/publications/2016-a-fast-discrete-wavelet-transform-using-hybrid-par.jpg"
   links:
   - name: Link
     url: https://www.sciencedirect.com/science/article/pii/S1877050916306676
@@ -1093,7 +1093,7 @@
   venue: 2016 IEEE 13th International Symposium on Biomedical Imaging (ISBI)
   keywords:
   - Biomedical Imaging
-  image: "/img/publications/2016-compressed-sensing-reconstruction-of-dynamic-contr.jpg"
+  image: "/assets/img/publications/2016-compressed-sensing-reconstruction-of-dynamic-contr.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/7493321
@@ -1104,7 +1104,7 @@
   venue: IEEE Transactions on Parallel and Distributed Systems
   keywords:
   - Parallel Computing/GPGPU
-  image: "/img/publications/2015-exploiting-massive-parallelism-for-indexing-multi.jpg"
+  image: "/assets/img/publications/2015-exploiting-massive-parallelism-for-indexing-multi.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/6876171
@@ -1116,7 +1116,7 @@
   keywords:
   - Parallel Computing/GPGPU
   - Biomedical Imaging
-  image: "/img/publications/2015-multi-gpu-reconstruction-of-dynamic-compressed-sen.jpg"
+  image: "/assets/img/publications/2015-multi-gpu-reconstruction-of-dynamic-compressed-sen.jpg"
   links:
   - name: Paper
     url: https://link.springer.com/chapter/10.1007/978-3-319-24574-4_58
@@ -1127,7 +1127,7 @@
   venue: IEEE Transactions on Visualization and Computer Graphics
   keywords:
   - Parallel Computing/GPGPU
-  image: "/img/publications/2014-vivaldi-a-domain-specific-language-for-volume-proc.jpg"
+  image: "/assets/img/publications/2014-vivaldi-a-domain-specific-language-for-volume-proc.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/6875916/
@@ -1138,7 +1138,7 @@
   venue: 2014 IEEE International Conference on Image Processing (ICIP)
   keywords:
   - Parallel Computing/GPGPU
-  image: "/img/publications/2014-a-fast-mixed-band-lifting-wavelet-transform-on-the.jpg"
+  image: "/assets/img/publications/2014-a-fast-mixed-band-lifting-wavelet-transform-on-the.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/7025247
@@ -1150,7 +1150,7 @@
   keywords:
   - Connectomics
   - Scientific Visualization
-  image: "/img/publications/2013-exploring-the-connectome-petascale-volume-visualiz.jpg"
+  image: "/assets/img/publications/2013-exploring-the-connectome-petascale-volume-visualiz.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/6562713
@@ -1162,7 +1162,7 @@
   keywords:
   - Histopathology
   - Scientific Visualization
-  image: "/img/publications/2013-a-collaborative-digital-pathology-system-for-multi.jpg"
+  image: "/assets/img/publications/2013-a-collaborative-digital-pathology-system-for-multi.jpg"
   links:
   - name: Paper
     url: https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.12137
@@ -1173,7 +1173,7 @@
   venue: IEEE Transactions on Visualization and Computer Graphics
   keywords:
   - Scientific Visualization
-  image: "/img/publications/2012-interactive-volume-exploration-of-petascale-micros.jpg"
+  image: "/assets/img/publications/2012-interactive-volume-exploration-of-petascale-micros.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/6327233
@@ -1184,7 +1184,7 @@
   venue: SIAM Journal on Scientific Computing
   keywords:
   - Parallel Computing/GPGPU
-  image: "/img/publications/2011-a-fast-iterative-method-for-solving-the-eikonal-eq.jpg"
+  image: "/assets/img/publications/2011-a-fast-iterative-method-for-solving-the-eikonal-eq.jpg"
   links:
   - name: Paper
     url: https://epubs.siam.org/doi/abs/10.1137/100788951
@@ -1195,7 +1195,7 @@
   venue: Computer Vision and Image Understanding
   keywords:
   - Image Processing
-  image: "/img/publications/2011-markov-surfaces-a-probabilistic-framework-for-user.jpg"
+  image: "/assets/img/publications/2011-markov-surfaces-a-probabilistic-framework-for-user.jpg"
   links:
   - name: Paper
     url: https://www.sciencedirect.com/science/article/pii/S1077314211001408
@@ -1206,7 +1206,7 @@
   venue: 2011 IEEE International Conference on Computational Photography (ICCP)
   keywords:
   - Image Processing
-  image: "/img/publications/2011-display-aware-image-editing.jpg"
+  image: "/assets/img/publications/2011-display-aware-image-editing.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/5753125
@@ -1217,7 +1217,7 @@
   venue: Medical Image Computing and Computer-Assisted Intervention – MICCAI 2011
   keywords:
   - Image Processing
-  image: "/img/publications/2011-neural-process-reconstruction-from-sparse-user-scr.jpg"
+  image: "/assets/img/publications/2011-neural-process-reconstruction-from-sparse-user-scr.jpg"
   links:
   - name: Paper
     url: https://link.springer.com/chapter/10.1007/978-3-642-23623-5_78
@@ -1227,7 +1227,7 @@
   authors: Won-Ki Jeong; Jens Schneider; Stephen Turney; Beverly E Faulkner-Jones; Dominik Meyer; Rudiger Westermann; R. Clay Reid; Jeff Lichtman, Hanspeter Pfister
   venue: IEEE Transactions on Visualization and Computer Graphics
   archive: Journal Papers
-  image: "/img/publications/2010-interactive-histology-of-large-scale-biomedical-im.jpg"
+  image: "/assets/img/publications/2010-interactive-histology-of-large-scale-biomedical-im.jpg"
   links:
   - name: Link
     url: https://ieeexplore.ieee.org/document/5613479
@@ -1239,7 +1239,7 @@
   authors: Won-Ki Jeong; Johanna Beyer; Markus Hadwiger; Rusty Blue; Charles Law; Amelio Vázquez-Reina; R. Clay Reid; Jeff Lichtman; Hanspeter Pfister
   venue: IEEE Computer Graphics and Applications
   archive: Journal Papers
-  image: "/img/publications/2010-ssecrett-and-neurotrace-interactive-visualization.jpg"
+  image: "/assets/img/publications/2010-ssecrett-and-neurotrace-interactive-visualization.jpg"
   links:
   - name: Paper
     url: http://dx.doi.org/10.1109/MCG.2010.56
@@ -1249,7 +1249,7 @@
   authors: Won-Ki Jeong; Johanna Beyer; Markus Hadwiger; Amelio Vazquez; Hanspeter Pfister; Ross T. Whitaker
   venue: IEEE Transactions on Visualization and Computer Graphics
   archive: Journal Papers
-  image: "/img/publications/2009-scalable-and-interactive-segmentation-and-visualiz.jpg"
+  image: "/assets/img/publications/2009-scalable-and-interactive-segmentation-and-visualiz.jpg"
   links:
   - name: Paper
     url: http://dx.doi.org/10.1109/TVCG.2009.178
@@ -1259,7 +1259,7 @@
   authors: Joon-Kyung Seong, Won-Ki Jeong & Elaine Cohen
   venue: The Visual Computer
   archive: Journal Papers
-  image: "/img/publications/2009-curvature-based-anisotropic-geodesic-distance-comp.jpg"
+  image: "/assets/img/publications/2009-curvature-based-anisotropic-geodesic-distance-comp.jpg"
   links:
   - name: Paper
     url: http://link.springer.com/article/10.1007/s00371-009-0362-0
@@ -1269,7 +1269,7 @@
   authors: Won-Ki Jeong and Ross T. Whitaker
   venue: SIAM Journal on Scientific Computing
   archive: Journal Papers
-  image: "/img/publications/2008-a-fast-iterative-method-for-eikonal-equations.jpg"
+  image: "/assets/img/publications/2008-a-fast-iterative-method-for-eikonal-equations.jpg"
   links:
   - name: Paper
     url: http://dx.doi.org/10.1137/060670298
@@ -1279,7 +1279,7 @@
   authors: Won-Ki Jeong; P. Thomas Fletcher; Ran Tao; Ross Whitaker
   venue: IEEE Transactions on Visualization and Computer Graphics
   archive: Journal Papers
-  image: "/img/publications/2007-interactive-visualization-of-volumetric-white-matt.jpg"
+  image: "/assets/img/publications/2007-interactive-visualization-of-volumetric-white-matt.jpg"
   links:
   - name: Paper
     url: http://dx.doi.org/10.1109/TVCG.2007.70571
@@ -1289,7 +1289,7 @@
   authors: Won-Ki Jeong and Chang-Hun Kim
   venue: Graphical Models
   archive: Journal Papers
-  image: "/img/publications/2007-direct-reconstruction-of-a-displaced-subdivision-s.jpg"
+  image: "/assets/img/publications/2007-direct-reconstruction-of-a-displaced-subdivision-s.jpg"
   links:
   - name: Paper
     url: http://www.sciencedirect.com/science/article/pii/S1524070302905722
@@ -1299,7 +1299,7 @@
   authors: Pan, Yongsheng and Jeong, Won-Ki and Whitaker, Ross T.
   venue: Probabilistic Models For Medical Image Analysis (MICCAI'09)
   archive: Peer Reviewed Conference Papers
-  image: "/img/publications/2009-markov-surfaces-a-probabilistic-framework-for-user.jpg"
+  image: "/assets/img/publications/2009-markov-surfaces-a-probabilistic-framework-for-user.jpg"
   links:
   - name: Paper
     url: https://backend.orbit.dtu.dk/ws/portalfiles/portal/60117884/Probabilistic_Models_For_Medical_Image_Analysis.pdf#page=64
@@ -1309,7 +1309,7 @@
   authors: Seong, Joon-Kyung and Jeong, Won-Ki and Cohen, Elaine
   venue: IEEE International Conference on Shape Modeling and Applications (SMI)
   archive: Peer Reviewed Conference Papers
-  image: "/img/publications/2008-anisotropic-geodesic-distance-computation-for-para.jpg"
+  image: "/assets/img/publications/2008-anisotropic-geodesic-distance-computation-for-para.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/4547968
@@ -1319,7 +1319,7 @@
   authors: Fletcher, P. Thomas and Tao, Ran and Jeong, Won-Ki and Whitaker, Ross T.
   venue: Proceedings of the 20th international conference on Information processing in medical imaging (IPMI'07)
   archive: Peer Reviewed Conference Papers
-  image: "/img/publications/2007-a-volumetric-approach-to-quantifying-region-to-reg.jpg"
+  image: "/assets/img/publications/2007-a-volumetric-approach-to-quantifying-region-to-reg.jpg"
   links:
   - name: Paper
     url: http://dl.acm.org/citation.cfm?id=1770424.1770457
@@ -1329,7 +1329,7 @@
   authors: Jeong, Won-Ki and Whitaker, Ross and Dobin, Mark
   venue: Proceedings of International Workshop on Volume Graphics
   archive: Peer Reviewed Conference Papers
-  image: "/img/publications/2006-interactive-3d-seismic-fault-detection-on-the-grap.jpg"
+  image: "/assets/img/publications/2006-interactive-3d-seismic-fault-detection-on-the-grap.jpg"
   links:
   # - name: Link
   #   url: https://diglib.eg.org/handle/10.2312/VG.VG06.111-118
@@ -1341,7 +1341,7 @@
   authors: Ivrissimtzis, Ioannis and Jeong, Won-Ki and Whitaker, Ross and Dobin, Mark
   venue: Proceedings of Mathematical Methods for Curves and Surfaces
   archive: Peer Reviewed Conference Papers
-  image: "/img/publications/2005-surface-reconstruction-based-on-neural-meshes.jpg"
+  image: "/assets/img/publications/2005-surface-reconstruction-based-on-neural-meshes.jpg"
   links:
   - name: Paper
     url: http://cg.postech.ac.kr/papers/Surface-reconstruction-based-on-neural-meshes.pdf
@@ -1351,7 +1351,7 @@
   authors: Ivrissimtzis, Ioannis and Lee, Yunjin and Lee, Seungyong and Jeong, Won-Ki and Seidel, Hans-Peter
   venue: Proceedings of the 3D Data Processing, Visualization, and Transmission, 2nd International Symposium (3DPVT'04)
   archive: Peer Reviewed Conference Papers
-  image: "/img/publications/2004-neural-mesh-ensembles.jpg"
+  image: "/assets/img/publications/2004-neural-mesh-ensembles.jpg"
   links:
   - name: Paper
     url: http://dx.doi.org/10.1109/3DPVT.2004.87
@@ -1361,7 +1361,7 @@
   authors: Jeong, Won-Ki and Ivrissimtzis, Ioannis and Seidel, Hans-Peter
   venue: Proceedings of the 11th Pacific Conference on Computer Graphics and Applications (PG'03)
   archive: Peer Reviewed Conference Papers
-  image: "/img/publications/2003-neural-meshes-statistical-learning-based-on-normal.jpg"
+  image: "/assets/img/publications/2003-neural-meshes-statistical-learning-based-on-normal.jpg"
   links:
   - name: Paper
     url: http://dl.acm.org/citation.cfm?id=946250.946985
@@ -1371,7 +1371,7 @@
   authors: Ivrissimtzis, Ioannis and Jeong, Won-Ki and Seidel, Hans-Peter
   venue: Shape Modeling International
   archive: Peer Reviewed Conference Papers
-  image: "/img/publications/2003-using-growing-cell-structures-for-surface-reconstr.jpg"
+  image: "/assets/img/publications/2003-using-growing-cell-structures-for-surface-reconstr.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/1199604
@@ -1381,7 +1381,7 @@
   authors: Jeong, Won-Ki and Kahler, Kolja and Seidel, Hans-Peter
   venue: 10th Pacific Conference on Computer Graphics and Applications
   archive: Peer Reviewed Conference Papers
-  image: "/img/publications/2002-subdivision-surface-simplification.jpg"
+  image: "/assets/img/publications/2002-subdivision-surface-simplification.jpg"
   links:
   - name: Paper
     url: https://ieeexplore.ieee.org/abstract/document/1167907
@@ -1391,7 +1391,7 @@
   authors: Jeong, Won-Ki and Kahler, Kolja and Haber, Jörg and Seidel, Hans-peter
   venue: In Graphics Interface 2002 Conf. Proc
   archive: Peer Reviewed Conference Papers
-  image: "/img/publications/2002-automatic-generation-of-subdivision-surface-head-m.jpg"
+  image: "/assets/img/publications/2002-automatic-generation-of-subdivision-surface-head-m.jpg"
   links:
   - name: Paper
     url: https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=eb6ead013ff72299f36cfd2211f5e66b8b32e3f7
@@ -1401,7 +1401,7 @@
   authors: Jeong, Won-Ki and Kim, Chang-Hun
   venue: Ninth Pacific Conference on Computer Graphics and Applications
   archive: Peer Reviewed Conference Papers
-  image: "/img/publications/2001-direct-reconstruction-of-displaced-subdivision-sur.jpg"
+  image: "/assets/img/publications/2001-direct-reconstruction-of-displaced-subdivision-sur.jpg"
   links:
   - name: Paper
     url: https://www.sciencedirect.com/science/article/pii/S1524070302905722
@@ -1411,7 +1411,7 @@
   authors: Jeong, Won-Ki and Pfister, Hanspeter and Fatica, Massimiliano
   venue: NVIDIA GPU Computing Gems Emerald Edition
   archive: Book Chapters
-  image: "/img/publications/2011-chapter-46-medical-image-processing-using-gpu-acce.jpg"
+  image: "/assets/img/publications/2011-chapter-46-medical-image-processing-using-gpu-acce.jpg"
   links:
   - name: Book Chapter
     url: https://www.sciencedirect.com/science/article/pii/B9780123849885000462
@@ -1421,7 +1421,7 @@
   authors: Jeong, Won-Ki and Pfister, Hanspeter and Beyer, Johanna and Hadwiger, Markus
   venue: NVIDIA GPU Computing Gems Emerald Edition
   archive: Book Chapters
-  image: "/img/publications/2011-chapter49-gpu-accelerated-brain-connectivity-recon.jpg"
+  image: "/assets/img/publications/2011-chapter49-gpu-accelerated-brain-connectivity-recon.jpg"
   links:
   - name: Book Chapter
     url: https://www.sciencedirect.com/science/article/pii/B9780123849885000498
@@ -1430,7 +1430,7 @@
   title: Fast Iterative Method For Processing Hamilton-Jacobi Equations
   authors: Jeong, Won-Ki and Whitaker, Ross T.
   archive: Patents
-  image: "/img/publications/2009-fast-iterative-method-for-processing-hamilton-jaco.jpg"
+  image: "/assets/img/publications/2009-fast-iterative-method-for-processing-hamilton-jaco.jpg"
   links:
   - name: Patent
     url: http://www.patentlens.net/patentlens/patent/WO_2009_059045_A2/en/

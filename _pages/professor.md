@@ -5,7 +5,7 @@ permalink: /professor/
 ---
 
 <div class="profile">
-  <img class="profile-photo" src="{{ '/img/members/won-ki-jeong.jpg' | relative_url }}" alt="Won-Ki Jeong">
+  <img class="profile-photo" src="{{ '/assets/img/members/won-ki-jeong.jpg' | relative_url }}" alt="Won-Ki Jeong">
   <div class="profile-info">
     <h2>Won-Ki Jeong</h2>
     <p class="profile-position">Professor<br>Department of Computer Science and Engineering, Korea University</p>

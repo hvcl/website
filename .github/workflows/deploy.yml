@@ -19,7 +19,8 @@ on:
 permissions:
   contents: write
 
-# A newer push cancels a deploy still waiting to run, so the last push always wins.
+# A newer push cancels a deploy that is still running, so the last push always wins.
+# (If the server was already called, it finishes that update anyway; the newer run then updates again.)
 concurrency:
   group: deploy
   cancel-in-progress: true

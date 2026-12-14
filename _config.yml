@@ -9,11 +9,9 @@ address: >
   Department of Computer Science and Engineering, College of Informatics,
   Korea University, 145 Anam-ro, Seongbuk-gu, Seoul, 02841, Korea
 
-# url: "" # e.g. https://hvcl.korea.ac.kr
-# baseurl: "/website" # set to "" when using a custom domain (e.g. hvcl.korea.ac.kr)
-
-url: ""
-baseurl: "/website"
+# The site is served from the web root of hvcl.korea.ac.kr (see README, Deployment).
+url: "https://hvcl.korea.ac.kr"
+baseurl: ""
 
 # Build settings
 markdown: kramdown
