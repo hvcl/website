@@ -36,6 +36,8 @@
   links:
   - name: Paper
     url: https://arxiv.org/abs/2611.04242
+  - name: Project Page
+    url: https://hvcl.github.io/MGRAttn-RNO/
   - name: Code
     url: https://github.com/hvcl/MGRAttn-RNO
 
